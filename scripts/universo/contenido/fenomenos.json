@@ -1,0 +1,1391 @@
+[
+ {
+  "id": "sn-1987a",
+  "slug": "sn-1987a",
+  "nombre": "Supernova 1987A",
+  "portal": "fenomenos",
+  "subgrupo": "Explosiones estelares",
+  "tipo": "Supernova",
+  "nivel": "B",
+  "resumen": "La supernova más cercana vista desde la invención del telescopio, en la Gran Nube de Magallanes.",
+  "descripcion": "El 23 de febrero de 1987 se vio estallar una estrella en la Gran Nube de Magallanes, a unos 168 000 años luz. Fue la primera supernova visible a simple vista desde la de Kepler en 1604. Se detectaron unos 25 neutrinos que habían viajado desde la explosión, la primera vez que se registraban neutrinos de una supernova. Hubble sigue fotografiando los anillos de gas que rodean sus restos, que se iluminan al ser alcanzados por la onda de choque.",
+  "datos": [
+   [
+    "Tipo",
+    "Supernova de colapso de núcleo"
+   ],
+   [
+    "Galaxia",
+    "Gran Nube de Magallanes"
+   ],
+   [
+    "Distancia",
+    "≈ 168 000 años luz"
+   ],
+   [
+    "Fecha",
+    "23 de febrero de 1987"
+   ],
+   [
+    "Estrella original",
+    "Supergigante azul"
+   ],
+   [
+    "Neutrinos detectados",
+    "≈ 25"
+   ]
+  ],
+  "curiosidades": [
+   "Fue la primera supernova de la que se detectaron neutrinos.",
+   "Se descubrió casi a la vez desde Chile, Nueva Zelanda y Australia."
+  ],
+  "relacionados": [
+   "nube-magallanes",
+   "eta-carinae",
+   "supernova-de-kepler"
+  ],
+  "imagen": {
+   "commons": "File:SN 1987A HST.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Los anillos de gas que rodean los restos de la supernova 1987A, vistos por Hubble"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/SN_1987A"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "supernova-de-kepler",
+  "slug": "supernova-de-kepler",
+  "nombre": "Supernova de Kepler",
+  "portal": "fenomenos",
+  "subgrupo": "Explosiones estelares",
+  "tipo": "Remanente de supernova",
+  "nivel": "C",
+  "resumen": "Los restos de la última supernova vista a simple vista en nuestra galaxia, en 1604.",
+  "datos": [
+   [
+    "Tipo",
+    "Remanente de supernova"
+   ],
+   [
+    "Constelación",
+    "Serpentario (Ofiuco)"
+   ],
+   [
+    "Distancia",
+    "≈ 20 000 años luz"
+   ],
+   [
+    "Observada",
+    "1604, Johannes Kepler y otros"
+   ],
+   [
+    "Tamaño actual",
+    "≈ 14 años luz"
+   ]
+  ],
+  "relacionados": [
+   "sn-1987a",
+   "nebulosa-del-cangrejo"
+  ],
+  "imagen": {
+   "commons": "File:Keplers supernova.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Los restos de la supernova de Kepler, una nube de gas colorida"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, universo",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Supernova_de_Kepler"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "magnetar",
+  "slug": "magnetar",
+  "nombre": "Magnetar",
+  "portal": "fenomenos",
+  "subgrupo": "Explosiones estelares",
+  "tipo": "Estrella de neutrones",
+  "nivel": "C",
+  "resumen": "Una estrella de neutrones con el campo magnético más intenso que se conoce: billones de veces el terrestre.",
+  "datos": [
+   [
+    "Tipo",
+    "Estrella de neutrones"
+   ],
+   [
+    "Diámetro",
+    "≈ 20 km"
+   ],
+   [
+    "Campo magnético",
+    "≈ mil billones de veces el de la Tierra"
+   ],
+   [
+    "Rotación",
+    "Una vuelta cada pocos segundos"
+   ],
+   [
+    "Emisión",
+    "Rayos X y gamma, con estallidos"
+   ]
+  ],
+  "relacionados": [
+   "gamma-burst",
+   "kilonova"
+  ],
+  "imagen": {
+   "commons": "File:Magnetar (artist’s impression) (heic2504a).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de un magnetar con campo magnético intenso"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, universo",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Magnetar"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "gamma-burst",
+  "slug": "gamma-burst",
+  "nombre": "Estallido de rayos gamma",
+  "portal": "fenomenos",
+  "subgrupo": "Explosiones estelares",
+  "tipo": "Explosión",
+  "nivel": "C",
+  "resumen": "Las explosiones más luminosas del universo, que duran de milisegundos a minutos.",
+  "datos": [
+   [
+    "Tipo",
+    "Explosión de rayos gamma"
+   ],
+   [
+    "Duración",
+    "De milisegundos a minutos"
+   ],
+   [
+    "Origen",
+    "Estrellas masivas o fusiones de estrellas de neutrones"
+   ],
+   [
+    "Descubierto",
+    "Años 1960, con satélites militares"
+   ],
+   [
+    "Distancia",
+    "Miles de millones de años luz"
+   ]
+  ],
+  "relacionados": [
+   "kilonova",
+   "magnetar",
+   "sn-1987a"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of a gamma-ray burst.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de un estallido de rayos gamma, con chorros que salen del polo de una estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, universo",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Estallido_de_rayos_gamma"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kilonova",
+  "slug": "kilonova",
+  "nombre": "Kilonova",
+  "portal": "fenomenos",
+  "subgrupo": "Explosiones estelares",
+  "tipo": "Explosión",
+  "nivel": "B",
+  "resumen": "La explosión que sigue a la fusión de dos estrellas de neutrones y que fabrica oro y platino.",
+  "descripcion": "El 17 de agosto de 2017 los detectores de ondas gravitacionales LIGO y Virgo registraron la fusión de dos estrellas de neutrones, a unos 130 millones de años luz. Segundos después, telescopios de todo el mundo vieron la luz de la explosión, una kilonova. Los análisis mostraron que estas explosiones crean elementos pesados como oro, platino y uranio. Fue la primera vez que se observó un mismo evento en ondas gravitacionales y en luz.",
+  "datos": [
+   [
+    "Tipo",
+    "Explosión por fusión de estrellas de neutrones"
+   ],
+   [
+    "Evento famoso",
+    "GW170817 (17 de agosto de 2017)"
+   ],
+   [
+    "Distancia",
+    "≈ 130 millones de años luz"
+   ],
+   [
+    "Galaxia",
+    "NGC 4993"
+   ],
+   [
+    "Elementos creados",
+    "Oro, platino y otros pesados"
+   ],
+   [
+    "Detectada por",
+    "LIGO, Virgo y telescopios de luz"
+   ]
+  ],
+  "curiosidades": [
+   "Gran parte del oro de las joyas pudo nacer en explosiones así.",
+   "Fue el primer evento observado a la vez con ondas gravitacionales y con luz."
+  ],
+  "relacionados": [
+   "gw150914",
+   "gamma-burst",
+   "magnetar"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of merging neutron stars (ann17040a).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de una kilonova"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, kilonova",
+    "url": "https://www.eso.org/public/news/eso1733/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kilonova"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "lente-gravitacional",
+  "slug": "lente-gravitacional",
+  "nombre": "Lente gravitacional",
+  "portal": "fenomenos",
+  "subgrupo": "Luz y espacio-tiempo",
+  "tipo": "Efecto de la gravedad",
+  "nivel": "C",
+  "resumen": "La gravedad de una galaxia curva la luz de otra más lejana y produce imágenes múltiples, como la Cruz de Einstein.",
+  "datos": [
+   [
+    "Tipo",
+    "Efecto de la relatividad general"
+   ],
+   [
+    "Ejemplo",
+    "La Cruz de Einstein (Q2237+030)"
+   ],
+   [
+    "Lente",
+    "Galaxia en primer plano"
+   ],
+   [
+    "Fuente",
+    "Un cuásar a ≈ 8000 millones de años luz"
+   ],
+   [
+    "Imágenes",
+    "4"
+   ]
+  ],
+  "relacionados": [
+   "primer-campo-profundo-webb",
+   "campo-ultraprofundo"
+  ],
+  "imagen": {
+   "commons": "File:Einstein cross.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La Cruz de Einstein: cuatro imágenes de un mismo cuásar rodeando una galaxia"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, universo",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Lente_gravitacional"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "fondo-cosmico",
+  "slug": "fondo-cosmico",
+  "nombre": "Fondo cósmico de microondas",
+  "portal": "fenomenos",
+  "subgrupo": "Luz y espacio-tiempo",
+  "tipo": "Radiación primordial",
+  "nivel": "B",
+  "resumen": "La luz más antigua que podemos ver: un resplandor de cuando el universo tenía unos 380 000 años.",
+  "descripcion": "El fondo cósmico de microondas es la radiación que quedó liberada cuando el universo se enfrió lo bastante para que los átomos se formaran y la luz pudiera viajar libre. Hoy llega a todo el cielo con una temperatura de unos 2,7 K. Arno Penzias y Robert Wilson lo detectaron por casualidad en 1965. El satélite Planck, de la ESA, lo cartografió con detalle; las pequeñas diferencias de temperatura son las semillas de las galaxias.",
+  "datos": [
+   [
+    "Tipo",
+    "Radiación primordial"
+   ],
+   [
+    "Edad de la luz",
+    "≈ 13 800 millones de años"
+   ],
+   [
+    "Temperatura",
+    "≈ 2,725 K (−270,4 °C)"
+   ],
+   [
+    "Origen",
+    "≈ 380 000 años tras el Big Bang"
+   ],
+   [
+    "Descubierto",
+    "1965, Penzias y Wilson"
+   ],
+   [
+    "Cartografiado por",
+    "COBE, WMAP y Planck"
+   ]
+  ],
+  "curiosidades": [
+   "Una pequeña parte de la «nieve» de un televisor analógico sin señal es esta radiación.",
+   "Las manchas del mapa miden diferencias de solo una cienmilésima de grado."
+  ],
+  "relacionados": [
+   "campo-ultraprofundo",
+   "lente-gravitacional"
+  ],
+  "imagen": {
+   "commons": "File:Cosmic Microwave Background (CMB).jpeg",
+   "forma": "completa",
+   "tipo": "diagrama",
+   "alt": "Mapa del fondo cósmico de microondas visto por Planck, con manchas de color que indican pequeñas diferencias de temperatura"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESA, Planck",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Radiación_de_fondo_de_microondas"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "aurora",
+  "slug": "aurora",
+  "nombre": "Aurora polar",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Fenómeno atmosférico",
+  "nivel": "C",
+  "resumen": "Cortinas de luz verde y roja que aparecen cerca de los polos cuando el viento solar choca con la atmósfera.",
+  "datos": [
+   [
+    "Tipo",
+    "Fenómeno atmosférico"
+   ],
+   [
+    "Origen",
+    "Partículas del viento solar y la atmósfera"
+   ],
+   [
+    "Altura",
+    "≈ 100 a 300 km"
+   ],
+   [
+    "Colores",
+    "Verde y rojo (oxígeno), azul y violeta (nitrógeno)"
+   ],
+   [
+    "Nombres",
+    "Boreal en el norte, austral en el sur"
+   ]
+  ],
+  "relacionados": [
+   "llamarada-solar",
+   "sol"
+  ],
+  "imagen": {
+   "commons": "File:Aurora Australis From ISS.JPG",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Una aurora austral verde vista desde la Estación Espacial Internacional"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, auroras",
+    "url": "https://science.nasa.gov/sun/auroras/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Aurora_polar"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "llamarada-solar",
+  "slug": "llamarada-solar",
+  "nombre": "Llamarada solar",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Fenómeno solar",
+  "nivel": "C",
+  "resumen": "Una explosión en la superficie del Sol que libera energía como miles de millones de bombas.",
+  "datos": [
+   [
+    "Tipo",
+    "Fenómeno solar"
+   ],
+   [
+    "Clases",
+    "A, B, C, M y X (de menor a mayor)"
+   ],
+   [
+    "Efecto en la Tierra",
+    "Auroras y posibles apagones de radio"
+   ],
+   [
+    "Observada por",
+    "Satélite SDO de la NASA"
+   ],
+   [
+    "Duración",
+    "Minutos a horas"
+   ]
+  ],
+  "relacionados": [
+   "aurora",
+   "sol"
+  ],
+  "imagen": {
+   "commons": "File:X3.2 Solar flare on 2013-05-14 at four wavelengths.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Una llamarada solar fotografiada por SDO en cuatro longitudes de onda"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, SDO",
+    "url": "https://science.nasa.gov/mission/sdo/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Llamarada_solar"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "eclipse-solar",
+  "slug": "eclipse-solar",
+  "nombre": "Eclipse solar total",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Eclipse",
+  "nivel": "C",
+  "resumen": "La Luna cubre el disco del Sol y deja ver su corona durante unos minutos.",
+  "datos": [
+   [
+    "Tipo",
+    "Eclipse"
+   ],
+   [
+    "Causa",
+    "La Luna se interpone entre el Sol y la Tierra"
+   ],
+   [
+    "Duración de la totalidad",
+    "Hasta ≈ 7,5 minutos"
+   ],
+   [
+    "Corona",
+    "Visible solo durante la totalidad"
+   ],
+   [
+    "Frecuencia",
+    "Cada ≈ 18 meses en algún lugar"
+   ]
+  ],
+  "relacionados": [
+   "eclipse-lunar",
+   "luna",
+   "sol"
+  ],
+  "imagen": {
+   "commons": "File:Total Solar Eclipse 8-21-17.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Un eclipse solar total en 2017, con la corona del Sol alrededor de la Luna oscura"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, universo",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Eclipse_solar"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "eclipse-lunar",
+  "slug": "eclipse-lunar",
+  "nombre": "Eclipse lunar total",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Eclipse",
+  "nivel": "C",
+  "resumen": "La Luna entra en la sombra de la Tierra y se vuelve rojiza.",
+  "datos": [
+   [
+    "Tipo",
+    "Eclipse"
+   ],
+   [
+    "Causa",
+    "La Luna entra en la sombra de la Tierra"
+   ],
+   [
+    "Color",
+    "Rojizo por la luz que filtra la atmósfera"
+   ],
+   [
+    "Duración",
+    "Hasta ≈ 100 minutos de totalidad"
+   ],
+   [
+    "Se ve desde",
+    "Todo el lado nocturno de la Tierra"
+   ]
+  ],
+  "relacionados": [
+   "eclipse-solar",
+   "luna"
+  ],
+  "imagen": {
+   "commons": "File:Total Lunar Eclipse 28 09 2015.JPG",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Una Luna totalmente eclipsada, de color rojizo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, universo",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Eclipse_lunar"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "luz-zodiacal",
+  "slug": "luz-zodiacal",
+  "nombre": "Luz zodiacal",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Fenómeno óptico",
+  "nivel": "C",
+  "resumen": "Un tenue cono de luz que se ve antes del amanecer o tras el crepúsculo: luz del Sol reflejada por polvo interplanetario.",
+  "datos": [
+   [
+    "Tipo",
+    "Fenómeno óptico"
+   ],
+   [
+    "Causa",
+    "Luz solar dispersada por polvo interplanetario"
+   ],
+   [
+    "Cuándo se ve",
+    "Antes del amanecer o después del anochecer"
+   ],
+   [
+    "Dónde",
+    "Zonas con cielo muy oscuro"
+   ],
+   [
+    "Plano",
+    "Eclíptica"
+   ]
+  ],
+  "relacionados": [
+   "tierra",
+   "sol"
+  ],
+  "imagen": {
+   "commons": "File:Zodiacal Light Seen from Paranal.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La luz zodiacal sobre el observatorio de Paranal, un cono de luz tenue que sale del horizonte"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, luz zodiacal",
+    "url": "https://www.eso.org/public/images/potw1011a/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Luz_zodiacal"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nubes-noctilucentes",
+  "slug": "nubes-noctilucentes",
+  "nombre": "Nubes noctilucentes",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Fenómeno atmosférico",
+  "nivel": "C",
+  "resumen": "Las nubes más altas de la Tierra, a ≈ 80 km, que brillan en el crepúsculo.",
+  "datos": [
+   [
+    "Tipo",
+    "Fenómeno atmosférico"
+   ],
+   [
+    "Altura",
+    "≈ 80 km"
+   ],
+   [
+    "Composición",
+    "Cristales de hielo sobre polvo meteórico"
+   ],
+   [
+    "Cuándo se ven",
+    "Veranos, cerca de los polos"
+   ],
+   [
+    "Color",
+    "Azul eléctrico"
+   ]
+  ],
+  "relacionados": [
+   "aurora",
+   "tierra"
+  ],
+  "imagen": {
+   "commons": "File:Noctilucent clouds from ISS - 13-06-2012.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Nubes noctilucentes azuladas sobre el horizonte, fotografiadas desde la Estación Espacial Internacional"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, universo",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nubes_noctilucentes"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "perseidas",
+  "slug": "perseidas",
+  "nombre": "Lluvia de Perseidas",
+  "portal": "fenomenos",
+  "subgrupo": "Meteoros e impactos",
+  "tipo": "Lluvia de meteoros",
+  "nivel": "C",
+  "resumen": "La lluvia de meteoros más popular del hemisferio norte, que alcanza su máximo hacia el 12 de agosto.",
+  "datos": [
+   [
+    "Tipo",
+    "Lluvia de meteoros"
+   ],
+   [
+    "Origen",
+    "Restos del cometa Swift-Tuttle"
+   ],
+   [
+    "Máximo",
+    "Hacia el 12 de agosto"
+   ],
+   [
+    "Meteoros por hora",
+    "Hasta ≈ 100"
+   ],
+   [
+    "Radiante",
+    "Constelación de Perseo"
+   ]
+  ],
+  "relacionados": [
+   "halley"
+  ],
+  "imagen": {
+   "commons": "File:Perseid Meteor Shower (201508130001HQ).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Un meteoro de las Perseidas cruzando el cielo nocturno sobre árboles"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, meteoros",
+    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Perseidas"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "chelyabinsk",
+  "slug": "chelyabinsk",
+  "nombre": "Meteoro de Cheliábinsk",
+  "portal": "fenomenos",
+  "subgrupo": "Meteoros e impactos",
+  "tipo": "Impacto de asteroide",
+  "nivel": "C",
+  "resumen": "Un asteroide de unos 20 metros que explotó sobre Rusia en 2013 y rompió miles de ventanas.",
+  "datos": [
+   [
+    "Tipo",
+    "Impacto de asteroide"
+   ],
+   [
+    "Fecha",
+    "15 de febrero de 2013"
+   ],
+   [
+    "Lugar",
+    "Cheliábinsk, Rusia"
+   ],
+   [
+    "Tamaño",
+    "≈ 20 m"
+   ],
+   [
+    "Energía",
+    "≈ 500 kilotones"
+   ]
+  ],
+  "relacionados": [
+   "bennu",
+   "dimorphos"
+  ],
+  "imagen": {
+   "commons": "File:2013 Chelyabinsk meteor trace.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La estela del meteoro de Cheliábinsk cruzando el cielo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, universo",
+    "url": "https://science.nasa.gov/universe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Meteoro_de_Cheliábinsk"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "gran-mancha-roja",
+  "slug": "gran-mancha-roja",
+  "nombre": "Gran Mancha Roja",
+  "portal": "fenomenos",
+  "subgrupo": "Tormentas en otros mundos",
+  "tipo": "Tormenta gigante",
+  "nivel": "C",
+  "resumen": "Una tormenta de Júpiter más ancha que la Tierra, observada desde hace más de 150 años.",
+  "datos": [
+   [
+    "Lugar",
+    "Júpiter, hemisferio sur"
+   ],
+   [
+    "Ancho",
+    "≈ 16 000 km"
+   ],
+   [
+    "Vientos",
+    "Hasta ≈ 430 km/h"
+   ],
+   [
+    "Profundidad",
+    "≈ 300 a 500 km"
+   ],
+   [
+    "Observada",
+    "Desde hace más de 150 años"
+   ]
+  ],
+  "relacionados": [
+   "jupiter",
+   "juno",
+   "aurora"
+  ],
+  "imagen": {
+   "commons": "File:Jupiter's Great Red Spot - Juno Perijove 7.png",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La Gran Mancha Roja de Júpiter, vista por la sonda Juno"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Júpiter",
+    "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Gran_Mancha_Roja"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "hexagono-de-saturno",
+  "slug": "hexagono-de-saturno",
+  "nombre": "Hexágono de Saturno",
+  "portal": "fenomenos",
+  "subgrupo": "Tormentas en otros mundos",
+  "tipo": "Corriente en chorro",
+  "nivel": "C",
+  "resumen": "Una corriente de nubes con forma de hexágono perfecto alrededor del polo norte de Saturno.",
+  "datos": [
+   [
+    "Lugar",
+    "Polo norte de Saturno"
+   ],
+   [
+    "Ancho",
+    "≈ 29 000 km"
+   ],
+   [
+    "Cada lado",
+    "≈ 14 500 km"
+   ],
+   [
+    "Descubierto",
+    "Años 1980, sondas Voyager"
+   ],
+   [
+    "Estudiado por",
+    "Cassini"
+   ]
+  ],
+  "relacionados": [
+   "saturno",
+   "cassini",
+   "gran-mancha-roja"
+  ],
+  "imagen": {
+   "commons": "File:Saturn hexagonal north pole feature.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El hexágono de nubes que rodea el polo norte de Saturno"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Saturno",
+    "url": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Hexágono_de_Saturno"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "tormenta-de-polvo-marciana",
+  "slug": "tormenta-de-polvo-marciana",
+  "nombre": "Tormenta global de polvo en Marte",
+  "portal": "fenomenos",
+  "subgrupo": "Tormentas en otros mundos",
+  "tipo": "Tormenta de polvo",
+  "nivel": "C",
+  "resumen": "Tormentas de polvo que a veces cubren todo Marte durante semanas.",
+  "datos": [
+   [
+    "Lugar",
+    "Marte"
+   ],
+   [
+    "Duración",
+    "Semanas o meses"
+   ],
+   [
+    "Alcance",
+    "Pueden cubrir todo el planeta"
+   ],
+   [
+    "Caso conocido",
+    "Tormenta global de 2018, que dejó sin energía al róver Opportunity"
+   ],
+   [
+    "Observada por",
+    "Hubble y sondas en Marte"
+   ]
+  ],
+  "relacionados": [
+   "marte",
+   "curiosity",
+   "perseverance"
+  ],
+  "imagen": {
+   "commons": "File:Four views of the global dust storm (opo0131d).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Marte antes y durante una tormenta de polvo global, visto por el telescopio Hubble",
+   "zona": [
+    0,
+    0,
+    1,
+    0.42
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Marte",
+    "url": "https://science.nasa.gov/mars/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Tormenta_de_polvo_en_Marte"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "transito-de-venus",
+  "slug": "transito-de-venus",
+  "nombre": "Tránsito de Venus",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Tránsito planetario",
+  "nivel": "C",
+  "resumen": "Venus cruza como un punto negro por delante del Sol, un fenómeno que se repite cada 100 años o más.",
+  "datos": [
+   [
+    "Último",
+    "5 y 6 de junio de 2012"
+   ],
+   [
+    "Próximo",
+    "Diciembre de 2117"
+   ],
+   [
+    "Patrón",
+    "Dos tránsitos con 8 años de diferencia, luego más de un siglo"
+   ],
+   [
+    "Tamaño de Venus",
+    "≈ 1/30 del ancho del Sol"
+   ],
+   [
+    "Uso histórico",
+    "Medir la distancia de la Tierra al Sol"
+   ]
+  ],
+  "relacionados": [
+   "venus",
+   "sol",
+   "eclipse-solar"
+  ],
+  "imagen": {
+   "commons": "File:SDO's Ultra-high Definition View of 2012 Venus Transit (304 Angstrom Full Disc 02).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Venus pasando como un punto oscuro delante del Sol, visto por el observatorio SDO"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Venus",
+    "url": "https://science.nasa.gov/solar-system/planets/venus/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Tránsito_de_Venus"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "eyeccion-de-masa-coronal",
+  "slug": "eyeccion-de-masa-coronal",
+  "nombre": "Eyección de masa coronal",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Tormenta solar",
+  "nivel": "C",
+  "resumen": "Una enorme nube de gas del Sol, lanzada al espacio, que puede provocar auroras y apagones.",
+  "datos": [
+   [
+    "Origen",
+    "Corona del Sol"
+   ],
+   [
+    "Velocidad",
+    "≈ 250 a 3000 km/s"
+   ],
+   [
+    "Llegada a la Tierra",
+    "En 1 a 3 días"
+   ],
+   [
+    "Efecto",
+    "Tormentas geomagnéticas y auroras"
+   ],
+   [
+    "Caso famoso",
+    "Evento Carrington, 1859"
+   ]
+  ],
+  "relacionados": [
+   "llamarada-solar",
+   "aurora",
+   "sol"
+  ],
+  "imagen": {
+   "commons": "File:05 Coronal Mass Ejection (2819895025).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Una eyección de masa coronal saliendo del Sol, vista por la sonda SOHO",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, el Sol",
+    "url": "https://science.nasa.gov/sun/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Eyección_de_masa_coronal"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "leonidas",
+  "slug": "leonidas",
+  "nombre": "Leónidas",
+  "portal": "fenomenos",
+  "subgrupo": "Meteoros e impactos",
+  "tipo": "Lluvia de meteoros",
+  "nivel": "C",
+  "resumen": "Una lluvia de meteoros de noviembre que, cada 33 años, puede convertirse en una tormenta.",
+  "datos": [
+   [
+    "Máximo",
+    "17 y 18 de noviembre"
+   ],
+   [
+    "Origen",
+    "Cometa Tempel-Tuttle"
+   ],
+   [
+    "Radiante",
+    "Constelación de Leo"
+   ],
+   [
+    "Velocidad",
+    "≈ 71 km/s"
+   ],
+   [
+    "Tormentas",
+    "1833, 1966 y 1999 a 2002"
+   ]
+  ],
+  "relacionados": [
+   "perseidas",
+   "halley",
+   "leo"
+  ],
+  "imagen": {
+   "commons": "File:Four views of the Leonid meteor shower of 1966 Noao-4127A.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Cuatro vistas de la gran lluvia de Leónidas de 1966"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, meteoros",
+    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Leónidas"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "supernova-de-tycho",
+  "slug": "supernova-de-tycho",
+  "nombre": "Supernova de Tycho",
+  "portal": "fenomenos",
+  "subgrupo": "Explosiones estelares",
+  "tipo": "Resto de supernova",
+  "nivel": "C",
+  "resumen": "Los restos de la explosión de 1572 que Tycho Brahe observó en Casiopea.",
+  "datos": [
+   [
+    "Año",
+    "1572"
+   ],
+   [
+    "Constelación",
+    "Casiopea"
+   ],
+   [
+    "Distancia",
+    "≈ 8000 años luz"
+   ],
+   [
+    "Tipo",
+    "Supernova de tipo Ia"
+   ],
+   [
+    "Observada por",
+    "Tycho Brahe y muchos más"
+   ]
+  ],
+  "relacionados": [
+   "supernova-de-kepler",
+   "nebulosa-del-cangrejo",
+   "casiopea"
+  ],
+  "imagen": {
+   "commons": "File:Tycho-supernova-xray.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Los restos de la supernova de Tycho vistos en rayos X por el telescopio Chandra"
+  },
+  "fuentes": [
+   {
+    "nombre": "Chandra, Tycho",
+    "url": "https://chandra.si.edu/photo/2011/tycho/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/SN_1572"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "halo-solar",
+  "slug": "halo-solar",
+  "nombre": "Halo solar",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Fenómeno óptico",
+  "nivel": "C",
+  "resumen": "Un anillo de luz alrededor del Sol, formado por cristales de hielo en las nubes altas.",
+  "datos": [
+   [
+    "Radio",
+    "22° alrededor del Sol"
+   ],
+   [
+    "Causa",
+    "Cristales de hielo hexagonales"
+   ],
+   [
+    "Nube",
+    "Cirros, a gran altura"
+   ],
+   [
+    "Rasgos",
+    "Borde interior rojizo, a veces «soles falsos»"
+   ],
+   [
+    "Cuándo",
+    "Cualquier época, con cirros"
+   ]
+  ],
+  "relacionados": [
+   "eclipse-solar",
+   "luz-zodiacal",
+   "aurora"
+  ],
+  "imagen": {
+   "commons": "File:Solar halo over Colorado, U.S.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Un anillo luminoso de 22 grados alrededor del Sol"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, la Tierra",
+    "url": "https://science.nasa.gov/earth/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Halo_(fenómeno_óptico)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cassiopeia-a",
+  "slug": "cassiopeia-a",
+  "nombre": "Casiopea A",
+  "portal": "fenomenos",
+  "subgrupo": "Explosiones estelares",
+  "tipo": "Resto de supernova",
+  "nivel": "C",
+  "resumen": "Los restos de una estrella que explotó hace unos 350 años: la fuente de radio más brillante del cielo.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 11 000 años luz"
+   ],
+   [
+    "Constelación",
+    "Casiopea"
+   ],
+   [
+    "Edad",
+    "≈ 350 años (sin confirmar)"
+   ],
+   [
+    "Tipo",
+    "Resto de supernova"
+   ],
+   [
+    "Imagen",
+    "Webb y Spitzer"
+   ]
+  ],
+  "relacionados": [
+   "supernova-de-tycho",
+   "nebulosa-del-cangrejo",
+   "casiopea"
+  ],
+  "imagen": {
+   "commons": "File:Cassiopeia A (Spitzer and Webb image) (weic2624c).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Casiopea A, los restos de una supernova vistos por Webb y Spitzer",
+   "zona": [
+    0.5,
+    0.5,
+    1,
+    1
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/mission/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Casiopea_A"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "duendes-rojos",
+  "slug": "duendes-rojos",
+  "nombre": "Duendes rojos",
+  "portal": "fenomenos",
+  "subgrupo": "En la Tierra y el cielo cercano",
+  "tipo": "Fenómeno atmosférico",
+  "nivel": "C",
+  "resumen": "Destellos rojos que saltan hacia arriba, sobre las tormentas, durante milésimas de segundo.",
+  "datos": [
+   [
+    "Tipo",
+    "Fenómeno luminoso transitorio"
+   ],
+   [
+    "Altura",
+    "≈ 50 a 90 km"
+   ],
+   [
+    "Duración",
+    "Milésimas de segundo"
+   ],
+   [
+    "Color",
+    "Rojo"
+   ],
+   [
+    "Registro",
+    "Primera foto en 1989 (por casualidad)"
+   ]
+  ],
+  "relacionados": [
+   "aurora",
+   "nubes-noctilucentes",
+   "llamarada-solar"
+  ],
+  "imagen": {
+   "commons": "File:Paranal red sprites (150127paranal2419 rs).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Duendes rojos sobre una tormenta, fotografiados sobre el observatorio de Paranal, en Chile",
+   "zona": [
+    0.3,
+    0.3,
+    0.7,
+    0.85
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Tierra",
+    "url": "https://science.nasa.gov/earth/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Duende_rojo"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]

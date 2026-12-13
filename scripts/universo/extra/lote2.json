@@ -1,0 +1,54 @@
+{
+"vega": [
+"Vega gira tan rápido, una vuelta en unas 16 horas, que está achatada en los polos y es más caliente allí que en el ecuador. Fue la primera estrella, además del Sol, que se fotografió, en 1850.",
+"En 1983 el satélite IRAS detectó que irradiaba más infrarrojo del esperado: era un disco de polvo, uno de los primeros hallados alrededor de una estrella normal. Por la precesión de la Tierra, Vega será la estrella polar dentro de unos 12 000 años."
+],
+"epsilon-eridani": [
+"Epsilon Eridani es mucho más joven que el Sol y por eso es un buen modelo de cómo era el Sistema Solar en su infancia: tiene un cinturón de escombros parecido al de asteroides y otro más externo, como el de Kuiper.",
+"Su planeta, Epsilon Eridani b, se descubrió en 2000 por el método de la velocidad radial y se cree que orbita cerca del cinturón interno. Fue una de las primeras estrellas cercanas en las que se buscó señales de civilizaciones, en el proyecto Ozma (1960)."
+],
+"ross-128": [
+"Ross 128 es una enana roja inusualmente tranquila: casi no tiene llamaradas, algo que favorece a sus planetas. Su planeta b se descubrió en 2017 con el instrumento HARPS, de ESO, y recibe sobre 1,4 veces la luz que recibe la Tierra.",
+"Se acerca al Sol: dentro de unos 79 000 años será la estrella más cercana (sin confirmar el valor exacto), por delante de Próxima Centauri."
+],
+"luhman-16": [
+"Las enanas marrones tienen más masa que los planetas, pero no la suficiente para fusionar hidrógeno como las estrellas. Luhman 16 se descubrió en 2013 en imágenes del telescopio espacial WISE y fue el descubrimiento más cercano en casi un siglo.",
+"Al estar tan cerca, se ha podido hacer un «mapa» de las nubes de una de las dos: en 2014 se publicó el primer mapa del clima de una enana marrón, con manchas claras y oscuras."
+],
+"gliese-581": [
+"Gliese 581 fue en 2007 el centro de la atención: el planeta c parecía estar en la zona donde el agua puede ser líquida, aunque después se vio que probablemente es demasiado caliente. Otros planetas del sistema, como g y d, han sido muy discutidos y no están confirmados.",
+"Es un ejemplo de lo difícil que resulta confirmar planetas pequeños: las señales de estrellas activas pueden imitarlos."
+],
+"r136a1": [
+"R136a1 está en el cúmulo R136, en el centro de la nebulosa de la Tarántula, la región de formación de estrellas más activa del Grupo Local. Durante años se discutió si era una sola estrella o varias; en 2022, imágenes del instrumento Zorro del telescopio Gemini Sur reforzaron que es una sola.",
+"Su masa actual se calcula en unas 200 veces la del Sol, aunque otros estudios dan cifras diferentes. Pierde masa rápidamente con vientos estelares muy intensos y acabará como supernova."
+],
+"pistol-star": [
+"La Estrella de la Pistola está rodeada de la nebulosa de la Pistola, formada por gas que la estrella expulsó en erupciones pasadas, la última hace unos 4000 años. Está escondida tras polvo del centro de la galaxia y solo se ve en infrarrojo.",
+"Hay un gran debate sobre su masa y su edad, por eso aquí se da solo su luminosidad. Es una variable luminosa azul, un tipo de estrella muy inestable."
+],
+"mu-cephei": [
+"William Herschel la describió en 1782 como «de un color granate muy intenso», y de ahí el nombre. Es una supergigante roja variable cuyo brillo cambia sin un patrón fijo.",
+"Es una de las estrellas más grandes de la Vía Láctea visibles a simple vista, aunque está lejos y se ve débil. Si estuviese en el lugar del Sol, su superficie llegaría más allá de la órbita de Júpiter."
+],
+"uy-scuti": [
+"UY Scuti fue durante años la candidata a estrella más grande conocida, con un radio estimado en 1700 veces el del Sol. Estudios más recientes, con datos del satélite Gaia, bajaron el cálculo a unas 900 veces.",
+"Hay otras estrellas con radios aún mayores en algunos estudios, por lo que el «récord» depende del método de medición. Es una variable que cambia de brillo cada unos 740 días (sin confirmar)."
+],
+"alnitak": [
+"Alnitak es la más oriental de las Tres Marías, el Cinturón de Orión. Su nombre viene del árabe y significa «el cinturón». Se compone de al menos tres estrellas, y la principal es una supergigante azul muy caliente.",
+"Su luz ultravioleta hace brillar a la nebulosa de la Llama, que está muy cerca de ella, y la nebulosa Cabeza de Caballo está al lado. Se ve a simple vista en el cielo, pero la nebulosidad solo con telescopios o fotos de larga exposición."
+],
+"mizar": [
+"Mizar y Alcor eran una prueba de vista en la antigüedad: quien podía distinguir las dos estrellas separadas tenía buena agudeza visual. Con un telescopio, Mizar se ve como doble, y fue la primera estrella doble telescópica, descubierta en el siglo XVII.",
+"En 1889, Edward Pickering descubrió que Mizar A es una binaria espectroscópica, la primera descubierta. Hoy se sabe que Mizar tiene cuatro estrellas y Alcor, dos."
+],
+"tabby": [
+"La estrella fue descubierta por voluntarios del proyecto Planet Hunters que miraban datos del telescopio Kepler. La astrónoma Tabetha Boyajian publicó el estudio en 2015, y por eso se llama también «estrella de Boyajian».",
+"Las explicaciones más aceptadas hablan de nubes de polvo. La idea de una estructura artificial se estudió, pero no hay pruebas, y las observaciones en distintos colores apoyan el polvo."
+],
+"gamma-cassiopeiae": [
+"Gamma Cassiopeiae es el prototipo de un grupo de estrellas llamadas «Gamma Cas», que giran tan rápido que lanzan material y forman un disco a su alrededor. Su brillo cambia de forma irregular.",
+"En 1866, Angelo Secchi observó que su espectro tenía líneas brillantes, uno de los primeros indicios de estrellas con un disco de gas. También emite rayos X de forma inusual."
+]
+}

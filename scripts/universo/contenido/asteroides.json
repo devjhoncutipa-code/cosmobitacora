@@ -1,0 +1,1180 @@
+[
+ {
+  "id": "vesta",
+  "slug": "vesta",
+  "nombre": "Vesta",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide",
+  "nivel": "B",
+  "resumen": "El segundo cuerpo más masivo del cinturón de asteroides, con una montaña casi tan alta como el Everest triplicado.",
+  "descripcion": "Vesta es un protoplaneta casi intacto: tiene corteza, manto y núcleo, como un planeta rocoso en miniatura. En su polo sur hay una cuenca de impacto llamada Rheasilvia, de unos 500 km, cuyo pico central se eleva más de 20 km. Muchos meteoritos que caen a la Tierra vienen de Vesta. La sonda Dawn la orbitó entre 2011 y 2012 antes de viajar a Ceres.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide del cinturón principal"
+   ],
+   [
+    "Diámetro",
+    "≈ 525 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 353 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "3,63 años terrestres"
+   ],
+   [
+    "Día",
+    "5,3 horas"
+   ],
+   [
+    "Cráter mayor",
+    "Rheasilvia, ≈ 500 km"
+   ],
+   [
+    "Visitado por",
+    "Dawn (2011–2012)"
+   ]
+  ],
+  "curiosidades": [
+   "Es el único asteroide que a veces se ve a simple vista desde la Tierra.",
+   "Su pico central supera los 20 km, de los más altos del Sistema Solar."
+  ],
+  "relacionados": [
+   "ceres",
+   "pallas",
+   "hygiea",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:Vesta as seen with the Dawn spacecraft (ann14003b).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Vesta, un asteroide con un enorme cráter en su polo sur"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(4)_Vesta"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "pallas",
+  "slug": "pallas",
+  "nombre": "Pallas",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide",
+  "nivel": "C",
+  "resumen": "El tercer asteroide más grande, con una órbita muy inclinada respecto al plano del Sistema Solar.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide del cinturón principal"
+   ],
+   [
+    "Diámetro",
+    "≈ 510 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 414 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "4,6 años terrestres"
+   ],
+   [
+    "Inclinación de la órbita",
+    "≈ 34°"
+   ]
+  ],
+  "relacionados": [
+   "vesta",
+   "ceres",
+   "hygiea"
+  ],
+  "imagen": {
+   "commons": "File:Potw1749a Pallas crop.png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Pallas fotografiado por el instrumento SPHERE del telescopio VLT"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(2)_Pallas"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "hygiea",
+  "slug": "hygiea",
+  "nombre": "Higía",
+  "alias": [
+   "Hygiea"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide",
+  "nivel": "C",
+  "resumen": "El cuarto asteroide más grande y el más redondo de los de su tipo: podría ser un planeta enano.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide del cinturón principal"
+   ],
+   [
+    "Diámetro",
+    "≈ 430 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 470 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "5,6 años terrestres"
+   ],
+   [
+    "Forma",
+    "Casi esférica"
+   ]
+  ],
+  "relacionados": [
+   "vesta",
+   "ceres",
+   "pallas"
+  ],
+  "imagen": {
+   "commons": "File:SPHERE image of Hygiea (eso1918a).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Higía fotografiado con el telescopio VLT"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(10)_Higia"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "eros",
+  "slug": "eros",
+  "nombre": "Eros",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide cercano a la Tierra",
+  "nivel": "B",
+  "resumen": "Un asteroide cercano a la Tierra con forma de papa alargada, el primero en ser orbitado y en recibir una nave.",
+  "descripcion": "Eros mide unos 34 km de largo y es uno de los asteroides cercanos a la Tierra más grandes. Su órbita cruza la de Marte pero no representa peligro conocido. La sonda NEAR Shoemaker lo orbitó durante un año y, en febrero de 2001, aterrizó sobre él, aunque no estaba diseñada para eso. Fue la primera nave en posarse en un asteroide.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide cercano a la Tierra"
+   ],
+   [
+    "Tamaño",
+    "≈ 34 × 11 × 11 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 218 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "1,76 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "1898, Gustav Witt"
+   ],
+   [
+    "Visitado por",
+    "NEAR Shoemaker (2000–2001)"
+   ]
+  ],
+  "curiosidades": [
+   "La nave NEAR Shoemaker aterrizó en él sin estar diseñada para posarse, y siguió funcionando.",
+   "Se acerca a unos 22 millones de km de la Tierra."
+  ],
+  "relacionados": [
+   "vesta",
+   "itokawa",
+   "bennu"
+  ],
+  "imagen": {
+   "commons": "File:Eros - PIA02923 (color).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Eros, un asteroide alargado con cráteres"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(433)_Eros"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ida",
+  "slug": "ida",
+  "nombre": "Ida",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide",
+  "nivel": "C",
+  "resumen": "El asteroide donde se descubrió, por primera vez, una luna que lo acompaña: Dactyl.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide del cinturón principal"
+   ],
+   [
+    "Longitud",
+    "≈ 54 km"
+   ],
+   [
+    "Luna",
+    "Dactyl, ≈ 1,4 km"
+   ],
+   [
+    "Visitado por",
+    "Galileo (1993)"
+   ],
+   [
+    "Año (órbita)",
+    "4,8 años terrestres"
+   ]
+  ],
+  "relacionados": [
+   "gaspra",
+   "mathilde",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:Ida and Dactyl by Galileo (P-44131).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Ida y su pequeña luna Dactyl, fotografiados por la sonda Galileo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(243)_Ida"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "mathilde",
+  "slug": "mathilde",
+  "nombre": "Mathilde",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide",
+  "nivel": "C",
+  "resumen": "Un asteroide muy oscuro y poroso, fotografiado de cerca por NEAR Shoemaker en 1997.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide carbonáceo"
+   ],
+   [
+    "Diámetro",
+    "≈ 52 km"
+   ],
+   [
+    "Visitado por",
+    "NEAR Shoemaker (1997)"
+   ],
+   [
+    "Rotación",
+    "Muy lenta, ≈ 17 días"
+   ],
+   [
+    "Densidad",
+    "Muy baja, es muy poroso"
+   ]
+  ],
+  "relacionados": [
+   "ida",
+   "gaspra",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:253 Mathilde HQ.png",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Mathilde, un asteroide muy oscuro con grandes cráteres"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(253)_Mathilde"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "gaspra",
+  "slug": "gaspra",
+  "nombre": "Gaspra",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide",
+  "nivel": "C",
+  "resumen": "El primer asteroide fotografiado desde una nave espacial, la Galileo, en 1991.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide del cinturón principal"
+   ],
+   [
+    "Longitud",
+    "≈ 18 km"
+   ],
+   [
+    "Visitado por",
+    "Galileo (1991)"
+   ],
+   [
+    "Año (órbita)",
+    "3,3 años terrestres"
+   ],
+   [
+    "Rotación",
+    "≈ 7 horas"
+   ]
+  ],
+  "relacionados": [
+   "ida",
+   "mathilde",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:Galileo Gaspra Mosaic.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Gaspra, el primer asteroide fotografiado de cerca"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(951)_Gaspra"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "itokawa",
+  "slug": "itokawa",
+  "nombre": "Itokawa",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide cercano a la Tierra",
+  "nivel": "C",
+  "resumen": "Un asteroide de unos 500 metros, del que la sonda japonesa Hayabusa trajo la primera muestra a la Tierra.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide cercano a la Tierra"
+   ],
+   [
+    "Longitud",
+    "≈ 535 m"
+   ],
+   [
+    "Estructura",
+    "Montón de escombros"
+   ],
+   [
+    "Visitado por",
+    "Hayabusa (2005)"
+   ],
+   [
+    "Muestra devuelta",
+    "2010"
+   ]
+  ],
+  "relacionados": [
+   "ryugu",
+   "bennu",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:Asteroid (25143) Itokawa seen in close-up (eso1405c).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Itokawa, un asteroide pequeño formado por rocas sueltas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(25143)_Itokawa"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ryugu",
+  "slug": "ryugu",
+  "nombre": "Ryugu",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide cercano a la Tierra",
+  "nivel": "B",
+  "resumen": "Un asteroide oscuro con forma de peonza, del que Hayabusa2 trajo muestras a la Tierra en 2020.",
+  "descripcion": "Ryugu mide cerca de un kilómetro y tiene forma de peonza, con un borde ecuatorial marcado. Es muy oscuro y rico en carbono. La sonda japonesa Hayabusa2 llegó en 2018, lanzó explosivos para abrir un cráter artificial y recogió muestras de su interior. La cápsula volvió a la Tierra en diciembre de 2020. En las muestras se han hallado aminoácidos, ingredientes básicos de la vida.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide cercano a la Tierra"
+   ],
+   [
+    "Diámetro",
+    "≈ 1 km"
+   ],
+   [
+    "Forma",
+    "De peonza"
+   ],
+   [
+    "Año (órbita)",
+    "1,3 años terrestres"
+   ],
+   [
+    "Visitado por",
+    "Hayabusa2 (2018–2019)"
+   ],
+   [
+    "Muestra devuelta",
+    "Diciembre de 2020"
+   ]
+  ],
+  "curiosidades": [
+   "Hayabusa2 hizo un cráter artificial en él para recoger material oculto bajo la superficie.",
+   "En sus muestras aparecieron más de veinte aminoácidos."
+  ],
+  "relacionados": [
+   "itokawa",
+   "bennu",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:162173 Ryugu brightened.png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Ryugu, un asteroide con forma de peonza, visto por Hayabusa2"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(162173)_Ryugu"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "bennu",
+  "slug": "bennu",
+  "nombre": "Bennu",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide cercano a la Tierra",
+  "nivel": "B",
+  "resumen": "Un asteroide de medio kilómetro cuyas muestras llegaron a la Tierra en 2023 con la misión OSIRIS-REx.",
+  "descripcion": "Bennu mide unos 490 metros y está cubierto de rocas. La nave OSIRIS-REx de la NASA lo orbitó durante dos años y, en 2020, recogió muestras con un breve toque en su superficie. La cápsula aterrizó en Utah en septiembre de 2023. Se calcula una pequeña probabilidad de que Bennu choque con la Tierra en el siglo XXII, de alrededor de 1 en 2700, por lo que se le vigila.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide cercano a la Tierra"
+   ],
+   [
+    "Diámetro",
+    "≈ 490 m"
+   ],
+   [
+    "Forma",
+    "De peonza"
+   ],
+   [
+    "Año (órbita)",
+    "1,2 años terrestres"
+   ],
+   [
+    "Visitado por",
+    "OSIRIS-REx (2018–2021)"
+   ],
+   [
+    "Muestra devuelta",
+    "24 de septiembre de 2023"
+   ]
+  ],
+  "curiosidades": [
+   "La nave se hundió en el material de la superficie más de lo previsto: Bennu es como una piscina de bolas de rocas.",
+   "La probabilidad de impacto en 2182 es de aproximadamente 1 en 2700."
+  ],
+  "relacionados": [
+   "ryugu",
+   "itokawa",
+   "dimorphos"
+  ],
+  "imagen": {
+   "commons": "File:Bennu mosaic OSIRIS-REx (square).png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Bennu, un asteroide con forma de peonza cubierto de rocas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(101955)_Bennu"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "dimorphos",
+  "slug": "dimorphos",
+  "nombre": "Dimorphos",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Luna de asteroide",
+  "nivel": "B",
+  "resumen": "La pequeña luna del asteroide Didymos, a la que la nave DART desvió su órbita en 2022 como prueba de defensa planetaria.",
+  "descripcion": "Dimorphos mide unos 160 metros y gira alrededor de Didymos. El 26 de septiembre de 2022 la nave DART de la NASA chocó a propósito contra él, en el primer ensayo real de defensa planetaria. El impacto acortó su órbita de 11 h 55 min a unos 11 h 23 min, mucho más de lo esperado. Hubble y otros telescopios fotografiaron la nube de escombros que salió despedida.",
+  "datos": [
+   [
+    "Tipo",
+    "Luna de un asteroide"
+   ],
+   [
+    "Diámetro",
+    "≈ 160 m"
+   ],
+   [
+    "Asteroide principal",
+    "Didymos"
+   ],
+   [
+    "Órbita antes del impacto",
+    "≈ 11 h 55 min"
+   ],
+   [
+    "Órbita después",
+    "≈ 11 h 23 min"
+   ],
+   [
+    "Misión",
+    "DART (impacto el 26-09-2022)"
+   ]
+  ],
+  "curiosidades": [
+   "Fue la primera vez que la humanidad cambió la órbita de un cuerpo celeste.",
+   "Didymos y Dimorphos no representaban ningún peligro para la Tierra."
+  ],
+  "relacionados": [
+   "bennu",
+   "ryugu",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:Dimorphos from DART aprox. 3 sec before impact.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Dimorphos, la pequeña luna del asteroide Didymos, a pocos segundos del impacto de la nave DART"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, misión DART",
+    "url": "https://science.nasa.gov/mission/dart/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(65803)_Didymos"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "psyche",
+  "slug": "psyche",
+  "nombre": "Psyche",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide metálico",
+  "nivel": "B",
+  "resumen": "Un asteroide rico en metal que podría ser el núcleo expuesto de un protoplaneta antiguo.",
+  "descripcion": "Psyche es uno de los asteroides más masivos del cinturón principal y parece estar hecho en gran parte de hierro y níquel. Algunos científicos creen que es el núcleo de un protoplaneta que perdió su capa exterior en choques violentos. La misión Psyche de la NASA salió en octubre de 2023 y llegará hacia 2029 para averiguarlo. Sería la primera visita a un cuerpo de este tipo.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide metálico (tipo M)"
+   ],
+   [
+    "Diámetro",
+    "≈ 220 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 438 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 5 años terrestres"
+   ],
+   [
+    "Composición",
+    "Probablemente hierro y níquel"
+   ],
+   [
+    "Misión",
+    "Psyche (NASA), llegada hacia 2029"
+   ]
+  ],
+  "curiosidades": [
+   "Puede ser el núcleo desnudo de un mundo que nunca llegó a formarse del todo.",
+   "Si fuera de metal puro, su valor en la Tierra no tendría comparación."
+  ],
+  "relacionados": [
+   "vesta",
+   "ceres",
+   "bennu"
+  ],
+  "imagen": {
+   "commons": "File:Psyche asteroid (Artist's Concept) (1).png",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de Psyche, un asteroide metálico"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, misión Psyche",
+    "url": "https://science.nasa.gov/mission/psyche/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(16)_Psique"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "lutetia",
+  "slug": "lutetia",
+  "nombre": "Lutetia",
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide",
+  "nivel": "C",
+  "resumen": "Un asteroide grande y antiguo, sobrevolado por la sonda europea Rosetta en 2010.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide del cinturón principal"
+   ],
+   [
+    "Tamaño",
+    "≈ 121 × 101 × 75 km"
+   ],
+   [
+    "Visitado por",
+    "Rosetta (2010)"
+   ],
+   [
+    "Año (órbita)",
+    "3,8 años terrestres"
+   ],
+   [
+    "Superficie",
+    "Cubierta de polvo y cráteres"
+   ]
+  ],
+  "relacionados": [
+   "vesta",
+   "ida",
+   "pallas"
+  ],
+  "imagen": {
+   "commons": "File:An image of the strange asteroid Lutetia from the ESA Rosetta probe.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Lutetia, un asteroide con cráteres, fotografiado por la sonda Rosetta"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(21)_Lutetia"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "oumuamua",
+  "slug": "oumuamua",
+  "nombre": "ʻOumuamua",
+  "alias": [
+   "Oumuamua",
+   "1I/ʻOumuamua"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Objeto interestelar",
+  "nivel": "C",
+  "resumen": "El primer objeto interestelar detectado dentro del Sistema Solar, en 2017.",
+  "datos": [
+   [
+    "Tipo",
+    "Objeto interestelar"
+   ],
+   [
+    "Tamaño",
+    "≈ 400 × 40 m (estimado, sin confirmar)"
+   ],
+   [
+    "Detectado",
+    "19 de octubre de 2017, Pan-STARRS"
+   ],
+   [
+    "Forma",
+    "Alargada, con rotación irregular"
+   ],
+   [
+    "Nombre",
+    "«Mensajero» en idioma hawaiano"
+   ]
+  ],
+  "relacionados": [
+   "eros",
+   "itokawa"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of the interstellar asteroid `Oumuamua.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de ʻOumuamua, un objeto alargado que cruza el espacio"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, ʻOumuamua",
+    "url": "https://science.nasa.gov/solar-system/comets/oumuamua/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/ʻOumuamua"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "apofis",
+  "slug": "apofis",
+  "nombre": "Apofis",
+  "alias": [
+   "99942 Apophis",
+   "Apophis"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide cercano a la Tierra",
+  "nivel": "C",
+  "resumen": "Un asteroide de unos 340 m que pasará a unos 32 000 km de la Tierra el 13 de abril de 2029, sin riesgo de choque.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide cercano a la Tierra"
+   ],
+   [
+    "Diámetro",
+    "≈ 340 m"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 0,89 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "2004, Kitt Peak (Arizona)"
+   ],
+   [
+    "Visita prevista",
+    "OSIRIS-APEX (NASA)"
+   ]
+  ],
+  "relacionados": [
+   "bennu",
+   "didymos",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:PIA24168-Asteroid-99942Apophis-RadarImages-20210326.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Imágenes de radar del asteroide Apofis",
+   "zona": [
+    0,
+    0.12,
+    1,
+    0.8
+   ],
+   "licencia": "Public domain"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Apofis",
+    "url": "https://science.nasa.gov/solar-system/asteroids/apophis/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(99942)_Apofis"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kleopatra",
+  "slug": "kleopatra",
+  "nombre": "Kleopatra",
+  "alias": [
+   "216 Kleopatra"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide metálico",
+  "nivel": "C",
+  "resumen": "Un asteroide metálico con forma de hueso de perro y dos pequeñas lunas.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide metálico (tipo M)"
+   ],
+   [
+    "Longitud",
+    "≈ 270 km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 4,7 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "1880, Johann Palisa"
+   ],
+   [
+    "Lunas",
+    "Alexhelios y Cleoselene"
+   ]
+  ],
+  "relacionados": [
+   "vesta",
+   "psyche",
+   "eros"
+  ],
+  "imagen": {
+   "commons": "File:Kleopatra VLT-SPHERE - eso2113a.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Kleopatra, un asteroide con forma de hueso de perro, visto por el telescopio VLT",
+   "zona": [
+    0.5,
+    0,
+    0.667,
+    0.5
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, Kleopatra",
+    "url": "https://www.eso.org/public/news/eso2113/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(216)_Kleopatra"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "steins",
+  "slug": "steins",
+  "nombre": "Šteins",
+  "alias": [
+   "2867 Šteins",
+   "Steins"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide",
+  "nivel": "C",
+  "resumen": "Un asteroide de unos 5 km con forma de diamante, fotografiado por la sonda Rosetta en 2008.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide del cinturón principal"
+   ],
+   [
+    "Tamaño",
+    "≈ 6,7 × 5,8 × 4,5 km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 3,6 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "1969, Nikolai Chernykh"
+   ],
+   [
+    "Visitado por",
+    "Rosetta (5 de septiembre de 2008)"
+   ]
+  ],
+  "relacionados": [
+   "lutetia",
+   "mathilde",
+   "c67p"
+  ],
+  "imagen": {
+   "commons": "File:2867 Šteins by Rosetta (reprocessed).png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Šteins, un asteroide con forma de diamante, visto por la sonda Rosetta"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESA, Šteins",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Rosetta_s_asteroid_target_Steins"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(2867)_Šteins"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "toutatis",
+  "slug": "toutatis",
+  "nombre": "Toutatis",
+  "alias": [
+   "4179 Toutatis"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide cercano a la Tierra",
+  "nivel": "C",
+  "resumen": "Un asteroide en forma de cacahuate que gira dando tumbos, sin un eje fijo.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide cercano a la Tierra"
+   ],
+   [
+    "Tamaño",
+    "≈ 4,6 × 2,4 × 1,9 km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 4 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "1989, Christian Pollas"
+   ],
+   [
+    "Visitado por",
+    "Chang'e 2 (13 de diciembre de 2012)"
+   ]
+  ],
+  "relacionados": [
+   "itokawa",
+   "eros",
+   "apofis"
+  ],
+  "imagen": {
+   "commons": "File:Asteroid 4179 Toutatis close-up.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Toutatis, un asteroide alargado con dos lóbulos, visto por la sonda china Chang'e 2"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(4179)_Toutatis"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "didymos",
+  "slug": "didymos",
+  "nombre": "Didymos",
+  "alias": [
+   "65803 Didymos"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide binario",
+  "nivel": "C",
+  "resumen": "El asteroide doble donde la misión DART probó, en 2022, cómo desviar un asteroide.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide binario"
+   ],
+   [
+    "Diámetro",
+    "≈ 780 m"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 2,1 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "1996, programa Spacewatch"
+   ],
+   [
+    "Visitado por",
+    "DART (26 de septiembre de 2022)"
+   ]
+  ],
+  "relacionados": [
+   "dimorphos",
+   "bennu",
+   "apofis"
+  ],
+  "imagen": {
+   "commons": "File:Last image showing all of Didymos & Dimorphos by DART.png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Didymos y su pequeña luna Dimorphos, vistos por la sonda DART poco antes del impacto"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, DART",
+    "url": "https://science.nasa.gov/mission/dart/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(65803)_Didymos"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "dinkinesh",
+  "slug": "dinkinesh",
+  "nombre": "Dinkinesh",
+  "alias": [
+   "152830 Dinkinesh"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Asteroides",
+  "tipo": "Asteroide binario de contacto",
+  "nivel": "C",
+  "resumen": "Un asteroide pequeño que sorprendió a la sonda Lucy en 2023: tenía una luna, y la luna era doble.",
+  "datos": [
+   [
+    "Tipo",
+    "Asteroide del cinturón principal"
+   ],
+   [
+    "Diámetro",
+    "≈ 0,7 km"
+   ],
+   [
+    "Luna",
+    "Selam, formada por dos lóbulos unidos"
+   ],
+   [
+    "Descubierto",
+    "1999, programa LINEAR"
+   ],
+   [
+    "Visitado por",
+    "Lucy (1 de noviembre de 2023)"
+   ]
+  ],
+  "relacionados": [
+   "didymos",
+   "dimorphos",
+   "itokawa"
+  ],
+  "imagen": {
+   "commons": "File:Dinkinesh First Look L'LORRI.png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Dinkinesh, un pequeño asteroide, fotografiado por la sonda Lucy"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Lucy",
+    "url": "https://science.nasa.gov/mission/lucy/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/(152830)_Dinkinesh"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]

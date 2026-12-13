@@ -1,0 +1,1386 @@
+[
+ {
+  "id": "sputnik-1",
+  "slug": "sputnik-1",
+  "nombre": "Sputnik 1",
+  "portal": "misiones",
+  "subgrupo": "Pioneros",
+  "tipo": "Satélite artificial",
+  "nivel": "C",
+  "resumen": "El primer satélite artificial, lanzado por la Unión Soviética el 4 de octubre de 1957.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite artificial"
+   ],
+   [
+    "Lanzamiento",
+    "4 de octubre de 1957"
+   ],
+   [
+    "Agencia",
+    "Unión Soviética"
+   ],
+   [
+    "Peso",
+    "≈ 83,6 kg"
+   ],
+   [
+    "Duración en órbita",
+    "≈ 3 meses"
+   ]
+  ],
+  "relacionados": [
+   "apolo-11",
+   "voyager"
+  ],
+  "imagen": {
+   "commons": "File:Sputnik 1 satellite replica.png",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Réplica del Sputnik 1, una esfera metálica con cuatro antenas largas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Sputnik",
+    "url": "https://www.nasa.gov/history/sputnik/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Sputnik_1"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "apolo-11",
+  "slug": "apolo-11",
+  "nombre": "Apolo 11",
+  "portal": "misiones",
+  "subgrupo": "Exploración humana",
+  "tipo": "Misión tripulada",
+  "nivel": "B",
+  "resumen": "La primera misión en que personas caminaron sobre la Luna, el 20 de julio de 1969.",
+  "descripcion": "Apolo 11 llevó a Neil Armstrong, Buzz Aldrin y Michael Collins hasta la Luna. Armstrong y Aldrin descendieron con el módulo lunar «Eagle» al Mar de la Tranquilidad, el 20 de julio de 1969, mientras Collins los esperaba en órbita. Pasaron unas dos horas y media caminando en la superficie, recogieron más de 21 kg de rocas y dejaron instrumentos, una bandera y una placa. Regresaron a la Tierra el 24 de julio.",
+  "datos": [
+   [
+    "Tipo",
+    "Misión tripulada"
+   ],
+   [
+    "Fecha del alunizaje",
+    "20 de julio de 1969"
+   ],
+   [
+    "Tripulación",
+    "Armstrong, Aldrin y Collins"
+   ],
+   [
+    "Lugar",
+    "Mar de la Tranquilidad"
+   ],
+   [
+    "Tiempo en la superficie",
+    "≈ 21 h 36 min"
+   ],
+   [
+    "Muestras traídas",
+    "≈ 21,5 kg"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ]
+  ],
+  "curiosidades": [
+   "La foto más famosa de la misión muestra a Aldrin, y Armstrong aparece reflejado en el visor, porque él tenía la cámara.",
+   "El ordenador de la nave tenía menos capacidad que una calculadora actual."
+  ],
+  "relacionados": [
+   "luna",
+   "sputnik-1"
+  ],
+  "imagen": {
+   "commons": "File:Aldrin Apollo 11 original.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El astronauta Buzz Aldrin en la superficie de la Luna, con Neil Armstrong reflejado en su visor"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Apolo 11",
+    "url": "https://www.nasa.gov/mission/apollo-11/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Apolo_11"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "voyager",
+  "slug": "voyager",
+  "nombre": "Voyager 1 y 2",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sondas interestelares",
+  "nivel": "B",
+  "resumen": "Dos sondas lanzadas en 1977 que visitaron los planetas exteriores y hoy viajan por el espacio interestelar.",
+  "descripcion": "Las dos Voyager despegaron en 1977 para aprovechar una alineación rara de los planetas exteriores. Voyager 2 visitó Júpiter, Saturno, Urano y Neptuno, y es la única sonda que ha visitado los dos últimos. Voyager 1 cruzó el límite de la heliosfera en 2012 y Voyager 2 lo hizo en 2018: son los objetos humanos más lejanos. Cada una lleva un disco de oro con sonidos e imágenes de la Tierra.",
+  "datos": [
+   [
+    "Tipo",
+    "Sondas interestelares"
+   ],
+   [
+    "Lanzamiento",
+    "1977 (Voyager 2: 20 ago; Voyager 1: 5 sep)"
+   ],
+   [
+    "Visitaron",
+    "Júpiter, Saturno (ambas); Urano y Neptuno (Voyager 2)"
+   ],
+   [
+    "Espacio interestelar",
+    "Voyager 1 en 2012; Voyager 2 en 2018"
+   ],
+   [
+    "Disco de oro",
+    "Sí, con sonidos e imágenes de la Tierra"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ]
+  ],
+  "curiosidades": [
+   "Hacen una llamada cada día, y una señal de radio tarda más de 22 horas en llegar a Voyager 1.",
+   "Funcionan con energía de plutonio que se agota poco a poco."
+  ],
+  "relacionados": [
+   "jupiter",
+   "saturno",
+   "urano",
+   "neptuno"
+  ],
+  "imagen": {
+   "commons": "File:Voyager spacecraft.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Representación de una nave Voyager con su gran antena"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Voyager",
+    "url": "https://science.nasa.gov/mission/voyager/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Programa_Voyager"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "webb",
+  "slug": "webb",
+  "nombre": "Telescopio espacial James Webb",
+  "portal": "misiones",
+  "subgrupo": "Telescopios espaciales",
+  "tipo": "Telescopio espacial",
+  "nivel": "B",
+  "resumen": "El telescopio espacial más grande y potente, que observa el universo en infrarrojo desde 1,5 millones de km de la Tierra.",
+  "descripcion": "El telescopio James Webb se lanzó el 25 de diciembre de 2021. Su espejo principal mide 6,5 metros y está formado por 18 hexágonos de berilio recubiertos de oro. Orbita en el punto L2, a 1,5 millones de kilómetros de la Tierra, protegido del calor del Sol por un parasol del tamaño de una cancha de tenis. Observa en infrarrojo para ver las primeras galaxias, atmósferas de exoplanetas y regiones de formación estelar.",
+  "datos": [
+   [
+    "Tipo",
+    "Telescopio espacial infrarrojo"
+   ],
+   [
+    "Lanzamiento",
+    "25 de diciembre de 2021"
+   ],
+   [
+    "Espejo",
+    "6,5 m, 18 segmentos"
+   ],
+   [
+    "Órbita",
+    "Punto L2, ≈ 1,5 millones de km"
+   ],
+   [
+    "Longitudes de onda",
+    "Infrarrojo"
+   ],
+   [
+    "Agencias",
+    "NASA, ESA y CSA"
+   ]
+  ],
+  "curiosidades": [
+   "Debe mantenerse a unos −233 °C para detectar el calor débil del cosmos.",
+   "Sus primeras imágenes se publicaron el 12 de julio de 2022."
+  ],
+  "relacionados": [
+   "primer-campo-profundo-webb",
+   "cosmic-cliffs-carina",
+   "k2-18b"
+  ],
+  "imagen": {
+   "commons": "File:James Webb Primary Mirror.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El espejo dorado del telescopio James Webb, formado por 18 segmentos hexagonales"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/mission/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Telescopio_espacial_James_Webb"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cassini",
+  "slug": "cassini",
+  "nombre": "Cassini-Huygens",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda orbital",
+  "nivel": "C",
+  "resumen": "La sonda que estudió Saturno durante 13 años y dejó caer en Titán el módulo Huygens.",
+  "datos": [
+   [
+    "Tipo",
+    "Sonda orbital"
+   ],
+   [
+    "Lanzamiento",
+    "1997"
+   ],
+   [
+    "Llegada a Saturno",
+    "2004"
+   ],
+   [
+    "Final",
+    "15 de septiembre de 2017, en la atmósfera de Saturno"
+   ],
+   [
+    "Módulo Huygens",
+    "Aterrizó en Titán el 14 de enero de 2005"
+   ]
+  ],
+  "relacionados": [
+   "saturno",
+   "titan",
+   "encelado"
+  ],
+  "imagen": {
+   "commons": "File:Top view of the rings of Saturn by Cassini - October 10, 2013.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Los anillos de Saturno vistos desde arriba por la sonda Cassini"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Cassini",
+    "url": "https://science.nasa.gov/mission/cassini/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Cassini-Huygens"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "new-horizons",
+  "slug": "new-horizons",
+  "nombre": "New Horizons",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda de sobrevuelo",
+  "nivel": "C",
+  "resumen": "La sonda que sobrevoló Plutón en 2015 y Arrokoth en 2019.",
+  "datos": [
+   [
+    "Tipo",
+    "Sonda de sobrevuelo"
+   ],
+   [
+    "Lanzamiento",
+    "19 de enero de 2006"
+   ],
+   [
+    "Plutón",
+    "14 de julio de 2015"
+   ],
+   [
+    "Arrokoth",
+    "1 de enero de 2019"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ]
+  ],
+  "relacionados": [
+   "pluton",
+   "caronte",
+   "arrokoth"
+  ],
+  "imagen": {
+   "commons": "File:New Horizons spacecraft model 2.png",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Representación de la sonda New Horizons"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, New Horizons",
+    "url": "https://science.nasa.gov/mission/new-horizons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/New_Horizons"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "parker",
+  "slug": "parker",
+  "nombre": "Parker Solar Probe",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda solar",
+  "nivel": "C",
+  "resumen": "La nave que más se ha acercado al Sol y que ha «tocado» su corona.",
+  "datos": [
+   [
+    "Tipo",
+    "Sonda solar"
+   ],
+   [
+    "Lanzamiento",
+    "12 de agosto de 2018"
+   ],
+   [
+    "Distancia mínima",
+    "≈ 6,1 millones de km del Sol (2024)"
+   ],
+   [
+    "Velocidad máxima",
+    "≈ 690 000 km/h"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ]
+  ],
+  "relacionados": [
+   "sol",
+   "llamarada-solar"
+  ],
+  "imagen": {
+   "commons": "File:Parker Solar Probe.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Representación de la Parker Solar Probe cerca del Sol"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Parker",
+    "url": "https://science.nasa.gov/mission/parker-solar-probe/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Parker_Solar_Probe"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "curiosity",
+  "slug": "curiosity",
+  "nombre": "Curiosity",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Róver",
+  "nivel": "C",
+  "resumen": "El róver del tamaño de un coche que explora el cráter Gale en Marte desde 2012.",
+  "datos": [
+   [
+    "Tipo",
+    "Róver"
+   ],
+   [
+    "Aterrizaje",
+    "6 de agosto de 2012"
+   ],
+   [
+    "Lugar",
+    "Cráter Gale, Marte"
+   ],
+   [
+    "Hallazgo",
+    "Antiguo lago de agua dulce y moléculas orgánicas"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ]
+  ],
+  "relacionados": [
+   "marte",
+   "bennu"
+  ],
+  "imagen": {
+   "commons": "File:Curiosity rover selfie at Mont Mercou Sol 3070 (53677088587).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El róver Curiosity en un autorretrato en Marte"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Curiosity",
+    "url": "https://science.nasa.gov/mission/msl-curiosity/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Curiosity"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "juno",
+  "slug": "juno",
+  "nombre": "Juno",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda orbital",
+  "nivel": "C",
+  "resumen": "La sonda que orbita Júpiter desde 2016 y estudia su interior y su campo magnético.",
+  "datos": [
+   [
+    "Tipo",
+    "Sonda orbital"
+   ],
+   [
+    "Lanzamiento",
+    "5 de agosto de 2011"
+   ],
+   [
+    "Llegada a Júpiter",
+    "4 de julio de 2016"
+   ],
+   [
+    "Sobrevuelo a Ganímedes",
+    "Junio de 2021"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ]
+  ],
+  "relacionados": [
+   "jupiter",
+   "ganimedes",
+   "europa"
+  ],
+  "imagen": {
+   "commons": "File:PIA21972 Jupiter Blues.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Las nubes azules de Júpiter vistas por la sonda Juno"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Juno",
+    "url": "https://science.nasa.gov/mission/juno/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Juno_(sonda_espacial)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "hubble",
+  "slug": "hubble",
+  "nombre": "Telescopio espacial Hubble",
+  "portal": "misiones",
+  "subgrupo": "Telescopios espaciales",
+  "tipo": "Telescopio espacial",
+  "nivel": "C",
+  "resumen": "Un telescopio en órbita desde 1990 que cambió la astronomía con imágenes muy nítidas del universo.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "24 de abril de 1990"
+   ],
+   [
+    "Agencia",
+    "NASA y ESA"
+   ],
+   [
+    "Objetivo",
+    "Observar el universo en luz visible, ultravioleta e infrarroja"
+   ],
+   [
+    "Espejo",
+    "2,4 m de diámetro"
+   ],
+   [
+    "Estado",
+    "En operación, con limitaciones (giroscopios)"
+   ]
+  ],
+  "relacionados": [
+   "webb",
+   "spitzer",
+   "chandra"
+  ],
+  "imagen": {
+   "commons": "File:HST-SM4.jpeg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El telescopio espacial Hubble sobre la Tierra, fotografiado desde el transbordador"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Telescopio_espacial_Hubble"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "perseverance",
+  "slug": "perseverance",
+  "nombre": "Perseverance",
+  "portal": "misiones",
+  "subgrupo": "Robots en la Luna y Marte",
+  "tipo": "Róver",
+  "nivel": "C",
+  "resumen": "El róver de NASA que busca señales de vida antigua en el cráter Jezero, en Marte.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "30 de julio de 2020"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Buscar vida antigua y guardar muestras de roca"
+   ],
+   [
+    "Aterrizaje",
+    "18 de febrero de 2021, cráter Jezero"
+   ],
+   [
+    "Estado",
+    "En operación"
+   ]
+  ],
+  "relacionados": [
+   "curiosity",
+   "viking",
+   "marte"
+  ],
+  "imagen": {
+   "commons": "File:Perseverance Stuns in New Selfie.png",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El róver Perseverance en Marte, en un autorretrato"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Perseverance",
+    "url": "https://science.nasa.gov/mission/mars-2020-perseverance/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Perseverance"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "pioneer-10",
+  "slug": "pioneer-10",
+  "nombre": "Pioneer 10",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda",
+  "nivel": "C",
+  "resumen": "La primera nave que cruzó el cinturón de asteroides y visitó Júpiter, con un mensaje para otros mundos.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "2 de marzo de 1972"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Estudiar Júpiter y el espacio exterior"
+   ],
+   [
+    "Sobrevuelo de Júpiter",
+    "Diciembre de 1973"
+   ],
+   [
+    "Estado",
+    "Sin contacto desde enero de 2003"
+   ]
+  ],
+  "relacionados": [
+   "voyager",
+   "new-horizons",
+   "galileo-sonda"
+  ],
+  "imagen": {
+   "commons": "File:Pioneer10-plaque.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La placa de Pioneer 10, con un mensaje grabado para otras civilizaciones"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Pioneer 10",
+    "url": "https://science.nasa.gov/mission/pioneer-10/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Pioneer_10"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "galileo-sonda",
+  "slug": "galileo-sonda",
+  "nombre": "Galileo",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda",
+  "nivel": "C",
+  "resumen": "La primera nave que orbitó Júpiter y descubrió pistas de un océano bajo la corteza de Europa.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "18 de octubre de 1989"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Orbitar y estudiar Júpiter y sus lunas"
+   ],
+   [
+    "Llegada a Júpiter",
+    "1995"
+   ],
+   [
+    "Fin",
+    "21 de septiembre de 2003, en Júpiter"
+   ]
+  ],
+  "relacionados": [
+   "juno",
+   "europa",
+   "jupiter"
+  ],
+  "imagen": {
+   "commons": "File:Galileo spacecraft leaves the Orbiter.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: la sonda Galileo suelta su sonda atmosférica cerca de Júpiter",
+   "zona": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Galileo",
+    "url": "https://science.nasa.gov/mission/galileo/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galileo_(sonda_espacial)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "messenger",
+  "slug": "messenger",
+  "nombre": "MESSENGER",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda",
+  "nivel": "C",
+  "resumen": "La primera nave que orbitó Mercurio y mapeó toda su superficie.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "3 de agosto de 2004"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Estudiar Mercurio desde su órbita"
+   ],
+   [
+    "En órbita",
+    "De 2011 a 2015"
+   ],
+   [
+    "Fin",
+    "30 de abril de 2015, choque con Mercurio"
+   ]
+  ],
+  "relacionados": [
+   "cassini",
+   "new-horizons",
+   "mercurio"
+  ],
+  "imagen": {
+   "commons": "File:Mercury in true color.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Mercurio en color real, visto por la sonda MESSENGER"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, MESSENGER",
+    "url": "https://science.nasa.gov/mission/messenger/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/MESSENGER"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "osiris-rex",
+  "slug": "osiris-rex",
+  "nombre": "OSIRIS-REx",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda",
+  "nivel": "C",
+  "resumen": "La sonda que trajo a la Tierra una muestra del asteroide Bennu, en septiembre de 2023.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "8 de septiembre de 2016"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Traer una muestra del asteroide Bennu"
+   ],
+   [
+    "Muestra",
+    "Tomada en 2020; llegó a la Tierra el 24 de septiembre de 2023"
+   ],
+   [
+    "Estado",
+    "Sigue como OSIRIS-APEX, rumbo a Apofis"
+   ]
+  ],
+  "relacionados": [
+   "bennu",
+   "apofis",
+   "ryugu"
+  ],
+  "imagen": {
+   "commons": "File:OSIRIS-REx Artist’s conception.png",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: la sonda OSIRIS-REx junto al asteroide Bennu"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, OSIRIS-REx",
+    "url": "https://science.nasa.gov/mission/osiris-rex/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/OSIRIS-REx"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "rosetta",
+  "slug": "rosetta",
+  "nombre": "Rosetta",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda",
+  "nivel": "C",
+  "resumen": "La sonda de la ESA que acompañó al cometa 67P y dejó caer el módulo Philae sobre su superficie.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "2 de marzo de 2004"
+   ],
+   [
+    "Agencia",
+    "ESA"
+   ],
+   [
+    "Objetivo",
+    "Estudiar el cometa 67P"
+   ],
+   [
+    "Llegada al cometa",
+    "6 de agosto de 2014"
+   ],
+   [
+    "Fin",
+    "30 de septiembre de 2016, sobre el cometa"
+   ]
+  ],
+  "relacionados": [
+   "c67p",
+   "halley",
+   "steins"
+  ],
+  "imagen": {
+   "commons": "File:Comet 67P on 19 September 2014 NavCam mosaic.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El cometa 67P fotografiado por la sonda Rosetta"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESA, Rosetta",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Rosetta_(sonda_espacial)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "chandra",
+  "slug": "chandra",
+  "nombre": "Observatorio de rayos X Chandra",
+  "portal": "misiones",
+  "subgrupo": "Telescopios espaciales",
+  "tipo": "Telescopio espacial",
+  "nivel": "C",
+  "resumen": "El gran telescopio de rayos X de NASA, que muestra el universo violento: explosiones, agujeros negros y gas muy caliente.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "23 de julio de 1999"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Observar el cielo en rayos X"
+   ],
+   [
+    "Órbita",
+    "Muy alargada, hasta ≈ 139 000 km"
+   ],
+   [
+    "Estado",
+    "En operación"
+   ]
+  ],
+  "relacionados": [
+   "hubble",
+   "spitzer",
+   "webb"
+  ],
+  "imagen": {
+   "commons": "File:NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Restos de una supernova, en rayos X (Chandra) y luz visible"
+  },
+  "fuentes": [
+   {
+    "nombre": "Chandra, NASA",
+    "url": "https://chandra.si.edu/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Observatorio_de_rayos_X_Chandra"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "iss",
+  "slug": "iss",
+  "nombre": "Estación Espacial Internacional",
+  "portal": "misiones",
+  "subgrupo": "Exploración humana",
+  "tipo": "Estación espacial",
+  "nivel": "C",
+  "resumen": "El laboratorio en órbita donde viven astronautas de manera continua desde el año 2000.",
+  "datos": [
+   [
+    "Primer módulo",
+    "20 de noviembre de 1998"
+   ],
+   [
+    "Agencias",
+    "NASA, Roscosmos, ESA, JAXA y CSA"
+   ],
+   [
+    "Objetivo",
+    "Laboratorio de ciencia en microgravedad"
+   ],
+   [
+    "Órbita",
+    "≈ 400 km, una vuelta cada 92 minutos"
+   ],
+   [
+    "Estado",
+    "Habitada desde el 2 de noviembre de 2000"
+   ]
+  ],
+  "relacionados": [
+   "apolo-11",
+   "webb",
+   "sputnik-1"
+  ],
+  "imagen": {
+   "commons": "File:STS-134 International Space Station after undocking.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La Estación Espacial Internacional vista desde un transbordador"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, ISS",
+    "url": "https://www.nasa.gov/international-space-station/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Estación_Espacial_Internacional"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "chang-e-4",
+  "slug": "chang-e-4",
+  "nombre": "Chang'e 4",
+  "portal": "misiones",
+  "subgrupo": "Robots en la Luna y Marte",
+  "tipo": "Aterrizador y róver",
+  "nivel": "C",
+  "resumen": "La primera nave que aterrizó en la cara oculta de la Luna, con el róver Yutu-2.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "7 de diciembre de 2018"
+   ],
+   [
+    "Agencia",
+    "CNSA (China)"
+   ],
+   [
+    "Objetivo",
+    "Explorar la cara oculta de la Luna"
+   ],
+   [
+    "Aterrizaje",
+    "3 de enero de 2019, cráter Von Kármán"
+   ],
+   [
+    "Estado",
+    "Estado actual sin confirmar"
+   ]
+  ],
+  "relacionados": [
+   "luna",
+   "apolo-11",
+   "curiosity"
+  ],
+  "imagen": {
+   "commons": "File:Yutu-2 leaving Chang e-4-iau1901a.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El róver Yutu-2 dejando la nave Chang'e 4 sobre la Luna"
+  },
+  "fuentes": [
+   {
+    "nombre": "CNSA",
+    "url": "https://www.cnsa.gov.cn/english/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Chang'e_4"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "spitzer",
+  "slug": "spitzer",
+  "nombre": "Telescopio espacial Spitzer",
+  "portal": "misiones",
+  "subgrupo": "Telescopios espaciales",
+  "tipo": "Telescopio espacial",
+  "nivel": "C",
+  "resumen": "El telescopio infrarrojo de NASA que ayudó a descubrir los siete planetas de TRAPPIST-1.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "25 de agosto de 2003"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Observar el universo en luz infrarroja"
+   ],
+   [
+    "Hallazgo",
+    "Siete planetas en TRAPPIST-1 (2017)"
+   ],
+   [
+    "Fin",
+    "30 de enero de 2020"
+   ]
+  ],
+  "relacionados": [
+   "hubble",
+   "webb",
+   "trappist-1"
+  ],
+  "imagen": {
+   "commons": "File:Milky Way IR Spitzer.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La Vía Láctea en luz infrarroja, vista por el telescopio Spitzer"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Spitzer",
+    "url": "https://science.nasa.gov/mission/spitzer/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Telescopio_espacial_Spitzer"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "viking",
+  "slug": "viking",
+  "nombre": "Viking 1 y 2",
+  "portal": "misiones",
+  "subgrupo": "Robots en la Luna y Marte",
+  "tipo": "Aterrizadores",
+  "nivel": "C",
+  "resumen": "Las primeras naves que funcionaron con éxito en la superficie de Marte, en 1976.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "1975"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Fotografiar Marte y buscar vida"
+   ],
+   [
+    "Aterrizajes",
+    "Julio y septiembre de 1976"
+   ],
+   [
+    "Estado",
+    "Misión terminada en 1982"
+   ]
+  ],
+  "relacionados": [
+   "curiosity",
+   "perseverance",
+   "marte"
+  ],
+  "imagen": {
+   "commons": "File:Viking2lander1.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El aterrizador Viking 2 en la superficie de Marte"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Viking",
+    "url": "https://science.nasa.gov/mission/viking-1-2/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Programa_Viking"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler",
+  "slug": "kepler",
+  "nombre": "Telescopio espacial Kepler",
+  "portal": "misiones",
+  "subgrupo": "Telescopios espaciales",
+  "tipo": "Telescopio espacial",
+  "nivel": "C",
+  "resumen": "El telescopio que descubrió miles de planetas fuera del Sistema Solar al vigilar el brillo de las estrellas.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "7 de marzo de 2009"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Buscar planetas por tránsito"
+   ],
+   [
+    "Hallazgo",
+    "Más de 2600 planetas confirmados"
+   ],
+   [
+    "Fin",
+    "30 de octubre de 2018"
+   ]
+  ],
+  "relacionados": [
+   "webb",
+   "hubble",
+   "kepler-186f"
+  ],
+  "imagen": {
+   "commons": "File:Kepler Space Telescope spacecraft model 2.png",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto: el telescopio espacial Kepler"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Kepler",
+    "url": "https://science.nasa.gov/mission/kepler/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Telescopio_espacial_Kepler"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "lucy",
+  "slug": "lucy",
+  "nombre": "Lucy",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Sonda",
+  "nivel": "C",
+  "resumen": "La sonda que visitará asteroides troyanos de Júpiter, restos de la formación de los planetas.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "16 de octubre de 2021"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Visitar asteroides troyanos de Júpiter"
+   ],
+   [
+    "Primer asteroide",
+    "Dinkinesh, 1 de noviembre de 2023"
+   ],
+   [
+    "Estado",
+    "En viaje"
+   ]
+  ],
+  "relacionados": [
+   "dinkinesh",
+   "juno",
+   "jupiter"
+  ],
+  "imagen": {
+   "commons": "File:Lucy spacecraft model.png",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto: la sonda Lucy con sus paneles solares"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Lucy",
+    "url": "https://science.nasa.gov/mission/lucy/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Lucy_(sonda_espacial)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "mars-express",
+  "slug": "mars-express",
+  "nombre": "Mars Express",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Orbitador",
+  "nivel": "C",
+  "resumen": "La primera misión europea a otro planeta: lleva más de veinte años estudiando Marte desde su órbita.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "2 de junio de 2003"
+   ],
+   [
+    "Agencia",
+    "ESA"
+   ],
+   [
+    "Objetivo",
+    "Estudiar la atmósfera, la superficie y el subsuelo de Marte"
+   ],
+   [
+    "Llegada a Marte",
+    "Diciembre de 2003"
+   ],
+   [
+    "Estado",
+    "En operación"
+   ]
+  ],
+  "relacionados": [
+   "viking",
+   "perseverance",
+   "curiosity"
+  ],
+  "imagen": {
+   "commons": "File:Mars Express.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: la sonda europea Mars Express, que orbita Marte desde 2003"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESA, Mars Express",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Mars_Express"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "maven",
+  "slug": "maven",
+  "nombre": "MAVEN",
+  "portal": "misiones",
+  "subgrupo": "Sondas planetarias",
+  "tipo": "Orbitador",
+  "nivel": "C",
+  "resumen": "Una sonda de NASA que estudió cómo Marte perdió buena parte de su atmósfera con el tiempo.",
+  "datos": [
+   [
+    "Lanzamiento",
+    "18 de noviembre de 2013"
+   ],
+   [
+    "Agencia",
+    "NASA"
+   ],
+   [
+    "Objetivo",
+    "Estudiar la atmósfera superior de Marte"
+   ],
+   [
+    "Llegada a Marte",
+    "Septiembre de 2014"
+   ],
+   [
+    "Estado",
+    "Inactiva (sin contacto con la Tierra)"
+   ]
+  ],
+  "relacionados": [
+   "mars-express",
+   "curiosity",
+   "perseverance"
+  ],
+  "imagen": {
+   "commons": "File:The MAVEN spacecraft and the limb of Mars.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: la sonda MAVEN sobre el borde de Marte"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, MAVEN",
+    "url": "https://science.nasa.gov/mission/maven/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/MAVEN"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]

@@ -1,0 +1,43 @@
+import { B3 } from "./nuevas/lote8.mjs";
+import { B2 } from "./nuevas/agujeros.mjs";
+import { escribir, wk, NASA } from "./lib-gen.mjs";
+const N = NASA("https://science.nasa.gov/universe/black-holes/", "NASA, agujeros negros");
+const B = [
+ { id:"m87-agujero", nombre:"M87*", alias:["Messier 87*","Agujero negro de M87"], tipo:"Agujero negro supermasivo", nivel:"B", sub:"Supermasivos", c:"Black hole - Messier 87 crop max res.jpg", forma:"negro", alt:"Primera imagen de un agujero negro: un anillo naranja de luz alrededor de una sombra oscura",
+  resumen:"El primer agujero negro fotografiado, en 2019: una sombra oscura rodeada por un anillo de gas caliente.",
+  d:"En el centro de la galaxia M87 hay un agujero negro con unos 6500 millones de veces la masa del Sol. En abril de 2019 el Event Horizon Telescope, una red de radiotelescopios repartidos por la Tierra, publicó su imagen: un anillo brillante de gas y luz que rodea una sombra oscura. El anillo es más brillante en un lado porque el gas gira hacia nosotros. En 2021 se publicó además su luz polarizada, que muestra los campos magnéticos cerca del borde.",
+  datos:[["Tipo","Agujero negro supermasivo"],["Galaxia","M87 (Virgo)"],["Distancia","≈ 55 millones de años luz"],["Masa","≈ 6500 millones de veces la del Sol"],["Imagen","Event Horizon Telescope, abril de 2019"],["Tamaño de la sombra","≈ 40 000 millones de km"],["Chorro","Visible, de miles de años luz"]],
+  cur:["Es una imagen obtenida con ocho radiotelescopios que funcionan como uno del tamaño de la Tierra.","Los datos llenaron unos cinco petabytes y viajaron en discos duros por avión."],
+  rel:["sagitario-a","centaurus-a","3c-273"], f:[NASA("https://www.eso.org/public/news/eso1907/","ESO, primera imagen de un agujero negro"), N, wk("Messier_87")] },
+ { id:"sagitario-a", nombre:"Sagitario A*", alias:["Sgr A*","Sagittarius A*"], tipo:"Agujero negro supermasivo", nivel:"B", sub:"Supermasivos", c:"A view of the Milky Way supermassive black hole Sagittarius A* in polarised light (eso2406a).jpg", forma:"negro", alt:"Sagitario A*, el agujero negro de la Vía Láctea, en luz polarizada, con líneas de campo magnético en espiral",
+  resumen:"El agujero negro supermasivo que está en el centro de nuestra galaxia, a unos 26 000 años luz.",
+  d:"Sagitario A* tiene unos 4,3 millones de veces la masa del Sol y está en el corazón de la Vía Láctea, en dirección a la constelación de Sagitario. Durante años se dedujo su existencia por el movimiento de las estrellas que lo orbitan a gran velocidad. En 2022 el Event Horizon Telescope publicó su primera imagen y en 2024 su versión en luz polarizada, que muestra campos magnéticos en espiral. Su descubrimiento por seguimiento estelar recibió el Nobel de Física de 2020.",
+  datos:[["Tipo","Agujero negro supermasivo"],["Constelación","Sagitario"],["Distancia","≈ 26 000 años luz"],["Masa","≈ 4,3 millones de veces la del Sol"],["Imagen","Event Horizon Telescope, 2022"],["Estrella más cercana","S2, órbita de ≈ 16 años"]],
+  cur:["La estrella S2 pasa a unos 20 000 millones de km de él a unos 8000 km/s.","Reinhard Genzel y Andrea Ghez recibieron el Nobel de Física de 2020 por estudiarlo."],
+  rel:["m87-agujero","cygnus-x-1","sagitario"], f:[NASA("https://www.eso.org/public/news/eso2406/","ESO, Sagitario A* en luz polarizada"), N, wk("Sagitario_A*")] },
+ { id:"cygnus-x-1", nombre:"Cygnus X-1", alias:["Cisne X-1"], tipo:"Agujero negro estelar", nivel:"B", sub:"Estelares", c:"Artist's impression of Cygnus X-1.jpg", forma:"completa", t:"concepto", alt:"Concepto del artista de Cygnus X-1: un agujero negro que absorbe gas de una estrella azul",
+  resumen:"Uno de los primeros agujeros negros confirmados: devora gas de una gigante azul compañera.",
+  d:"Cygnus X-1 es una fuente de rayos X descubierta en 1964. En los años setenta se concluyó que su compañera invisible era demasiado masiva para ser una estrella de neutrones y se convirtió en el primer candidato firme a agujero negro estelar. Su masa es de unas 21 veces la del Sol. Está a unos 7200 años luz y arranca gas a una supergigante azul, que forma un disco muy caliente que emite rayos X antes de caer.",
+  datos:[["Tipo","Agujero negro estelar"],["Constelación","Cisne"],["Distancia","≈ 7200 años luz"],["Masa","≈ 21 veces la del Sol"],["Compañera","HDE 226868, supergigante azul"],["Órbita","≈ 5,6 días"],["Descubierto","1964, cohete con detectores de rayos X"]],
+  cur:["Stephen Hawking apostó en 1975 que no era un agujero negro y reconoció su derrota en 1990.","Su disco de gas emite rayos X hasta millones de grados."],
+  rel:["sagitario-a","m87-agujero","cisne"], f:[N, wk("Cygnus_X-1")] },
+ { id:"ton-618", nombre:"TON 618", tipo:"Cuásar con agujero negro ultramasivo", sub:"Supermasivos", c:"Artist’s impression of the record-breaking quasar J0529-4351 (eso2402a).jpg", forma:"completa", t:"concepto", alt:"Concepto del artista de un cuásar: un agujero negro ultramasivo rodeado de un disco brillante (ilustración general, no es TON 618)",
+  resumen:"Un cuásar lejanísimo que alimentaría uno de los agujeros negros más masivos conocidos.",
+  datos:[["Tipo","Cuásar, agujero negro ultramasivo"],["Constelación","Perros de Caza"],["Distancia","≈ 10 400 millones de años luz"],["Masa del agujero","≈ 40 000 millones de masas solares (estimación, sin confirmar)"],["Luminosidad","Más de un billón de veces la del Sol"]],
+  rel:["3c-273","m87-agujero"], f:[N, wk("TON_618")] },
+ { id:"centaurus-a", nombre:"Centaurus A", alias:["NGC 5128"], tipo:"Galaxia activa", sub:"Supermasivos", c:"Black Hole Outflows From Centaurus A.jpg", forma:"completa", alt:"La galaxia Centaurus A con chorros de su agujero negro central vistos en ondas de radio",
+  resumen:"La galaxia activa más cercana: un agujero negro central lanza chorros que se extienden cientos de miles de años luz.",
+  datos:[["Tipo","Galaxia activa"],["Distancia","≈ 12 millones de años luz"],["Constelación","Centauro"],["Masa del agujero negro","≈ 55 millones de masas solares"],["Chorros","Cientos de miles de años luz"]],
+  rel:["m87-agujero","3c-273","centauro"], f:[NASA("https://www.eso.org/public/images/eso0903a/","ESO, Centaurus A"), wk("Centaurus_A")] },
+ { id:"3c-273", nombre:"3C 273", tipo:"Cuásar", sub:"Supermasivos", c:"Quasar 3C 273 (opo0303c).jpg", forma:"completa", alt:"El cuásar 3C 273, fotografiado por Hubble, con su chorro",
+  resumen:"El primer cuásar identificado, en 1963: un núcleo galáctico tan brillante que supera a toda su galaxia.",
+  datos:[["Tipo","Cuásar"],["Constelación","Virgo"],["Distancia","≈ 2400 millones de años luz"],["Identificado","1963, Maarten Schmidt"],["Chorro","≈ 200 000 años luz"]],
+  rel:["ton-618","m87-agujero","centaurus-a"], f:[N, wk("3C_273")] },
+ { id:"gw150914", nombre:"GW150914", tipo:"Fusión de agujeros negros", nivel:"B", sub:"Ondas gravitacionales", c:"LIGO Hanford aerial 05.jpg", forma:"completa", t:"foto", alt:"Vista aérea del detector LIGO de Hanford, uno de los dos que captaron la onda gravitacional GW150914",
+  resumen:"La primera detección directa de ondas gravitacionales, producidas por la fusión de dos agujeros negros.",
+  d:"El 14 de septiembre de 2015 los detectores LIGO, en Estados Unidos, registraron una vibración mínima del espacio-tiempo. Venía de dos agujeros negros de unas 36 y 29 masas solares que se fundieron hace unos 1300 millones de años. El resultado fue un agujero negro de unas 62 masas solares; las tres masas restantes salieron en forma de ondas gravitacionales. El hallazgo se anunció en febrero de 2016 y ganó el Nobel de Física de 2017.",
+  datos:[["Tipo","Fusión de dos agujeros negros"],["Fecha de la detección","14 de septiembre de 2015"],["Distancia","≈ 1300 millones de años luz"],["Masas iniciales","≈ 36 y 29 masas solares"],["Masa final","≈ 62 masas solares"],["Energía irradiada","≈ 3 masas solares en ondas"],["Detectores","LIGO (Livingston y Hanford)"]],
+  cur:["La señal duró menos de un segundo.","La energía liberada en ese instante superó la que emiten todas las estrellas del universo observable juntas."],
+  rel:["cygnus-x-1","m87-agujero"], f:[NASA("https://www.ligo.caltech.edu/page/press-release-gw150914","LIGO, comunicado GW150914"), wk("GW150914")] },
+];
+escribir("agujeros-negros", "agujeros-negros", "Agujeros negros", [...B, ...B2, ...B3]);

@@ -1,0 +1,814 @@
+[
+ {
+  "id": "ceres",
+  "slug": "ceres",
+  "nombre": "Ceres",
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Planeta enano",
+  "nivel": "B",
+  "resumen": "El único planeta enano del cinturón de asteroides y el objeto más grande de esa región.",
+  "descripcion": "Ceres fue descubierto en 1801 y durante décadas se llamó planeta. Es una bola rocosa con hielo y sales, y concentra cerca de un tercio de la masa de todo el cinturón de asteroides. La sonda Dawn lo orbitó desde 2015 y encontró manchas brillantes en el cráter Occator, hechas de sales que quedaron al congelarse agua salada. Puede que bajo su corteza aún exista algo de salmuera líquida.",
+  "datos": [
+   [
+    "Tipo",
+    "Planeta enano"
+   ],
+   [
+    "Diámetro",
+    "≈ 940 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 414 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "4,6 años terrestres"
+   ],
+   [
+    "Día",
+    "≈ 9 horas"
+   ],
+   [
+    "Descubierto",
+    "1801, Giuseppe Piazzi"
+   ],
+   [
+    "Visitado por",
+    "Sonda Dawn (2015–2018)"
+   ]
+  ],
+  "curiosidades": [
+   "Es el único planeta enano que está más cerca del Sol que Neptuno.",
+   "Las manchas brillantes del cráter Occator son depósitos de sales."
+  ],
+  "relacionados": [
+   "sol",
+   "jupiter",
+   "marte"
+  ],
+  "imagen": {
+   "commons": "File:PIA19633-Ceres-DwarfPlanet-Dawn-3rdMapOrbit-HAMO-image3-20150818.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Ceres, un mundo gris con cráteres, fotografiado por la sonda Dawn",
+   "licencia": "Public domain"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Ceres",
+    "url": "https://es.wikipedia.org/wiki/Ceres_(planeta_enano)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "pluton",
+  "slug": "pluton",
+  "nombre": "Plutón",
+  "alias": [
+   "Pluto"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Planeta enano",
+  "nivel": "B",
+  "resumen": "El planeta enano más famoso, con una llanura de hielo en forma de corazón y cinco lunas.",
+  "descripcion": "Plutón fue considerado el noveno planeta desde su descubrimiento en 1930 hasta 2006, cuando se clasificó como planeta enano. La sonda New Horizons lo sobrevoló en julio de 2015 y mostró un mundo activo: montañas de hielo de agua, glaciares de nitrógeno y la gran llanura clara llamada Sputnik Planitia, en el corazón. Tiene una atmósfera muy tenue que se congela y cae como nieve cuando se aleja del Sol.",
+  "datos": [
+   [
+    "Tipo",
+    "Planeta enano"
+   ],
+   [
+    "Diámetro",
+    "≈ 2377 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 5900 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 248 años terrestres"
+   ],
+   [
+    "Día",
+    "6,4 días terrestres"
+   ],
+   [
+    "Lunas",
+    "5 (Caronte, Estigia, Nix, Cerbero e Hidra)"
+   ],
+   [
+    "Temperatura en la superficie",
+    "≈ −230 °C"
+   ],
+   [
+    "Visitado por",
+    "New Horizons (2015)"
+   ]
+  ],
+  "curiosidades": [
+   "Su órbita es tan alargada que a veces pasa más cerca del Sol que Neptuno.",
+   "Caronte, su mayor luna, es tan grande que ambos giran alrededor de un punto situado fuera de Plutón."
+  ],
+  "relacionados": [
+   "ceres",
+   "eris",
+   "neptuno",
+   "arrokoth"
+  ],
+  "imagen": {
+   "commons": "File:Pluto in True Color - High-Res.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Plutón en color natural, con la gran región clara en forma de corazón"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Plutón",
+    "url": "https://es.wikipedia.org/wiki/Plutón_(planeta_enano)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "eris",
+  "slug": "eris",
+  "nombre": "Eris",
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Planeta enano",
+  "nivel": "B",
+  "resumen": "Un planeta enano distante y algo más masivo que Plutón, cuyo hallazgo cambió la definición de planeta.",
+  "descripcion": "Eris fue descubierto en 2005 por un equipo de Mike Brown. Es ligeramente menor que Plutón en diámetro, pero tiene más masa. Al ser casi tan grande como Plutón, su hallazgo obligó a los astrónomos a definir qué es un planeta, y en 2006 la Unión Astronómica Internacional creó la categoría de planeta enano. Su luna, Disnomia, orbita en unos quince días. Su superficie, cubierta de hielo de metano, es muy brillante.",
+  "datos": [
+   [
+    "Tipo",
+    "Planeta enano"
+   ],
+   [
+    "Diámetro",
+    "≈ 2326 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 10 150 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 557 años terrestres"
+   ],
+   [
+    "Luna",
+    "Disnomia"
+   ],
+   [
+    "Descubierto",
+    "2005 (M. Brown, C. Trujillo y D. Rabinowitz)"
+   ],
+   [
+    "Masa",
+    "≈ 1,3 veces la de Plutón"
+   ]
+  ],
+  "curiosidades": [
+   "Lleva el nombre de la diosa griega de la discordia, por la polémica que causó.",
+   "Está tan lejos que su órbita completa lo lleva a más de 90 veces la distancia entre la Tierra y el Sol."
+  ],
+  "relacionados": [
+   "pluton",
+   "makemake",
+   "haumea",
+   "gonggong"
+  ],
+  "imagen": {
+   "commons": "File:2006-16-a-full-1-.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de Eris con su luna Disnomia en el horizonte"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Eris",
+    "url": "https://es.wikipedia.org/wiki/Eris_(planeta_enano)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "haumea",
+  "slug": "haumea",
+  "nombre": "Haumea",
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Planeta enano",
+  "nivel": "B",
+  "resumen": "Un planeta enano con forma de balón de rugby que gira sobre sí mismo en solo cuatro horas.",
+  "descripcion": "Haumea gira tan rápido, una vuelta cada cuatro horas, que se ha estirado hasta quedar con forma de elipsoide alargado. Tiene dos lunas, Hi'iaka y Namaka, y en 2017 se descubrió que posee un anillo, algo inesperado en un objeto tan pequeño. Su superficie está cubierta de hielo de agua cristalino. Probablemente es el resultado de una colisión antigua, que además dio origen a una familia de fragmentos de hielo.",
+  "datos": [
+   [
+    "Tipo",
+    "Planeta enano"
+   ],
+   [
+    "Tamaño",
+    "≈ 2100 × 1700 × 1000 km (alargado)"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 6450 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 284 años terrestres"
+   ],
+   [
+    "Rotación",
+    "≈ 3,9 horas"
+   ],
+   [
+    "Lunas",
+    "2 (Hi'iaka y Namaka)"
+   ],
+   [
+    "Anillo",
+    "Sí, descubierto en 2017"
+   ]
+  ],
+  "curiosidades": [
+   "Es uno de los objetos más rápidos en rotación de más de cien kilómetros de tamaño.",
+   "Su nombre viene de una diosa hawaiana de la fertilidad y el parto."
+  ],
+  "relacionados": [
+   "eris",
+   "makemake",
+   "pluton",
+   "quaoar"
+  ],
+  "imagen": {
+   "commons": "File:2003EL61art.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de Haumea, un cuerpo alargado, con sus dos lunas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Haumea",
+    "url": "https://es.wikipedia.org/wiki/Haumea_(planeta_enano)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "makemake",
+  "slug": "makemake",
+  "nombre": "Makemake",
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Planeta enano",
+  "nivel": "B",
+  "resumen": "Un planeta enano helado y rojizo, de los más brillantes del cinturón de Kuiper.",
+  "descripcion": "Makemake se descubrió en 2005, poco después de Pascua, y recibió el nombre del dios creador del pueblo rapanui de la isla de Pascua. Es el segundo cuerpo más brillante del cinturón de Kuiper tras Plutón. Su superficie tiene hielo de metano y su color es rojizo. En 2016 el telescopio Hubble halló una luna diminuta y oscura, conocida como MK2, que ayudó a estimar su masa.",
+  "datos": [
+   [
+    "Tipo",
+    "Planeta enano"
+   ],
+   [
+    "Diámetro",
+    "≈ 1430 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 6850 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 305 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "2005"
+   ],
+   [
+    "Luna",
+    "MK2, hallada en 2016"
+   ],
+   [
+    "Superficie",
+    "Hielo de metano y compuestos rojizos"
+   ]
+  ],
+  "curiosidades": [
+   "Se llama así por el dios de la creación y la fertilidad de la isla de Pascua.",
+   "Su luna MK2 mide unos 160 km y es muy oscura, por eso tardó en verse."
+  ],
+  "relacionados": [
+   "haumea",
+   "eris",
+   "pluton"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of the surface of the distant dwarf planet Makemake.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de la superficie helada y rojiza de Makemake"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Makemake",
+    "url": "https://es.wikipedia.org/wiki/Makemake_(planeta_enano)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "sedna",
+  "slug": "sedna",
+  "nombre": "Sedna",
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Objeto transneptuniano",
+  "nivel": "B",
+  "resumen": "Un cuerpo rojizo con una de las órbitas más largas y lejanas que se conocen en el Sistema Solar.",
+  "descripcion": "Sedna se descubrió en 2003. Su órbita es extremadamente alargada: en el punto más cercano está a unas 76 veces la distancia Tierra–Sol y en el más lejano a casi mil veces. Una vuelta le toma unos 11 400 años. Es muy rojo, quizá por compuestos orgánicos formados por la radiación. Aún no se sabe si es un planeta enano oficial, y su origen es un misterio: podría ser un objeto expulsado por una estrella cercana al Sol joven.",
+  "datos": [
+   [
+    "Tipo",
+    "Objeto transneptuniano (candidato a planeta enano)"
+   ],
+   [
+    "Diámetro",
+    "≈ 1000 km (estimado, sin confirmar)"
+   ],
+   [
+    "Distancia al Sol",
+    "≈ 11 400 millones de km (cercano) hasta ≈ 140 000 millones de km (lejano), aprox."
+   ],
+   [
+    "Año (órbita)",
+    "≈ 11 400 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "2003 (M. Brown, C. Trujillo y D. Rabinowitz)"
+   ],
+   [
+    "Color",
+    "Muy rojo"
+   ]
+  ],
+  "curiosidades": [
+   "Tiene el nombre de una diosa inuit del mar.",
+   "Está tan lejos que desde su superficie el Sol parecería una estrella muy brillante."
+  ],
+  "relacionados": [
+   "eris",
+   "pluton",
+   "neptuno"
+  ],
+  "imagen": {
+   "commons": "File:Sedna mystery deepens as Hubble offers best look at farthest planetoid (artist's impression) (opo0414e).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de Sedna, un mundo rojizo con el Sol como estrella lejana"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Sedna",
+    "url": "https://es.wikipedia.org/wiki/(90377)_Sedna"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "quaoar",
+  "slug": "quaoar",
+  "nombre": "Quaoar",
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Objeto transneptuniano",
+  "nivel": "B",
+  "resumen": "Un cuerpo del cinturón de Kuiper con un anillo situado más lejos de lo que la teoría permitía.",
+  "descripcion": "Quaoar fue descubierto en 2002 y mide algo más de 1000 km. Tiene una luna, Weywot. En 2023 se confirmó que posee un anillo, descubierto por ocultaciones, cuando el cuerpo pasa delante de una estrella. Lo sorprendente es que ese anillo se encuentra mucho más lejos de lo que las teorías permitían, pues ahí las partículas deberían unirse en una luna. Este hallazgo obligó a revisar cómo se forman y duran los anillos.",
+  "datos": [
+   [
+    "Tipo",
+    "Objeto transneptuniano"
+   ],
+   [
+    "Diámetro",
+    "≈ 1100 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 6500 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 288 años terrestres"
+   ],
+   [
+    "Luna",
+    "Weywot"
+   ],
+   [
+    "Anillo",
+    "Sí, confirmado en 2023"
+   ],
+   [
+    "Descubierto",
+    "2002"
+   ]
+  ],
+  "curiosidades": [
+   "Su nombre viene de una deidad creadora del pueblo tongva, de California.",
+   "Su anillo se detectó observando cómo tapaba la luz de estrellas lejanas."
+  ],
+  "relacionados": [
+   "haumea",
+   "pluton",
+   "eris"
+  ],
+  "imagen": {
+   "commons": "File:Artist impression of Quaoar and its ring ESA24681885.jpeg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto de la ESA de Quaoar con su anillo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Quaoar",
+    "url": "https://es.wikipedia.org/wiki/(50000)_Quaoar"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "gonggong",
+  "slug": "gonggong",
+  "nombre": "Gonggong",
+  "alias": [
+   "2007 OR10"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Planeta enano",
+  "nivel": "B",
+  "resumen": "Un cuerpo muy rojo y lejano, con una luna llamada Xiangliu.",
+  "descripcion": "Gonggong, conocido antes como 2007 OR10, fue descubierto en 2007. Es uno de los objetos más grandes de las zonas más lejanas del Sistema Solar y uno de los más rojos. Su color se debe a metano que, expuesto a la radiación del Sol, formó compuestos oscuros y rojizos. Tiene una luna llamada Xiangliu. Su órbita tarda más de 550 años en completarse. Es candidato a planeta enano.",
+  "datos": [
+   [
+    "Tipo",
+    "Planeta enano (candidato)"
+   ],
+   [
+    "Diámetro",
+    "≈ 1230 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 10 100 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 552 años terrestres"
+   ],
+   [
+    "Luna",
+    "Xiangliu"
+   ],
+   [
+    "Descubierto",
+    "2007"
+   ],
+   [
+    "Color",
+    "Muy rojizo"
+   ]
+  ],
+  "curiosidades": [
+   "Lleva el nombre de un dios del agua de la mitología china.",
+   "Se tardó años en tener un nombre: antes solo se le conocía por su código."
+  ],
+  "relacionados": [
+   "eris",
+   "makemake",
+   "sedna"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s rendering of 2007 OR10 (ann19021a).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de Gonggong, un mundo rojizo y su luna Xiangliu"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Gonggong",
+    "url": "https://es.wikipedia.org/wiki/(225088)_Gonggong"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "arrokoth",
+  "slug": "arrokoth",
+  "nombre": "Arrokoth",
+  "alias": [
+   "Ultima Thule"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Objeto del cinturón de Kuiper",
+  "nivel": "B",
+  "resumen": "El objeto más lejano que una nave ha visitado: dos pequeños mundos unidos en forma de muñeco de nieve.",
+  "descripcion": "Arrokoth es un cuerpo de unos 36 km de largo formado por dos lóbulos que se tocan suavemente, lo que indica que se unieron despacio, sin chocar con violencia. La sonda New Horizons lo sobrevoló el 1 de enero de 2019. Está cubierto de un material rojizo y casi no tiene cráteres. Es un resto muy bien conservado de los inicios del Sistema Solar. Su nombre significa «cielo» en el idioma powhatan.",
+  "datos": [
+   [
+    "Tipo",
+    "Objeto del cinturón de Kuiper"
+   ],
+   [
+    "Longitud",
+    "≈ 36 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 6600 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 298 años terrestres"
+   ],
+   [
+    "Forma",
+    "Dos lóbulos unidos (binario de contacto)"
+   ],
+   [
+    "Visitado por",
+    "New Horizons (1 de enero de 2019)"
+   ],
+   [
+    "Color",
+    "Rojizo"
+   ]
+  ],
+  "curiosidades": [
+   "Antes se llamaba «Ultima Thule», pero se cambió por un nombre de origen powhatan.",
+   "Su forma es la prueba de que los planetesimales pudieron formarse por fusión suave."
+  ],
+  "relacionados": [
+   "pluton",
+   "makemake",
+   "quaoar"
+  ],
+  "imagen": {
+   "commons": "File:UltimaThule CA06 color 20190516.png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Arrokoth, dos lóbulos unidos como un muñeco de nieve, fotografiado por New Horizons"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Arrokoth",
+    "url": "https://es.wikipedia.org/wiki/486958_Arrokoth"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "salacia",
+  "slug": "salacia",
+  "nombre": "Salacia",
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Objeto transneptuniano",
+  "nivel": "B",
+  "resumen": "Un cuerpo del cinturón de Kuiper con una luna, observado con los telescopios Hubble y Keck.",
+  "descripcion": "Salacia es un objeto transneptuniano descubierto en 2004. Se mueve más allá de Neptuno en una órbita de unos 274 años. Tiene una luna, Actaea, que se halló con el telescopio espacial Hubble. La imagen de esta ficha es un concepto del artista: con tal distancia, los telescopios solo la ven como dos puntos de luz. Su tamaño exacto se estima por su brillo y todavía es incierto.",
+  "datos": [
+   [
+    "Tipo",
+    "Objeto transneptuniano"
+   ],
+   [
+    "Diámetro",
+    "≈ 850 km (estimado, sin confirmar)"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 6300 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 274 años terrestres"
+   ],
+   [
+    "Luna",
+    "Actaea"
+   ],
+   [
+    "Descubierto",
+    "2004"
+   ]
+  ],
+  "curiosidades": [
+   "Lleva el nombre de la diosa romana del agua salada.",
+   "En la foto de esta ficha ambos cuerpos son apenas puntos de luz."
+  ],
+  "relacionados": [
+   "orcus",
+   "quaoar",
+   "pluton"
+  ],
+  "imagen": {
+   "commons": "File:14-281-KuiperBeltObject-ArtistsConcept-20141015.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de un objeto helado del cinturón de Kuiper con su luna (ilustración general, no es Salacia exacta)"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Salacia",
+    "url": "https://es.wikipedia.org/wiki/(120347)_Salacia"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "orcus",
+  "slug": "orcus",
+  "nombre": "Orcus",
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Objeto transneptuniano",
+  "nivel": "B",
+  "resumen": "El «anti-Plutón»: orbita al Sol en sentido inverso a Plutón y tarda lo mismo.",
+  "descripcion": "Orcus fue descubierto en 2004. Está en una resonancia con Neptuno, igual que Plutón, y da dos vueltas al Sol mientras Neptuno da tres. Pero su órbita queda casi opuesta a la de Plutón, así que cuando uno está cerca del Sol el otro está lejos, de ahí el apodo. Tiene una luna grande, Vanth, y su superficie contiene hielo de agua cristalino, poco frecuente en objetos tan lejanos.",
+  "datos": [
+   [
+    "Tipo",
+    "Objeto transneptuniano"
+   ],
+   [
+    "Diámetro",
+    "≈ 910 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 5900 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 245 años terrestres"
+   ],
+   [
+    "Luna",
+    "Vanth"
+   ],
+   [
+    "Resonancia con Neptuno",
+    "3:2 (como Plutón)"
+   ],
+   [
+    "Descubierto",
+    "2004"
+   ]
+  ],
+  "curiosidades": [
+   "Se llama así por un dios del inframundo en la mitología etrusca y romana.",
+   "Vanth mide casi la mitad que Orcus, una proporción muy alta."
+  ],
+  "relacionados": [
+   "pluton",
+   "salacia",
+   "quaoar"
+  ],
+  "imagen": {
+   "commons": "File:Orcus-Vanth 10801.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Orcus y su luna Vanth, fotografiados por el telescopio espacial Hubble"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, planetas enanos",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+   },
+   {
+    "nombre": "Wikipedia, Orcus",
+    "url": "https://es.wikipedia.org/wiki/(90482)_Orcus"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "chariklo",
+  "slug": "chariklo",
+  "nombre": "Chariklo",
+  "alias": [
+   "10199 Chariklo"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Enanos y TNO",
+  "tipo": "Centauro con anillos",
+  "nivel": "B",
+  "resumen": "El mayor de los centauros y el primer objeto pequeño del Sistema Solar en el que se descubrieron anillos.",
+  "descripcion": "Chariklo orbita entre Saturno y Urano y mide unos 250 km. Fue descubierto en 1997 por James Scotti. En 2013, astrónomos que observaban cómo pasaba delante de una estrella notaron que la luz se apagaba dos veces antes y después del paso: eran dos anillos estrechos, de unos 7 y 3 km de ancho. Aún no se sabe con certeza de qué están hechos ni cómo se formaron. La imagen es un concepto del artista, no una fotografía.",
+  "datos": [
+   [
+    "Tipo",
+    "Centauro (objeto helado entre Saturno y Urano)"
+   ],
+   [
+    "Diámetro",
+    "≈ 250 km"
+   ],
+   [
+    "Distancia media al Sol",
+    "≈ 2370 millones de km"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 63 años terrestres"
+   ],
+   [
+    "Descubierto",
+    "1997, James Scotti"
+   ],
+   [
+    "Anillos",
+    "Dos, hallados en 2013"
+   ]
+  ],
+  "curiosidades": [
+   "Los anillos se descubrieron sin verlos: se notó cómo tapaban la luz de una estrella.",
+   "Es de los pocos cuerpos pequeños del Sistema Solar con anillos."
+  ],
+  "relacionados": [
+   "sedna",
+   "quaoar",
+   "pluton"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of the rings around Chariklo.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Chariklo con sus dos anillos estrechos"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, anillos de Chariklo",
+    "url": "https://www.eso.org/public/news/eso1410/"
+   },
+   {
+    "nombre": "Wikipedia, Chariklo",
+    "url": "https://es.wikipedia.org/wiki/10199_Chariklo"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]

@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/playfair-display";
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Celular en horizontal: poco alto, el contenido va en dos columnas. */
+@custom-variant apaisado (@media (orientation: landscape) and (max-height: 31rem));
+/* Celular pequeño en vertical: se aprietan los espacios del juego. */
+@custom-variant bajo (@media (orientation: portrait) and (max-height: 37rem));
+
+/* Tema cósmico. Modo claro: lavanda suave con violeta oscuro */
+:root {
+  color-scheme: light;
+
+  --background: #f6f4ff;
+  --surface: #ffffff;
+  --surface-2: #ece8fa;
+  --border: #d9d2f0;
+  --text: #120f24;
+  --text-muted: #5b5478;
+  --primary: #6d28d9;
+  --primary-foreground: #ffffff;
+  --gold-text: #6d28d9;
+  --success: #146c34;
+  --danger: #b91c1c;
+}
+
+/* Modo oscuro (violeta cósmico), el principal. Paleta del README del Atlas del Universo. */
+.dark {
+  color-scheme: dark;
+
+  --background: #07060f;
+  --surface: #110f1f;
+  --surface-2: #1a1730;
+  --border: #2a2540;
+  --text: #f4f1ff;
+  --text-muted: #a29bc0;
+  --primary: #8b5cf6;
+  --primary-foreground: #07060f;
+  --gold-text: #a78bfa;
+  --success: #4ade80;
+  --danger: #f87171;
+}
+
+/* Lado del globo: se ajusta a la altura de la pantalla sin quedar diminuto. */
+:root {
+  --lado-globo: min(40rem, max(20rem, calc(100dvh - 13rem)));
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Playfair Display Variable", Georgia, serif;
+
+  /* Desde 700 px el menú se ve completo en la cabecera (CLAUDE.md, sección 7). */
+  --breakpoint-ancho: 43.75rem;
+
+  /* Esquinas poco redondeadas */
+  --radius-md: 0.375rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.75rem;
+
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-gold-text: var(--gold-text);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+
+  /* Cabecera y pie: casi negros en ambos modos.
+     «oro» conserva su nombre para no tocar los componentes; ahora es el violeta primario. */
+  --color-marco: #07060f;
+  --color-marco-texto: #f4f1ff;
+  --color-marco-suave: #a29bc0;
+  --color-oro: #8b5cf6;
+  --color-oro-claro: #a78bfa;
+  /* Acentos: frío para detalles; cálido solo para el Sol */
+  --color-frio: #22d3ee;
+  --color-sol: #f5b84b;
+
+  /* Nombres que esperan los componentes de shadcn/ui */
+  --color-foreground: var(--text);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--text);
+  --color-popover: var(--surface);
+  --color-popover-foreground: var(--text);
+  --color-secondary: var(--surface-2);
+  --color-secondary-foreground: var(--text);
+  --color-muted: var(--surface-2);
+  --color-muted-foreground: var(--text-muted);
+  --color-accent: var(--surface-2);
+  --color-accent-foreground: var(--text);
+  --color-destructive: var(--danger);
+  --color-input: var(--border);
+  --color-ring: var(--gold-text);
+
+  /* Niveles: iguales en ambos temas, siempre con letra oscura */
+  --color-nivel-1: #22c55e;
+  --color-nivel-2: #3b82f6;
+  --color-nivel-3: #f97316;
+  --color-nivel-4: #ef4444;
+  --color-nivel-5: #a855f7;
+  --color-nivel-foreground: #0f172a;
+
+  /* Movimiento lento para las imágenes de las fichas (se apaga con "reducir movimiento") */
+  --animate-deriva: deriva 40s ease-in-out infinite;
+  @keyframes deriva {
+    0%, 100% { transform: scale(1) translate(0, 0); }
+    50% { transform: scale(1.03); }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply min-h-dvh bg-background font-sans text-text antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+}
+
+/* Rótulo pequeño de color sobre los títulos */
+@utility sobretitulo {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}

@@ -1,0 +1,2296 @@
+[
+ {
+  "id": "luna",
+  "slug": "luna",
+  "nombre": "Luna",
+  "alias": [
+   "Luna de la Tierra",
+   "Moon"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "El único satélite natural de la Tierra y el único cuerpo, además de nuestro planeta, que ha sido pisado por personas.",
+  "descripcion": "La Luna se formó hace unos 4500 millones de años, probablemente cuando un cuerpo del tamaño de Marte chocó con la joven Tierra. Siempre nos muestra la misma cara porque su rotación está sincronizada con su órbita. No tiene atmósfera, por eso su superficie conserva cráteres de hace miles de millones de años. Entre 1969 y 1972 doce astronautas del programa Apolo caminaron sobre ella.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural"
+   ],
+   [
+    "Diámetro",
+    "3474 km"
+   ],
+   [
+    "Distancia a la Tierra",
+    "≈ 384 400 km"
+   ],
+   [
+    "Órbita",
+    "27,3 días"
+   ],
+   [
+    "Gravedad",
+    "1,62 m/s² (la sexta parte de la terrestre)"
+   ],
+   [
+    "Temperatura",
+    "−170 °C a 120 °C"
+   ],
+   [
+    "Atmósfera",
+    "Casi inexistente"
+   ],
+   [
+    "Visitada por",
+    "Misiones Apolo (1969–1972)"
+   ]
+  ],
+  "curiosidades": [
+   "Se aleja de la Tierra unos 3,8 centímetros cada año.",
+   "Las huellas de los astronautas siguen allí porque no hay viento ni agua que las borre."
+  ],
+  "relacionados": [
+   "tierra",
+   "fobos",
+   "sol"
+  ],
+  "imagen": {
+   "commons": "File:Full Moon (5836482263).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "La Luna llena con sus mares oscuros y cráteres"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Luna"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "fobos",
+  "slug": "fobos",
+  "nombre": "Fobos",
+  "alias": [
+   "Phobos"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "La mayor de las dos lunas de Marte: una roca oscura con forma de papa que se acerca poco a poco a su planeta.",
+  "descripcion": "Fobos mide unos 22 km de diámetro medio y da la vuelta a Marte en menos de ocho horas, más rápido de lo que gira el planeta. Orbita tan cerca que, desde la superficie marciana, sale por el oeste y se pone por el este. Su cráter más grande, Stickney, tiene unos 9 km. La gravedad de Marte lo atrae lentamente: dentro de unas decenas de millones de años se romperá o chocará.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Marte"
+   ],
+   [
+    "Tamaño",
+    "≈ 27 × 22 × 18 km"
+   ],
+   [
+    "Distancia a Marte",
+    "≈ 6000 km (desde la superficie)"
+   ],
+   [
+    "Órbita",
+    "7 h 39 min"
+   ],
+   [
+    "Descubierto",
+    "1877, Asaph Hall"
+   ],
+   [
+    "Cráter mayor",
+    "Stickney, ≈ 9 km"
+   ],
+   [
+    "Origen",
+    "Incierto: asteroide capturado o resto de un choque"
+   ]
+  ],
+  "curiosidades": [
+   "Se acerca a Marte unos dos metros cada siglo.",
+   "Su nombre, «miedo» en griego, es el de un hijo del dios de la guerra."
+  ],
+  "relacionados": [
+   "deimos",
+   "marte",
+   "luna"
+  ],
+  "imagen": {
+   "commons": "File:Phobos colour 2008.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Fobos, una luna con forma de papa y el gran cráter Stickney"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Fobos_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "deimos",
+  "slug": "deimos",
+  "nombre": "Deimos",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La más pequeña y lejana de las lunas de Marte, con una superficie suavizada por polvo.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Marte"
+   ],
+   [
+    "Diámetro medio",
+    "≈ 12 km"
+   ],
+   [
+    "Distancia a Marte",
+    "≈ 23 460 km (centro a centro)"
+   ],
+   [
+    "Órbita",
+    "30,3 horas"
+   ],
+   [
+    "Descubierto",
+    "1877, Asaph Hall"
+   ]
+  ],
+  "relacionados": [
+   "fobos",
+   "marte"
+  ],
+  "imagen": {
+   "commons": "File:NASA-Deimos-MarsMoon-20090221.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Deimos, la pequeña luna exterior de Marte"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Deimos_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "io",
+  "slug": "io",
+  "nombre": "Ío",
+  "alias": [
+   "Io"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "El cuerpo con más actividad volcánica del Sistema Solar, bañado en azufre amarillo y rojizo.",
+  "descripcion": "Ío es una luna de Júpiter del tamaño aproximado de la nuestra, pero muy distinta: tiene más de 400 volcanes activos que lanzan columnas de gas a cientos de kilómetros de altura. Su calor viene de las mareas: la gravedad de Júpiter y de las otras lunas la estira y la comprime sin parar, y la fricción la calienta. Su superficie cambia continuamente por las erupciones y está teñida por compuestos de azufre.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Júpiter"
+   ],
+   [
+    "Diámetro",
+    "3643 km"
+   ],
+   [
+    "Distancia a Júpiter",
+    "≈ 421 700 km"
+   ],
+   [
+    "Órbita",
+    "1,77 días"
+   ],
+   [
+    "Volcanes activos",
+    "Más de 400"
+   ],
+   [
+    "Descubierta",
+    "1610, Galileo Galilei"
+   ],
+   [
+    "Atmósfera",
+    "Muy fina, de dióxido de azufre"
+   ]
+  ],
+  "curiosidades": [
+   "Es el lugar más volcánico conocido: su actividad supera a la de la Tierra.",
+   "Su superficie se renueva tan rápido que casi no tiene cráteres de impacto."
+  ],
+  "relacionados": [
+   "europa",
+   "ganimedes",
+   "calisto",
+   "jupiter"
+  ],
+  "imagen": {
+   "commons": "File:Io highest resolution true color.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Ío, la luna amarilla de Júpiter, con manchas volcánicas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Ío_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "europa",
+  "slug": "europa",
+  "nombre": "Europa",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "Una luna helada de Júpiter con un océano de agua salada bajo la corteza: uno de los mejores lugares para buscar vida.",
+  "descripcion": "Europa tiene una capa de hielo de entre 15 y 25 km que cubre un océano global con más agua que todos los de la Tierra. Su superficie es muy joven y está cruzada por grietas rojizas. Los telescopios han visto señales de posibles chorros de vapor. La misión Europa Clipper, de la NASA, salió en 2024 y llegará hacia 2030 para estudiarla en decenas de sobrevuelos.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Júpiter"
+   ],
+   [
+    "Diámetro",
+    "3122 km"
+   ],
+   [
+    "Distancia a Júpiter",
+    "≈ 671 000 km"
+   ],
+   [
+    "Órbita",
+    "3,55 días"
+   ],
+   [
+    "Océano",
+    "Subterráneo, de agua salada"
+   ],
+   [
+    "Descubierta",
+    "1610, Galileo Galilei"
+   ],
+   [
+    "Visita prevista",
+    "Europa Clipper, hacia 2030"
+   ]
+  ],
+  "curiosidades": [
+   "Su océano podría contener el doble de agua que todos los océanos terrestres.",
+   "Tiene una de las superficies más lisas del Sistema Solar."
+  ],
+  "relacionados": [
+   "io",
+   "ganimedes",
+   "encelado",
+   "jupiter"
+  ],
+  "imagen": {
+   "commons": "File:Europa-moon.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Europa, una luna cubierta de hielo y surcada por líneas rojizas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Europa_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ganimedes",
+  "slug": "ganimedes",
+  "nombre": "Ganímedes",
+  "alias": [
+   "Ganymede"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "La luna más grande del Sistema Solar: mayor que Mercurio y la única con campo magnético propio.",
+  "descripcion": "Ganímedes mide 5268 km, más que el planeta Mercurio, aunque tiene menos masa porque es mitad roca, mitad hielo. Es la única luna conocida con un campo magnético propio, y bajo su corteza hay probablemente un océano salado. Su superficie combina zonas antiguas y oscuras con otras más claras y surcadas de grietas. La sonda Juno la sobrevoló en 2021 a solo mil kilómetros.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Júpiter"
+   ],
+   [
+    "Diámetro",
+    "5268 km"
+   ],
+   [
+    "Distancia a Júpiter",
+    "≈ 1 070 000 km"
+   ],
+   [
+    "Órbita",
+    "7,15 días"
+   ],
+   [
+    "Campo magnético",
+    "Propio"
+   ],
+   [
+    "Océano",
+    "Probable, subterráneo"
+   ],
+   [
+    "Descubierta",
+    "1610, Galileo Galilei"
+   ]
+  ],
+  "curiosidades": [
+   "Es el único satélite con campo magnético propio.",
+   "Si orbitara el Sol sería un planeta mayor que Mercurio."
+  ],
+  "relacionados": [
+   "io",
+   "europa",
+   "calisto",
+   "titan",
+   "jupiter"
+  ],
+  "imagen": {
+   "commons": "File:Juno Ganymede PIA25028.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Ganímedes, la mayor luna del Sistema Solar, vista por la sonda Juno"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Ganímedes_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "calisto",
+  "slug": "calisto",
+  "nombre": "Calisto",
+  "alias": [
+   "Callisto"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "La luna más llena de cráteres del Sistema Solar, con una superficie de unos 4000 millones de años.",
+  "descripcion": "Calisto es la luna galileana más externa. Su superficie, casi sin cambios desde hace miles de millones de años, es la más craterizada que se conoce. Tiene tamaño parecido al de Mercurio y es de hielo y roca. Como está lejos de Júpiter, recibe menos radiación, por lo que algunos científicos la ven como posible lugar para una base futura. Bajo el hielo podría existir un océano.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Júpiter"
+   ],
+   [
+    "Diámetro",
+    "4821 km"
+   ],
+   [
+    "Distancia a Júpiter",
+    "≈ 1 883 000 km"
+   ],
+   [
+    "Órbita",
+    "16,7 días"
+   ],
+   [
+    "Superficie",
+    "Muy antigua, llena de cráteres"
+   ],
+   [
+    "Océano",
+    "Posible, subterráneo"
+   ],
+   [
+    "Descubierta",
+    "1610, Galileo Galilei"
+   ]
+  ],
+  "curiosidades": [
+   "Siempre muestra la misma cara a Júpiter, como la Luna a la Tierra.",
+   "Es la luna galileana que menos sufre la radiación de Júpiter."
+  ],
+  "relacionados": [
+   "ganimedes",
+   "europa",
+   "io",
+   "jupiter"
+  ],
+  "imagen": {
+   "commons": "File:Callisto - July 8 1979 (38926064465).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Calisto, una luna oscura cubierta de cráteres"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Calisto_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "titan",
+  "slug": "titan",
+  "nombre": "Titán",
+  "alias": [
+   "Titan"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "La mayor luna de Saturno: la única del Sistema Solar con una atmósfera densa y lagos de metano líquido.",
+  "descripcion": "Titán es más grande que Mercurio y está envuelto en una atmósfera de nitrógeno, más espesa que la terrestre, que oculta su superficie. Allí llueve metano y hay ríos y lagos de metano y etano. La sonda Huygens aterrizó en 2005, la primera vez que algo tocó un cuerpo del Sistema Solar exterior. La misión Dragonfly, un dron de la NASA, está prevista para explorar su superficie a mediados de la década de 2030.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Diámetro",
+    "5150 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 1 222 000 km"
+   ],
+   [
+    "Órbita",
+    "15,9 días"
+   ],
+   [
+    "Atmósfera",
+    "Nitrógeno, con metano"
+   ],
+   [
+    "Temperatura en la superficie",
+    "≈ −179 °C"
+   ],
+   [
+    "Descubierto",
+    "1655, Christiaan Huygens"
+   ],
+   [
+    "Misión futura",
+    "Dragonfly (NASA)"
+   ]
+  ],
+  "curiosidades": [
+   "La gravedad es tan baja y el aire tan denso que una persona podría volar con alas pegadas a los brazos.",
+   "Los lagos son de metano y etano, no de agua."
+  ],
+  "relacionados": [
+   "encelado",
+   "ganimedes",
+   "saturno",
+   "japeto"
+  ],
+  "imagen": {
+   "commons": "File:Titan in true color.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Titán envuelto en su atmósfera anaranjada, visto por Cassini"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Titán_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "encelado",
+  "slug": "encelado",
+  "nombre": "Encélado",
+  "alias": [
+   "Enceladus"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "Una luna helada de Saturno que lanza chorros de agua al espacio desde un océano oculto.",
+  "descripcion": "Encélado mide solo 504 km, pero es una de las lunas más interesantes. Cerca de su polo sur, grietas llamadas «rayas de tigre» expulsan chorros de vapor y hielo que alimentan uno de los anillos de Saturno. La sonda Cassini voló a través de ellos y detectó agua salada, moléculas orgánicas y compuestos que sugieren actividad hidrotermal en el fondo de su océano. Su superficie es la más brillante del Sistema Solar.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Diámetro",
+    "504 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 238 000 km"
+   ],
+   [
+    "Órbita",
+    "1,37 días"
+   ],
+   [
+    "Chorros",
+    "En el polo sur"
+   ],
+   [
+    "Océano",
+    "Subterráneo, de agua salada"
+   ],
+   [
+    "Descubierto",
+    "1789, William Herschel"
+   ]
+  ],
+  "curiosidades": [
+   "Es tan blanca porque está cubierta de hielo fresco que cae de sus propios chorros.",
+   "Cassini detectó hidrógeno, una señal de reacciones químicas en el fondo del océano."
+  ],
+  "relacionados": [
+   "europa",
+   "titan",
+   "mimas",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Cassini Rev 230 - Enceladus (40974335232).png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Encélado, una luna blanca de Saturno, fotografiada por Cassini"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Encélado_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "mimas",
+  "slug": "mimas",
+  "nombre": "Mimas",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna pequeña de Saturno dominada por un cráter gigantesco que ocupa un tercio de su diámetro.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Diámetro",
+    "≈ 396 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 185 500 km"
+   ],
+   [
+    "Órbita",
+    "0,94 días"
+   ],
+   [
+    "Cráter mayor",
+    "Herschel, ≈ 130 km"
+   ]
+  ],
+  "relacionados": [
+   "encelado",
+   "tetis",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Mimas Cassini.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Mimas con su enorme cráter Herschel"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Mimas_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "japeto",
+  "slug": "japeto",
+  "nombre": "Jápeto",
+  "alias": [
+   "Iapetus"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La luna bicolor de Saturno: un hemisferio casi negro y otro blanco, con una cresta ecuatorial.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Diámetro",
+    "≈ 1469 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 3 561 000 km"
+   ],
+   [
+    "Órbita",
+    "79 días"
+   ],
+   [
+    "Rasgo",
+    "Cresta ecuatorial de ≈ 20 km de alto"
+   ]
+  ],
+  "relacionados": [
+   "titan",
+   "rea",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Iapetus as seen by the Cassini probe - 20071008.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Jápeto, con un hemisferio oscuro y otro claro"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Jápeto_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "rea",
+  "slug": "rea",
+  "nombre": "Rea",
+  "alias": [
+   "Rhea"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La segunda luna más grande de Saturno, una bola de hielo muy craterizada.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Diámetro",
+    "≈ 1527 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 527 000 km"
+   ],
+   [
+    "Órbita",
+    "4,5 días"
+   ],
+   [
+    "Composición",
+    "Hielo de agua con algo de roca"
+   ]
+  ],
+  "relacionados": [
+   "dione",
+   "tetis",
+   "titan",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:PIA07763 Rhea full globe5.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Rea, una luna helada de Saturno llena de cráteres"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Rea_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "tetis",
+  "slug": "tetis",
+  "nombre": "Tetis",
+  "alias": [
+   "Tethys"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna de Saturno casi toda de hielo, con un cañón de 2000 km y un cráter enorme.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Diámetro",
+    "≈ 1062 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 295 000 km"
+   ],
+   [
+    "Órbita",
+    "1,89 días"
+   ],
+   [
+    "Rasgo",
+    "Ithaca Chasma, cañón de unos 2000 km"
+   ]
+  ],
+  "relacionados": [
+   "dione",
+   "rea",
+   "mimas",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Global view of Tethys from Cassini.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Tetis, luna helada de Saturno con un gran cañón"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Tetis_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "dione",
+  "slug": "dione",
+  "nombre": "Dione",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna de hielo de Saturno con acantilados brillantes y quizá un océano muy profundo.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Diámetro",
+    "≈ 1123 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 377 000 km"
+   ],
+   [
+    "Órbita",
+    "2,74 días"
+   ],
+   [
+    "Rasgo",
+    "Acantilados de hielo brillante"
+   ]
+  ],
+  "relacionados": [
+   "rea",
+   "tetis",
+   "encelado"
+  ],
+  "imagen": {
+   "commons": "File:Dione and Saturn.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Dione, luna helada de Saturno, con el planeta de fondo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Dione_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "hiperion",
+  "slug": "hiperion",
+  "nombre": "Hiperión",
+  "alias": [
+   "Hyperion"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna irregular de Saturno, llena de cráteres profundos, que rota de forma caótica.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Tamaño",
+    "≈ 360 × 266 × 205 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 1 481 000 km"
+   ],
+   [
+    "Órbita",
+    "21,3 días"
+   ],
+   [
+    "Rotación",
+    "Caótica, sin eje fijo"
+   ]
+  ],
+  "relacionados": [
+   "titan",
+   "febe",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Hyperion Cassini december 2010.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Hiperión, una luna irregular con aspecto de esponja"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Hiperión_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "febe",
+  "slug": "febe",
+  "nombre": "Febe",
+  "alias": [
+   "Phoebe"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna oscura que orbita al revés, lejos de Saturno; seguramente un cuerpo capturado.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Saturno"
+   ],
+   [
+    "Diámetro",
+    "≈ 213 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 12,9 millones de km"
+   ],
+   [
+    "Órbita",
+    "≈ 550 días, retrógrada"
+   ],
+   [
+    "Origen",
+    "Probablemente capturada"
+   ]
+  ],
+  "relacionados": [
+   "hiperion",
+   "japeto",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Phoebe cassini full.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Febe, una luna oscura de Saturno"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Febe_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "miranda",
+  "slug": "miranda",
+  "nombre": "Miranda",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna pequeña de Urano con un paisaje de fracturas y acantilados de hasta 20 km de alto.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Urano"
+   ],
+   [
+    "Diámetro",
+    "≈ 472 km"
+   ],
+   [
+    "Distancia a Urano",
+    "≈ 129 900 km"
+   ],
+   [
+    "Órbita",
+    "1,41 días"
+   ],
+   [
+    "Rasgo",
+    "Verona Rupes, acantilado de ≈ 20 km"
+   ]
+  ],
+  "relacionados": [
+   "ariel",
+   "titania",
+   "urano"
+  ],
+  "imagen": {
+   "commons": "File:Voyager 2's best image of Miranda.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Miranda, la luna de Urano con terrenos fracturados"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Miranda_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ariel",
+  "slug": "ariel",
+  "nombre": "Ariel",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La luna más brillante de Urano, con valles y cañones.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Urano"
+   ],
+   [
+    "Diámetro",
+    "≈ 1158 km"
+   ],
+   [
+    "Distancia a Urano",
+    "≈ 191 000 km"
+   ],
+   [
+    "Órbita",
+    "2,52 días"
+   ],
+   [
+    "Descubierta",
+    "1851, William Lassell"
+   ]
+  ],
+  "relacionados": [
+   "miranda",
+   "umbriel",
+   "urano"
+  ],
+  "imagen": {
+   "commons": "File:Ariel HiRes.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Ariel, luna de Urano con cañones y valles"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Ariel_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "umbriel",
+  "slug": "umbriel",
+  "nombre": "Umbriel",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La más oscura de las lunas grandes de Urano.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Urano"
+   ],
+   [
+    "Diámetro",
+    "≈ 1169 km"
+   ],
+   [
+    "Distancia a Urano",
+    "≈ 266 000 km"
+   ],
+   [
+    "Órbita",
+    "4,14 días"
+   ],
+   [
+    "Descubierta",
+    "1851, William Lassell"
+   ]
+  ],
+  "relacionados": [
+   "ariel",
+   "titania",
+   "urano"
+  ],
+  "imagen": {
+   "commons": "File:Umbriel Voyager2.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Umbriel, la luna más oscura de las grandes de Urano"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Umbriel_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "titania",
+  "slug": "titania",
+  "nombre": "Titania",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La mayor luna de Urano, con grandes cañones y cráteres.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Urano"
+   ],
+   [
+    "Diámetro",
+    "≈ 1578 km"
+   ],
+   [
+    "Distancia a Urano",
+    "≈ 436 000 km"
+   ],
+   [
+    "Órbita",
+    "8,71 días"
+   ],
+   [
+    "Descubierta",
+    "1787, William Herschel"
+   ]
+  ],
+  "relacionados": [
+   "oberon",
+   "miranda",
+   "urano"
+  ],
+  "imagen": {
+   "commons": "File:Titania (moon) color.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Titania, la luna más grande de Urano"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Titania_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "oberon",
+  "slug": "oberon",
+  "nombre": "Oberón",
+  "alias": [
+   "Oberon"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna de Urano, antigua y llena de cráteres, con suelos oscuros en el fondo de algunos.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Urano"
+   ],
+   [
+    "Diámetro",
+    "≈ 1523 km"
+   ],
+   [
+    "Distancia a Urano",
+    "≈ 583 500 km"
+   ],
+   [
+    "Órbita",
+    "13,46 días"
+   ],
+   [
+    "Descubierta",
+    "1787, William Herschel"
+   ]
+  ],
+  "relacionados": [
+   "titania",
+   "umbriel",
+   "urano"
+  ],
+  "imagen": {
+   "commons": "File:Voyager 2 picture of Oberon.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Oberón, luna de Urano con cráteres brillantes"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Oberón_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "triton",
+  "slug": "triton",
+  "nombre": "Tritón",
+  "alias": [
+   "Triton"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "La gran luna de Neptuno: orbita al revés, tiene géiseres de nitrógeno y es de los lugares más fríos medidos.",
+  "descripcion": "Tritón es la única luna grande del Sistema Solar que orbita en sentido contrario al giro de su planeta, lo que indica que no nació con Neptuno: es probablemente un objeto del cinturón de Kuiper capturado. La Voyager 2 la fotografió en 1989 y vio chorros oscuros de nitrógeno. Su superficie, a unos −235 °C, es muy joven y está cubierta de hielos de nitrógeno. Con el tiempo se acerca a Neptuno y se desintegrará.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Neptuno"
+   ],
+   [
+    "Diámetro",
+    "2707 km"
+   ],
+   [
+    "Distancia a Neptuno",
+    "≈ 354 800 km"
+   ],
+   [
+    "Órbita",
+    "5,88 días, retrógrada"
+   ],
+   [
+    "Temperatura",
+    "≈ −235 °C"
+   ],
+   [
+    "Descubierto",
+    "1846, William Lassell"
+   ],
+   [
+    "Visitado por",
+    "Voyager 2 (1989)"
+   ]
+  ],
+  "curiosidades": [
+   "Tiene géiseres de nitrógeno que fueron detectados desde la Voyager 2.",
+   "Dentro de unos miles de millones de años puede romperse y formar un anillo."
+  ],
+  "relacionados": [
+   "neptuno",
+   "caronte",
+   "pluton"
+  ],
+  "imagen": {
+   "commons": "File:Triton moon mosaic Voyager 2 (large).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Tritón, luna helada de Neptuno, con su casquete polar rosado"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Tritón_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "caronte",
+  "slug": "caronte",
+  "nombre": "Caronte",
+  "alias": [
+   "Charon"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "B",
+  "resumen": "La mayor luna de Plutón: tan grande que ambos orbitan un punto que queda entre ellos.",
+  "descripcion": "Caronte mide poco más de la mitad que Plutón, una proporción enorme para una luna. Por eso el centro de masa de ambos queda fuera de Plutón, y se puede decir que forman un sistema doble. Siempre se muestran la misma cara. La sonda New Horizons la fotografió en 2015 y reveló cañones, montañas y un casquete polar rojizo, que se cree formado por gases que escapan de Plutón.",
+  "datos": [
+   [
+    "Tipo",
+    "Satélite natural de Plutón"
+   ],
+   [
+    "Diámetro",
+    "≈ 1212 km"
+   ],
+   [
+    "Distancia a Plutón",
+    "≈ 19 600 km"
+   ],
+   [
+    "Órbita",
+    "6,39 días"
+   ],
+   [
+    "Descubierta",
+    "1978, James Christy"
+   ],
+   [
+    "Visitada por",
+    "New Horizons (2015)"
+   ]
+  ],
+  "curiosidades": [
+   "Ambos mundos se muestran siempre la misma cara, como dos bailarines enfrentados.",
+   "El casquete rojizo de su polo se pinta con material que escapa de la atmósfera de Plutón."
+  ],
+  "relacionados": [
+   "pluton",
+   "triton",
+   "eris"
+  ],
+  "imagen": {
+   "commons": "File:Charon in True Color - High-Res.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Caronte, la gran luna de Plutón, con su casquete polar rojizo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Caronte_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "amaltea",
+  "slug": "amaltea",
+  "nombre": "Amaltea",
+  "alias": [
+   "Amalthea"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna alargada y rojiza que orbita muy cerca de Júpiter, la última descubierta mirando por un telescopio.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 250 × 146 × 128 km"
+   ],
+   [
+    "Distancia a Júpiter",
+    "≈ 181 400 km"
+   ],
+   [
+    "Órbita",
+    "≈ 12 horas"
+   ],
+   [
+    "Descubierta",
+    "1892, E. E. Barnard"
+   ],
+   [
+    "Visitada por",
+    "Galileo (2002)"
+   ]
+  ],
+  "relacionados": [
+   "io",
+   "europa",
+   "jupiter"
+  ],
+  "imagen": {
+   "commons": "File:Jupiter's moon Amalthea photographed by Galileo.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Amaltea, una luna alargada y rojiza de Júpiter, vista por la sonda Galileo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Júpiter",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Amaltea_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "pan",
+  "slug": "pan",
+  "nombre": "Pan",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna diminuta con forma de empanada que barre un hueco dentro de los anillos de Saturno.",
+  "datos": [
+   [
+    "Diámetro medio",
+    "≈ 28 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 133 600 km"
+   ],
+   [
+    "Órbita",
+    "≈ 13,8 horas"
+   ],
+   [
+    "Descubierta",
+    "1990, Mark Showalter (imágenes de Voyager)"
+   ],
+   [
+    "Visitada por",
+    "Cassini (2017)"
+   ]
+  ],
+  "relacionados": [
+   "dafnis",
+   "prometeo",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Pan (moon of Saturn).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Pan, una luna de Saturno con forma de empanada",
+   "zona": [
+    0.28,
+    0.2,
+    0.72,
+    0.8
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Pan_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "atlas",
+  "slug": "atlas",
+  "nombre": "Atlas",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna con forma de platillo que corre pegada al borde exterior del anillo principal de Saturno.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 41 × 35 × 19 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 137 700 km"
+   ],
+   [
+    "Órbita",
+    "≈ 14,4 horas"
+   ],
+   [
+    "Descubierta",
+    "1980, imágenes de Voyager 1"
+   ],
+   [
+    "Visitada por",
+    "Cassini (2017)"
+   ]
+  ],
+  "relacionados": [
+   "pan",
+   "prometeo",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Atlas color PIA21449.png",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Atlas, una luna de Saturno con forma de platillo volador, vista por la sonda Cassini"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Atlas_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "prometeo",
+  "slug": "prometeo",
+  "nombre": "Prometeo",
+  "alias": [
+   "Prometheus"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna alargada y muy porosa que, junto con Pandora, mantiene el estrecho anillo F de Saturno.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 136 × 79 × 59 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 139 400 km"
+   ],
+   [
+    "Órbita",
+    "≈ 14,7 horas"
+   ],
+   [
+    "Descubierta",
+    "1980, imágenes de Voyager 1"
+   ],
+   [
+    "Visitada por",
+    "Cassini (2004–2017)"
+   ]
+  ],
+  "relacionados": [
+   "pan",
+   "epimeteo",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Prometheus moon by Cassini on 2015-12-06.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Prometeo, una luna alargada de Saturno",
+   "zona": [
+    0.3,
+    0.2,
+    0.78,
+    0.8
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Prometeo_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "epimeteo",
+  "slug": "epimeteo",
+  "nombre": "Epimeteo",
+  "alias": [
+   "Epimetheus"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una de las dos lunas de Saturno que intercambian órbitas cada cuatro años sin chocar jamás.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 130 × 114 × 106 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 151 400 km"
+   ],
+   [
+    "Órbita",
+    "≈ 16,7 horas"
+   ],
+   [
+    "Descubierta",
+    "1966, Richard Walker (confirmada en 1978)"
+   ],
+   [
+    "Visitada por",
+    "Cassini (2004–2017)"
+   ]
+  ],
+  "relacionados": [
+   "jano",
+   "prometeo",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Epimetheus Mai2016.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Epimeteo, una luna irregular de Saturno con cráteres"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Epimeteo_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "jano",
+  "slug": "jano",
+  "nombre": "Jano",
+  "alias": [
+   "Janus"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La compañera de Epimeteo: las dos se cruzan, se intercambian de órbita y se separan de nuevo.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 203 × 185 × 153 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 151 500 km"
+   ],
+   [
+    "Órbita",
+    "≈ 16,7 horas"
+   ],
+   [
+    "Descubierta",
+    "1966, Audouin Dollfus"
+   ],
+   [
+    "Visitada por",
+    "Cassini (2004–2017)"
+   ]
+  ],
+  "relacionados": [
+   "epimeteo",
+   "prometeo",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Janus 2006 closeup by Cassinix2.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Jano, una luna con muchos cráteres de Saturno"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Jano_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "helena",
+  "slug": "helena",
+  "nombre": "Helena",
+  "alias": [
+   "Helene"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna «troyana» que acompaña a Dione en su órbita, siempre unos 60° por delante.",
+  "datos": [
+   [
+    "Diámetro medio",
+    "≈ 35 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 377 400 km"
+   ],
+   [
+    "Órbita",
+    "≈ 2,7 días"
+   ],
+   [
+    "Descubierta",
+    "1980, Pierre Laques y Jean Lecacheux"
+   ],
+   [
+    "Visitada por",
+    "Cassini (2004–2017)"
+   ]
+  ],
+  "relacionados": [
+   "dione",
+   "calipso",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Leading hemisphere of Helene - 20110618.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Helena, una luna de Saturno con la superficie suave por polvo de hielo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Helena_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "calipso",
+  "slug": "calipso",
+  "nombre": "Calipso",
+  "alias": [
+   "Calypso"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una pequeña luna que comparte órbita con Tetis, siempre 60° detrás de ella.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 30 × 23 × 14 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 294 700 km"
+   ],
+   [
+    "Órbita",
+    "≈ 1,9 días"
+   ],
+   [
+    "Descubierta",
+    "1980, equipo de Bradford Smith y otros"
+   ],
+   [
+    "Visitada por",
+    "Cassini (2004–2017)"
+   ]
+  ],
+  "relacionados": [
+   "telesto",
+   "tetis",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Calypso Cassini color 20100213.png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Calipso, una pequeña luna irregular de Saturno"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Calipso_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "telesto",
+  "slug": "telesto",
+  "nombre": "Telesto",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La otra compañera de Tetis: va 60° por delante de ella, en el mismo camino.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 33 × 24 × 20 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 294 700 km"
+   ],
+   [
+    "Órbita",
+    "≈ 1,9 días"
+   ],
+   [
+    "Descubierta",
+    "1980, imágenes del telescopio"
+   ],
+   [
+    "Visitada por",
+    "Cassini (2004–2017)"
+   ]
+  ],
+  "relacionados": [
+   "calipso",
+   "tetis",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Telesto N1507754980 2.png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Telesto, una pequeña luna de Saturno con la superficie lisa"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Telesto_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "dafnis",
+  "slug": "dafnis",
+  "nombre": "Dafnis",
+  "alias": [
+   "Daphnis"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna de apenas 8 km que abre una grieta en los anillos y levanta olas en sus bordes.",
+  "datos": [
+   [
+    "Diámetro medio",
+    "≈ 8 km"
+   ],
+   [
+    "Distancia a Saturno",
+    "≈ 136 500 km"
+   ],
+   [
+    "Órbita",
+    "≈ 14,3 horas"
+   ],
+   [
+    "Descubierta",
+    "2005, sonda Cassini"
+   ],
+   [
+    "Hueco que abre",
+    "División de Keeler, ≈ 42 km de ancho"
+   ]
+  ],
+  "relacionados": [
+   "pan",
+   "prometeo",
+   "saturno"
+  ],
+  "imagen": {
+   "commons": "File:Daphnis (Saturn's Moon).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Dafnis, una pequeña luna de Saturno con una cresta en el ecuador"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, lunas de Saturno",
+    "url": "https://science.nasa.gov/saturn/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Dafne_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "puck",
+  "slug": "puck",
+  "nombre": "Puck",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La mayor de las lunas interiores de Urano, descubierta en las imágenes de la sonda Voyager 2.",
+  "datos": [
+   [
+    "Diámetro",
+    "≈ 162 km"
+   ],
+   [
+    "Distancia a Urano",
+    "≈ 86 000 km"
+   ],
+   [
+    "Órbita",
+    "≈ 18,3 horas"
+   ],
+   [
+    "Descubierta",
+    "1985, Stephen Synnott (imágenes de Voyager 2)"
+   ],
+   [
+    "Visitada por",
+    "Voyager 2 (1986)"
+   ]
+  ],
+  "relacionados": [
+   "miranda",
+   "ariel",
+   "urano"
+  ],
+  "imagen": {
+   "commons": "File:Uranus moon Puck.png",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Puck, una luna de Urano con cráteres, vista por la sonda Voyager 2"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Puck_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nereida",
+  "slug": "nereida",
+  "nombre": "Nereida",
+  "alias": [
+   "Nereid"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna de Neptuno con una de las órbitas más alargadas del Sistema Solar.",
+  "datos": [
+   [
+    "Diámetro",
+    "≈ 340 km"
+   ],
+   [
+    "Distancia media a Neptuno",
+    "≈ 5,5 millones de km"
+   ],
+   [
+    "Órbita",
+    "≈ 360 días"
+   ],
+   [
+    "Descubierta",
+    "1949, Gerard Kuiper"
+   ],
+   [
+    "Fotografiada por",
+    "Voyager 2 (1989)"
+   ]
+  ],
+  "relacionados": [
+   "triton",
+   "proteo",
+   "neptuno"
+  ],
+  "imagen": {
+   "commons": "File:Nereid-Voyager2.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Nereida, una luna lejana de Neptuno, vista por la sonda Voyager 2"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nereida_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "proteo",
+  "slug": "proteo",
+  "nombre": "Proteo",
+  "alias": [
+   "Proteus"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La segunda luna más grande de Neptuno: tan oscura que no se descubrió hasta que llegó una sonda.",
+  "datos": [
+   [
+    "Diámetro",
+    "≈ 420 km"
+   ],
+   [
+    "Distancia a Neptuno",
+    "≈ 117 600 km"
+   ],
+   [
+    "Órbita",
+    "≈ 27 horas"
+   ],
+   [
+    "Descubierta",
+    "1989, imágenes de Voyager 2"
+   ],
+   [
+    "Cráter mayor",
+    "Pharos, ≈ 150 km"
+   ]
+  ],
+  "relacionados": [
+   "nereida",
+   "triton",
+   "neptuno"
+  ],
+  "imagen": {
+   "commons": "File:Proteus (Voyager 2).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Proteo, una luna oscura de Neptuno con un gran cráter"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Proteo_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nix",
+  "slug": "nix",
+  "nombre": "Nix",
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "Una luna pequeña de Plutón que, según el telescopio Hubble, da vueltas de forma caótica sobre sí misma.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 50 × 35 × 33 km"
+   ],
+   [
+    "Distancia a Plutón",
+    "≈ 48 700 km"
+   ],
+   [
+    "Órbita",
+    "≈ 24,9 días"
+   ],
+   [
+    "Descubierta",
+    "2005, telescopio Hubble"
+   ],
+   [
+    "Visitada por",
+    "New Horizons (2015)"
+   ]
+  ],
+  "relacionados": [
+   "hidra",
+   "caronte",
+   "pluton"
+  ],
+  "imagen": {
+   "commons": "File:NH-PlutoMoons-Nix-Hydra-20150714.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Nix, una pequeña luna de Plutón, vista por la sonda New Horizons",
+   "zona": [
+    0.03,
+    0.3,
+    0.4,
+    0.82
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nix_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "hidra",
+  "slug": "hidra",
+  "nombre": "Hidra",
+  "alias": [
+   "Hydra"
+  ],
+  "portal": "sistema-solar",
+  "subgrupo": "Lunas",
+  "tipo": "Satélite natural",
+  "nivel": "C",
+  "resumen": "La luna más lejana de Plutón conocida, de forma irregular y superficie muy brillante.",
+  "datos": [
+   [
+    "Tamaño",
+    "≈ 65 × 45 × 25 km"
+   ],
+   [
+    "Distancia a Plutón",
+    "≈ 64 700 km"
+   ],
+   [
+    "Órbita",
+    "≈ 38,2 días"
+   ],
+   [
+    "Descubierta",
+    "2005, telescopio Hubble"
+   ],
+   [
+    "Visitada por",
+    "New Horizons (2015)"
+   ]
+  ],
+  "relacionados": [
+   "nix",
+   "caronte",
+   "pluton"
+  ],
+  "imagen": {
+   "commons": "File:NH-PlutoMoons-Nix-Hydra-20150714.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Hidra, la luna más externa de Plutón, vista por la sonda New Horizons",
+   "zona": [
+    0.62,
+    0.3,
+    0.98,
+    0.82
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA",
+    "url": "https://science.nasa.gov/moons/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Hidra_(satélite)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]

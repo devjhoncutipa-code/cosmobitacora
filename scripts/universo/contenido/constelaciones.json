@@ -1,0 +1,1657 @@
+[
+ {
+  "id": "orion",
+  "slug": "orion",
+  "nombre": "Orión",
+  "alias": [
+   "Orion"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Invierno boreal",
+  "tipo": "Constelación",
+  "nivel": "B",
+  "resumen": "El cazador del cielo: una de las constelaciones más reconocibles, con tres estrellas alineadas en el cinturón.",
+  "descripcion": "Orión se reconoce por su figura de reloj de arena y por el cinturón de tres estrellas casi alineadas. Contiene dos de las estrellas más brillantes: la supergigante roja Betelgeuse y la azul Rigel. Debajo del cinturón cuelga la nebulosa de Orión, una guardería de estrellas visible a simple vista como una mancha borrosa. Se ve desde casi todo el planeta.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Orion"
+   ],
+   [
+    "Estrellas principales",
+    "Betelgeuse, Rigel, Bellatrix"
+   ],
+   [
+    "Asterismo",
+    "El Cinturón (Tres Marías)"
+   ],
+   [
+    "Objeto destacado",
+    "Nebulosa de Orión (M42)"
+   ],
+   [
+    "Mejor época",
+    "De diciembre a marzo (hemisferio norte)"
+   ],
+   [
+    "Visible desde",
+    "Ambos hemisferios"
+   ]
+  ],
+  "curiosidades": [
+   "Las Tres Marías son Alnitak, Alnilam y Mintaka, y están a distancias muy distintas de nosotros.",
+   "La Nebulosa de Orión es tan brillante que se ve sin telescopio, a unos 1300 años luz."
+  ],
+  "relacionados": [
+   "betelgeuse",
+   "sirio",
+   "tauro"
+  ],
+  "imagen": {
+   "commons": "File:Orion IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Orión con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Orión_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "osa-mayor",
+  "slug": "osa-mayor",
+  "nombre": "Osa Mayor",
+  "alias": [
+   "Ursa Major"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Norte",
+  "tipo": "Constelación",
+  "nivel": "B",
+  "resumen": "La tercera constelación más grande, que contiene el famoso Carro o Cucharón.",
+  "descripcion": "La Osa Mayor es una de las constelaciones más antiguas conocidas y la tercera más grande por área. Siete de sus estrellas forman el asterismo del Carro, el Cucharón o el Gran Carro, según el país. Dos de ellas, Dubhe y Merak, apuntan hacia Polaris. En el hemisferio norte es visible casi todo el año y, desde latitudes altas, nunca se pone.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Ursa Major"
+   ],
+   [
+    "Estrellas principales",
+    "Dubhe, Alioth, Alkaid, Merak"
+   ],
+   [
+    "Asterismo",
+    "El Carro (siete estrellas)"
+   ],
+   [
+    "Lugar útil",
+    "Sirve para encontrar Polaris"
+   ],
+   [
+    "Visible",
+    "Todo el año en el norte"
+   ],
+   [
+    "Posición",
+    "Hemisferio norte"
+   ]
+  ],
+  "curiosidades": [
+   "Mizar, en la lanza, es una doble que servía como prueba de vista.",
+   "Cinco de las siete estrellas del Carro se mueven juntas por el espacio, como un grupo."
+  ],
+  "relacionados": [
+   "osa-menor",
+   "polaris"
+  ],
+  "imagen": {
+   "commons": "File:Ursa Major IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Osa Mayor con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Osa_Mayor"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "osa-menor",
+  "slug": "osa-menor",
+  "nombre": "Osa Menor",
+  "alias": [
+   "Ursa Minor"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Norte",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "La constelación de la Estrella Polar, en la punta de su cola.",
+  "descripcion": "La Osa Menor se parece a una versión pequeña del Carro. Polaris está al final de su cola, así que esta constelación casi no cambia de lugar durante la noche. Es de las más útiles para orientarse en el hemisferio norte.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Ursa Minor"
+   ],
+   [
+    "Estrella principal",
+    "Polaris"
+   ],
+   [
+    "Asterismo",
+    "El Carro Menor"
+   ],
+   [
+    "Visible",
+    "Todo el año en el norte"
+   ],
+   [
+    "Utilidad",
+    "Marca el norte"
+   ]
+  ],
+  "curiosidades": [
+   "Polaris es el punto fijo alrededor del cual giran las demás constelaciones."
+  ],
+  "relacionados": [
+   "polaris",
+   "osa-mayor"
+  ],
+  "imagen": {
+   "commons": "File:Ursa Minor IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Osa Menor con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Osa_Menor"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "casiopea",
+  "slug": "casiopea",
+  "nombre": "Casiopea",
+  "alias": [
+   "Cassiopeia"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Norte",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "Reconocible por su forma de W o de M, siempre visible en el norte.",
+  "descripcion": "Casiopea tiene cinco estrellas brillantes que forman una W cuando se ve de un lado y una M del otro. Está del lado opuesto a la Osa Mayor respecto de Polaris. En ella se encuentra el remanente de supernova Casiopea A.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Cassiopeia"
+   ],
+   [
+    "Forma",
+    "W o M"
+   ],
+   [
+    "Visible",
+    "Todo el año en el norte"
+   ],
+   [
+    "Objeto destacado",
+    "Remanente de supernova Casiopea A"
+   ],
+   [
+    "Posición",
+    "Hemisferio norte"
+   ]
+  ],
+  "curiosidades": [
+   "Representa a una reina de la mitología griega."
+  ],
+  "relacionados": [
+   "osa-mayor",
+   "polaris"
+  ],
+  "imagen": {
+   "commons": "File:Cassiopeia IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Casiopea con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Casiopea_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cruz-del-sur",
+  "slug": "cruz-del-sur",
+  "nombre": "Cruz del Sur",
+  "alias": [
+   "Crux"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Sur",
+  "tipo": "Constelación",
+  "nivel": "B",
+  "resumen": "La constelación más pequeña de las 88, símbolo del hemisferio sur.",
+  "descripcion": "La Cruz del Sur es la más pequeña de las 88 constelaciones, pero también una de las más famosas. Forma una cruz con cuatro estrellas brillantes y se ve solo desde el hemisferio sur y las latitudes tropicales del norte. Su eje largo apunta casi hacia el polo sur celeste. Varias banderas, como las de Australia, Nueva Zelanda y Brasil, la incluyen.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Crux"
+   ],
+   [
+    "Estrellas principales",
+    "Acrux, Mimosa, Gacrux, Imai"
+   ],
+   [
+    "Tamaño",
+    "La más pequeña de las 88"
+   ],
+   [
+    "Objeto destacado",
+    "Saco de Carbón (nebulosa oscura)"
+   ],
+   [
+    "Visible desde",
+    "Hemisferio sur y trópico norte"
+   ],
+   [
+    "Utilidad",
+    "Su eje largo señala el sur"
+   ]
+  ],
+  "curiosidades": [
+   "Al lado de la cruz se ve el Saco de Carbón, una nube oscura sobre la Vía Láctea.",
+   "Aparece en las banderas de Australia, Nueva Zelanda, Brasil y Papúa Nueva Guinea."
+  ],
+  "relacionados": [
+   "alfa-centauri",
+   "centauro"
+  ],
+  "imagen": {
+   "commons": "File:Crux IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Cruz del Sur con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Cruz_del_Sur_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "escorpio",
+  "slug": "escorpio",
+  "nombre": "Escorpio",
+  "alias": [
+   "Scorpius"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "B",
+  "resumen": "Un escorpión de estrellas con el rojo Antares como corazón.",
+  "descripcion": "Escorpio es una de las constelaciones del zodíaco y una de las pocas cuya forma se parece de verdad a lo que representa: un escorpión con su cola curvada. En el centro brilla Antares, una supergigante roja. En esa dirección del cielo se encuentra la parte más densa de la Vía Láctea. Se ve mejor en las noches de verano del hemisferio norte.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Scorpius"
+   ],
+   [
+    "Estrella principal",
+    "Antares"
+   ],
+   [
+    "Figura",
+    "Escorpión con cola curva"
+   ],
+   [
+    "Mejor época",
+    "Verano boreal"
+   ],
+   [
+    "Zodiaco",
+    "Sí"
+   ],
+   [
+    "Dirección",
+    "Hacia el centro de la Vía Láctea"
+   ]
+  ],
+  "curiosidades": [
+   "Antares significa «rival de Marte» por su color rojizo.",
+   "Los antiguos la veían como un escorpión; desde Chile y Australia se ve casi sobre la cabeza."
+  ],
+  "relacionados": [
+   "antares",
+   "sagitario"
+  ],
+  "imagen": {
+   "commons": "File:Scorpius IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Escorpio con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Escorpio_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "sagitario",
+  "slug": "sagitario",
+  "nombre": "Sagitario",
+  "alias": [
+   "Sagittarius"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "B",
+  "resumen": "La constelación que señala el centro de nuestra galaxia.",
+  "descripcion": "En dirección a Sagitario, a unos 26 000 años luz, está el centro de la Vía Láctea, donde se oculta el agujero negro supermasivo Sagitario A*. Sus estrellas más brillantes forman un asterismo llamado «la Tetera». Es una constelación del zodíaco y contiene muchos cúmulos y nebulosas, como la Laguna y la Trífida.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Sagittarius"
+   ],
+   [
+    "Asterismo",
+    "La Tetera"
+   ],
+   [
+    "Zodiaco",
+    "Sí"
+   ],
+   [
+    "Dirección",
+    "Centro de la Vía Láctea"
+   ],
+   [
+    "Objetos destacados",
+    "Sagitario A*, nebulosa de la Laguna"
+   ],
+   [
+    "Mejor época",
+    "Verano boreal"
+   ]
+  ],
+  "curiosidades": [
+   "Sagitario A*, el agujero negro del centro, tiene unos 4 millones de veces la masa del Sol.",
+   "Al mirar hacia Sagitario se ve la parte más densa y brillante de la Vía Láctea."
+  ],
+  "relacionados": [
+   "escorpio",
+   "antares"
+  ],
+  "imagen": {
+   "commons": "File:Sagittarius IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Sagitario con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Sagitario_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "leo",
+  "slug": "leo",
+  "nombre": "Leo",
+  "alias": [
+   "Leo"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "Un león formado por una hoz de estrellas y el brillante Regulo.",
+  "descripcion": "Leo es una constelación del zodíaco con una forma reconocible: una hoz que dibuja la cabeza y el pecho, y un triángulo para las ancas. Su estrella más brillante es Regulo. Cerca de ella nace la lluvia de meteoros de las Leónidas, que se observa en noviembre.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Leo"
+   ],
+   [
+    "Estrella principal",
+    "Régulo"
+   ],
+   [
+    "Asterismo",
+    "La Hoz"
+   ],
+   [
+    "Zodiaco",
+    "Sí"
+   ],
+   [
+    "Lluvia de meteoros",
+    "Leónidas (noviembre)"
+   ]
+  ],
+  "curiosidades": [
+   "Las Leónidas son restos del cometa Tempel-Tuttle."
+  ],
+  "relacionados": [
+   "geminis",
+   "tauro"
+  ],
+  "imagen": {
+   "commons": "File:Leo IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Leo con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Leo_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "tauro",
+  "slug": "tauro",
+  "nombre": "Tauro",
+  "alias": [
+   "Taurus"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "B",
+  "resumen": "El toro del cielo: contiene las Pléyades, las Híades y el rojizo Aldebarán.",
+  "descripcion": "En Tauro se encuentran dos cúmulos abiertos muy visibles: las Pléyades, un grupo compacto de estrellas azules jóvenes, y las Híades, en forma de V. Su estrella roja más brillante, Aldebarán, parece el ojo del toro, aunque está mucho más cerca de nosotros que las Híades. Allí también está la nebulosa del Cangrejo, restos de una supernova vista en el año 1054.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Taurus"
+   ],
+   [
+    "Estrella principal",
+    "Aldebarán"
+   ],
+   [
+    "Cúmulos",
+    "Pléyades e Híades"
+   ],
+   [
+    "Remanente",
+    "Nebulosa del Cangrejo (M1)"
+   ],
+   [
+    "Zodiaco",
+    "Sí"
+   ],
+   [
+    "Mejor época",
+    "Invierno boreal"
+   ]
+  ],
+  "curiosidades": [
+   "La nebulosa del Cangrejo nació de una supernova registrada por astrónomos chinos en 1054.",
+   "Las Pléyades se reconocen en muchas culturas, a veces como siete hermanas."
+  ],
+  "relacionados": [
+   "orion",
+   "geminis"
+  ],
+  "imagen": {
+   "commons": "File:Taurus IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Tauro con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Tauro_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "geminis",
+  "slug": "geminis",
+  "nombre": "Géminis",
+  "alias": [
+   "Gemini"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "Los gemelos Cástor y Pólux, dos estrellas brillantes que marcan sus cabezas.",
+  "descripcion": "Géminis es una constelación del zodíaco con dos estrellas muy brillantes, Cástor y Pólux, que dibujan las cabezas de los gemelos. Cástor es en realidad un sistema de seis estrellas. En diciembre se observa la lluvia de meteoros de las Gemínidas, una de las más activas.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Gemini"
+   ],
+   [
+    "Estrellas principales",
+    "Cástor y Pólux"
+   ],
+   [
+    "Zodiaco",
+    "Sí"
+   ],
+   [
+    "Lluvia de meteoros",
+    "Gemínidas (diciembre)"
+   ],
+   [
+    "Mejor época",
+    "Invierno boreal"
+   ]
+  ],
+  "curiosidades": [
+   "Cástor es un sistema de seis estrellas."
+  ],
+  "relacionados": [
+   "orion",
+   "tauro",
+   "leo"
+  ],
+  "imagen": {
+   "commons": "File:Gemini IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Géminis con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Géminis_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cisne",
+  "slug": "cisne",
+  "nombre": "Cisne",
+  "alias": [
+   "Cygnus"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Verano boreal",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "Un ave con las alas abiertas sobre la Vía Láctea: la Cruz del Norte.",
+  "descripcion": "El Cisne forma una cruz en el cielo, por eso se la llama Cruz del Norte. En su extremo está Deneb, una supergigante blanca muy lejana. La constelación se encuentra sobre la banda de la Vía Láctea y contiene Cygnus X-1, una de las primeras fuentes de rayos X asociadas a un agujero negro.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Cygnus"
+   ],
+   [
+    "Estrella principal",
+    "Deneb"
+   ],
+   [
+    "Asterismo",
+    "Cruz del Norte"
+   ],
+   [
+    "Objeto destacado",
+    "Cygnus X-1"
+   ],
+   [
+    "Mejor época",
+    "Verano boreal"
+   ]
+  ],
+  "curiosidades": [
+   "Deneb forma parte del Triángulo de Verano con Vega y Altair."
+  ],
+  "relacionados": [
+   "lira",
+   "aguila"
+  ],
+  "imagen": {
+   "commons": "File:Cygnus IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Cisne con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Cisne_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "lira",
+  "slug": "lira",
+  "nombre": "Lira",
+  "alias": [
+   "Lyra"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Verano boreal",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "Una constelación pequeña que contiene a Vega, una de las estrellas más brillantes del cielo.",
+  "descripcion": "Lira es pequeña, pero tiene a Vega, la quinta estrella más brillante del cielo nocturno. Entre sus estrellas se encuentra la nebulosa del Anillo, una nube de gas que dejó una estrella al morir. Con Deneb y Altair forma el Triángulo de Verano.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Lyra"
+   ],
+   [
+    "Estrella principal",
+    "Vega"
+   ],
+   [
+    "Objeto destacado",
+    "Nebulosa del Anillo (M57)"
+   ],
+   [
+    "Mejor época",
+    "Verano boreal"
+   ],
+   [
+    "Asterismo",
+    "Triángulo de Verano (junto con Deneb y Altair)"
+   ]
+  ],
+  "curiosidades": [
+   "Vega fue la estrella polar hace unos 12 000 años y volverá a serlo en unos 13 000."
+  ],
+  "relacionados": [
+   "cisne",
+   "aguila"
+  ],
+  "imagen": {
+   "commons": "File:Lyra IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Lira con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Lira_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "aguila",
+  "slug": "aguila",
+  "nombre": "Águila",
+  "alias": [
+   "Aquila"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Verano boreal",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "El águila que sobrevuela la Vía Láctea, con Altair en el centro.",
+  "descripcion": "En el Águila brilla Altair, una estrella blanca cercana que gira tan deprisa que está aplastada por los polos. Junto con Vega y Deneb forma el Triángulo de Verano, una guía excelente para empezar a reconocer constelaciones.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Aquila"
+   ],
+   [
+    "Estrella principal",
+    "Altair"
+   ],
+   [
+    "Mejor época",
+    "Verano boreal"
+   ],
+   [
+    "Asterismo",
+    "Triángulo de Verano"
+   ],
+   [
+    "Visible desde",
+    "Ambos hemisferios"
+   ]
+  ],
+  "curiosidades": [
+   "Altair da una vuelta completa sobre sí misma en unas nueve horas."
+  ],
+  "relacionados": [
+   "lira",
+   "cisne"
+  ],
+  "imagen": {
+   "commons": "File:Aquila IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Águila con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Águila_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "centauro",
+  "slug": "centauro",
+  "nombre": "Centauro",
+  "alias": [
+   "Centaurus"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Sur",
+  "tipo": "Constelación",
+  "nivel": "B",
+  "resumen": "Una gran constelación austral con Alfa Centauri y el cúmulo Omega Centauri.",
+  "descripcion": "El Centauro es una constelación grande del sur. Contiene a Alfa Centauri, el sistema estelar más cercano al Sol, y a Omega Centauri, el cúmulo globular más grande y brillante que se observa desde la Tierra. También alberga la galaxia Centaurus A. Se ve junto a la Cruz del Sur.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Centaurus"
+   ],
+   [
+    "Estrellas principales",
+    "Alfa Centauri y Hadar"
+   ],
+   [
+    "Objeto destacado",
+    "Omega Centauri"
+   ],
+   [
+    "Galaxia",
+    "Centaurus A"
+   ],
+   [
+    "Visible desde",
+    "Hemisferio sur y trópico norte"
+   ],
+   [
+    "Vecina",
+    "Cruz del Sur"
+   ]
+  ],
+  "curiosidades": [
+   "Omega Centauri contiene varios millones de estrellas.",
+   "Alfa Centauri, en su pata, es el sistema estelar más cercano al Sol."
+  ],
+  "relacionados": [
+   "alfa-centauri",
+   "cruz-del-sur",
+   "proxima-centauri"
+  ],
+  "imagen": {
+   "commons": "File:Centaurus IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Centauro con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Centauro_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "virgo",
+  "slug": "virgo",
+  "nombre": "Virgo",
+  "alias": [
+   "Virgo"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "La segunda constelación más grande del cielo, con Espiga como estrella principal.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Virgo"
+   ],
+   [
+    "Estrellas principales",
+    "Espiga (Spica), Porrima, Vindemiatrix"
+   ],
+   [
+    "Objeto destacado",
+    "Cúmulo de galaxias de Virgo"
+   ],
+   [
+    "Mejor época",
+    "De abril a junio (hemisferio norte)"
+   ],
+   [
+    "Zodiaco",
+    "Sí, el Sol pasa por ella a fines del verano boreal"
+   ]
+  ],
+  "relacionados": [
+   "leo",
+   "libra",
+   "sombrero"
+  ],
+  "imagen": {
+   "commons": "File:Virgo IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Virgo con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Virgo_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "libra",
+  "slug": "libra",
+  "nombre": "Libra",
+  "alias": [
+   "Libra"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "La única constelación del zodiaco que representa un objeto: la balanza.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Libra"
+   ],
+   [
+    "Estrellas principales",
+    "Zubeneschamali, Zubenelgenubi"
+   ],
+   [
+    "Origen",
+    "Antes se consideraba las garras de Escorpio"
+   ],
+   [
+    "Mejor época",
+    "De mayo a julio (hemisferio norte)"
+   ],
+   [
+    "Sistema destacado",
+    "Gliese 581, una enana roja con planetas"
+   ]
+  ],
+  "relacionados": [
+   "escorpio",
+   "virgo",
+   "gliese-581"
+  ],
+  "imagen": {
+   "commons": "File:Libra IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Libra con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Libra_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "capricornio",
+  "slug": "capricornio",
+  "nombre": "Capricornio",
+  "alias": [
+   "Capricornus"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "La «cabra-pez» del zodiaco, una constelación débil pero muy antigua.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Capricornus"
+   ],
+   [
+    "Estrellas principales",
+    "Deneb Algedi, Dabih, Algedi"
+   ],
+   [
+    "Forma",
+    "Cabra con cola de pez"
+   ],
+   [
+    "Mejor época",
+    "De agosto a octubre (hemisferio norte)"
+   ],
+   [
+    "Objeto destacado",
+    "Cúmulo globular M30"
+   ]
+  ],
+  "relacionados": [
+   "sagitario",
+   "acuario",
+   "escorpio"
+  ],
+  "imagen": {
+   "commons": "File:Capricornus IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Capricornio con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Capricornio_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "acuario",
+  "slug": "acuario",
+  "nombre": "Acuario",
+  "alias": [
+   "Aquarius"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "El portador de agua, con la estrella TRAPPIST-1 y la nebulosa de la Hélice.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Aquarius"
+   ],
+   [
+    "Estrellas principales",
+    "Sadalsuud, Sadalmelik"
+   ],
+   [
+    "Objeto destacado",
+    "Nebulosa de la Hélice"
+   ],
+   [
+    "Sistema destacado",
+    "TRAPPIST-1 y sus siete planetas"
+   ],
+   [
+    "Mejor época",
+    "De septiembre a noviembre (hemisferio norte)"
+   ]
+  ],
+  "relacionados": [
+   "capricornio",
+   "piscis",
+   "trappist-1"
+  ],
+  "imagen": {
+   "commons": "File:Aquarius IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Acuario con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Acuario_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "piscis",
+  "slug": "piscis",
+  "nombre": "Piscis",
+  "alias": [
+   "Pisces"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "Dos peces atados por una cuerda, donde hoy cae el equinoccio de marzo.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Pisces"
+   ],
+   [
+    "Estrella principal",
+    "Alrescha"
+   ],
+   [
+    "Rasgo",
+    "Aquí está el punto vernal, el equinoccio de marzo"
+   ],
+   [
+    "Mejor época",
+    "De octubre a diciembre (hemisferio norte)"
+   ],
+   [
+    "Zodiaco",
+    "Sí"
+   ]
+  ],
+  "relacionados": [
+   "aries",
+   "acuario",
+   "pegaso"
+  ],
+  "imagen": {
+   "commons": "File:Pisces IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Piscis con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Piscis_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "aries",
+  "slug": "aries",
+  "nombre": "Aries",
+  "alias": [
+   "Aries"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "Una constelación pequeña pero muy antigua que simbolizó el comienzo del año.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Aries"
+   ],
+   [
+    "Estrella principal",
+    "Hamal"
+   ],
+   [
+    "Historia",
+    "Hace miles de años el equinoccio de marzo caía aquí"
+   ],
+   [
+    "Mejor época",
+    "De noviembre a enero (hemisferio norte)"
+   ],
+   [
+    "Zodiaco",
+    "Sí"
+   ]
+  ],
+  "relacionados": [
+   "tauro",
+   "piscis",
+   "pleyades"
+  ],
+  "imagen": {
+   "commons": "File:Aries IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Aries con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Aries_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cancer",
+  "slug": "cancer",
+  "nombre": "Cáncer",
+  "alias": [
+   "Cancer"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Zodiaco",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "La constelación zodiacal más tenue, con el Pesebre, un cúmulo visible a simple vista.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Cancer"
+   ],
+   [
+    "Objeto destacado",
+    "Cúmulo del Pesebre (M44)"
+   ],
+   [
+    "Sistema destacado",
+    "55 Cancri, con el planeta 55 Cancri e"
+   ],
+   [
+    "Brillo",
+    "Sin estrellas muy brillantes"
+   ],
+   [
+    "Mejor época",
+    "De febrero a abril (hemisferio norte)"
+   ]
+  ],
+  "relacionados": [
+   "leo",
+   "geminis",
+   "55-cancri-e"
+  ],
+  "imagen": {
+   "commons": "File:Cancer IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Cáncer con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Cáncer_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "can-mayor",
+  "slug": "can-mayor",
+  "nombre": "Can Mayor",
+  "alias": [
+   "Canis Major"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Invierno boreal",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "El Perro Mayor, que contiene a Sirio, la estrella más brillante del cielo.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Canis Major"
+   ],
+   [
+    "Estrella principal",
+    "Sirio"
+   ],
+   [
+    "Otras estrellas",
+    "Mirzam, Adhara, Wezen"
+   ],
+   [
+    "Mejor época",
+    "De enero a marzo (hemisferio norte)"
+   ],
+   [
+    "Objeto destacado",
+    "VY Canis Majoris, una hipergigante roja"
+   ]
+  ],
+  "relacionados": [
+   "sirio",
+   "orion",
+   "betelgeuse"
+  ],
+  "imagen": {
+   "commons": "File:Canis Major IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Can Mayor con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Can_Mayor"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "pegaso",
+  "slug": "pegaso",
+  "nombre": "Pegaso",
+  "alias": [
+   "Pegasus"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Otoño boreal",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "El caballo alado, que contiene el gran «Cuadrado de Pegaso».",
+  "datos": [
+   [
+    "Nombre latino",
+    "Pegasus"
+   ],
+   [
+    "Estrellas principales",
+    "Markab, Scheat, Algenib"
+   ],
+   [
+    "Asterismo",
+    "Cuadrado de Pegaso"
+   ],
+   [
+    "Planeta destacado",
+    "51 Pegasi b, el primer exoplaneta de una estrella normal"
+   ],
+   [
+    "Mejor época",
+    "De septiembre a noviembre (hemisferio norte)"
+   ]
+  ],
+  "relacionados": [
+   "piscis",
+   "acuario",
+   "51-pegasi-b"
+  ],
+  "imagen": {
+   "commons": "File:Pegasus IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Pegaso con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Pegaso_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "perseo",
+  "slug": "perseo",
+  "nombre": "Perseo",
+  "alias": [
+   "Perseus"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Otoño boreal",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "El héroe de la mitología griega, con Algol y el origen de las Perseidas.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Perseus"
+   ],
+   [
+    "Estrellas principales",
+    "Mirfak, Algol"
+   ],
+   [
+    "Fenómeno",
+    "Radiante de las lluvias de meteoros Perseidas"
+   ],
+   [
+    "Objeto destacado",
+    "Doble cúmulo de Perseo"
+   ],
+   [
+    "Mejor época",
+    "De octubre a febrero (hemisferio norte)"
+   ]
+  ],
+  "relacionados": [
+   "casiopea",
+   "perseidas",
+   "tauro"
+  ],
+  "imagen": {
+   "commons": "File:Perseus IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Perseo con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Perseo_(constelación)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ofiuco",
+  "slug": "ofiuco",
+  "nombre": "Ofiuco",
+  "alias": [
+   "Ophiuchus"
+  ],
+  "portal": "constelaciones",
+  "subgrupo": "Verano boreal",
+  "tipo": "Constelación",
+  "nivel": "C",
+  "resumen": "El portador de la serpiente, por donde el Sol pasa unos días cada diciembre.",
+  "datos": [
+   [
+    "Nombre latino",
+    "Ophiuchus"
+   ],
+   [
+    "Estrella cercana",
+    "Estrella de Barnard"
+   ],
+   [
+    "Objeto destacado",
+    "Supernova de Kepler (1604)"
+   ],
+   [
+    "Zodiaco",
+    "El Sol cruza su límite del 30 de noviembre al 17 de diciembre"
+   ],
+   [
+    "Mejor época",
+    "De junio a agosto (hemisferio norte)"
+   ]
+  ],
+  "relacionados": [
+   "escorpio",
+   "barnard",
+   "supernova-de-kepler"
+  ],
+  "imagen": {
+   "commons": "File:Ophiuchus IAU.svg",
+   "forma": "negro",
+   "tipo": "diagrama",
+   "alt": "Mapa de la constelación de Ofiuco con sus estrellas principales y sus límites",
+   "zona": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "IAU, constelaciones",
+    "url": "https://www.iau.org/public/themes/constellations/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Ofiuco"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]

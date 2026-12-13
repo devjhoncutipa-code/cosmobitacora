@@ -1,0 +1,1658 @@
+[
+ {
+  "id": "trappist-1",
+  "slug": "trappist-1",
+  "nombre": "TRAPPIST-1",
+  "portal": "exoplanetas",
+  "subgrupo": "Sistemas con varios planetas",
+  "tipo": "Sistema planetario",
+  "nivel": "B",
+  "resumen": "Una estrellita roja con siete planetas rocosos del tamaño de la Tierra, tres de ellos en la zona habitable.",
+  "descripcion": "TRAPPIST-1 es una enana roja ultrafría a unos 40 años luz. En 2017 se anunció que la rodean siete planetas rocosos de tamaño parecido al de la Tierra. Están tan juntos que todos orbitan mucho más cerca que Mercurio del Sol: sus años duran entre 1,5 y 19 días. Tres de ellos, e, f y g, están en la zona donde podría existir agua líquida. El telescopio Webb estudia sus atmósferas.",
+  "datos": [
+   [
+    "Tipo",
+    "Sistema de siete planetas rocosos"
+   ],
+   [
+    "Estrella",
+    "Enana roja ultrafría"
+   ],
+   [
+    "Distancia",
+    "≈ 40 años luz"
+   ],
+   [
+    "Constelación",
+    "Acuario"
+   ],
+   [
+    "Planetas",
+    "7 (b a h)"
+   ],
+   [
+    "Años de los planetas",
+    "1,5 a 19 días"
+   ],
+   [
+    "Zona habitable",
+    "Planetas e, f y g"
+   ]
+  ],
+  "curiosidades": [
+   "Vistos desde la superficie de uno de ellos, los otros planetas se verían más grandes que la Luna en nuestro cielo.",
+   "Es el sistema con más planetas rocosos de tamaño terrestre que se conoce."
+  ],
+  "relacionados": [
+   "proxima-centauri",
+   "k2-18b",
+   "kepler-186f"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of view from one of the middle planets in the TRAPPIST-1 system.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: vista desde un planeta del sistema TRAPPIST-1, con los otros planetas y la pequeña estrella roja"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, TRAPPIST-1",
+    "url": "https://exoplanets.nasa.gov/trappist1/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/TRAPPIST-1"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "51-pegasi-b",
+  "slug": "51-pegasi-b",
+  "nombre": "51 Pegasi b",
+  "alias": [
+   "Dimidio"
+  ],
+  "portal": "exoplanetas",
+  "subgrupo": "Júpiteres calientes",
+  "tipo": "Júpiter caliente",
+  "nivel": "B",
+  "resumen": "El primer exoplaneta descubierto alrededor de una estrella parecida al Sol, en 1995.",
+  "descripcion": "En 1995, Michel Mayor y Didier Queloz anunciaron un planeta en la estrella 51 Pegasi, a unos 50 años luz. Orbita tan cerca de su estrella que da una vuelta en solo cuatro días. Fue una sorpresa: nadie esperaba que un planeta gigante pudiera estar tan cerca. Los llamamos «Júpiteres calientes». Este hallazgo abrió la era de los exoplanetas y les valió el Nobel de Física de 2019.",
+  "datos": [
+   [
+    "Tipo",
+    "Júpiter caliente"
+   ],
+   [
+    "Estrella",
+    "51 Pegasi (parecida al Sol)"
+   ],
+   [
+    "Distancia",
+    "≈ 50 años luz"
+   ],
+   [
+    "Constelación",
+    "Pegaso"
+   ],
+   [
+    "Año",
+    "≈ 4,2 días"
+   ],
+   [
+    "Masa",
+    "≈ la mitad de la de Júpiter"
+   ],
+   [
+    "Descubrimiento",
+    "1995, Mayor y Queloz"
+   ]
+  ],
+  "curiosidades": [
+   "Está unas 20 veces más cerca de su estrella que la Tierra del Sol.",
+   "Mayor y Queloz recibieron el Nobel de Física en 2019 por este hallazgo."
+  ],
+  "relacionados": [
+   "osiris",
+   "wasp-121b"
+  ],
+  "imagen": {
+   "commons": "File:Artist impression of the exoplanet 51 Pegasi b.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: 51 Pegasi b, un gigante gaseoso muy cerca de su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/51_Pegasi_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "osiris",
+  "slug": "osiris",
+  "nombre": "HD 209458 b",
+  "alias": [
+   "Osiris"
+  ],
+  "portal": "exoplanetas",
+  "subgrupo": "Júpiteres calientes",
+  "tipo": "Júpiter caliente",
+  "nivel": "C",
+  "resumen": "El primer exoplaneta visto pasar frente a su estrella y el primero con atmósfera detectada.",
+  "datos": [
+   [
+    "Tipo",
+    "Júpiter caliente"
+   ],
+   [
+    "Distancia",
+    "≈ 159 años luz"
+   ],
+   [
+    "Constelación",
+    "Pegaso"
+   ],
+   [
+    "Año",
+    "≈ 3,5 días"
+   ],
+   [
+    "Atmósfera",
+    "Pierde gas por evaporación"
+   ]
+  ],
+  "relacionados": [
+   "51-pegasi-b",
+   "wasp-121b"
+  ],
+  "imagen": {
+   "commons": "File:Osiris planet.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: el planeta HD 209458 b perdiendo su atmósfera en forma de cola"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/HD_209458_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "55-cancri-e",
+  "slug": "55-cancri-e",
+  "nombre": "55 Cancri e",
+  "portal": "exoplanetas",
+  "subgrupo": "Mundos extremos",
+  "tipo": "Supertierra",
+  "nivel": "C",
+  "resumen": "Una supertierra tan cerca de su estrella que su superficie podría estar cubierta de lava.",
+  "datos": [
+   [
+    "Tipo",
+    "Supertierra"
+   ],
+   [
+    "Distancia",
+    "≈ 41 años luz"
+   ],
+   [
+    "Constelación",
+    "Cáncer"
+   ],
+   [
+    "Año",
+    "≈ 18 horas"
+   ],
+   [
+    "Masa",
+    "≈ 8 veces la de la Tierra"
+   ]
+  ],
+  "relacionados": [
+   "trappist-1",
+   "kepler-186f"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of 55 Cancri e.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: 55 Cancri e, un mundo cubierto de lava que orbita muy cerca de su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/55_Cancri_e"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler-186f",
+  "slug": "kepler-186f",
+  "nombre": "Kepler-186f",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Planeta de tamaño terrestre",
+  "nivel": "C",
+  "resumen": "El primer planeta de tamaño terrestre hallado en la zona habitable de otra estrella (2014).",
+  "datos": [
+   [
+    "Tipo",
+    "Planeta de tamaño terrestre"
+   ],
+   [
+    "Distancia",
+    "≈ 580 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Año",
+    "≈ 130 días"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,17 veces el radio de la Tierra"
+   ]
+  ],
+  "relacionados": [
+   "kepler-452b",
+   "trappist-1",
+   "kepler-22b"
+  ],
+  "imagen": {
+   "commons": "File:Habitable Planet Kepler 186f.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Kepler-186f, un planeta del tamaño de la Tierra en la zona habitable"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kepler-186f"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler-452b",
+  "slug": "kepler-452b",
+  "nombre": "Kepler-452b",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Supertierra",
+  "nivel": "C",
+  "resumen": "Un planeta mayor que la Tierra que orbita una estrella parecida al Sol en 385 días.",
+  "datos": [
+   [
+    "Tipo",
+    "Supertierra"
+   ],
+   [
+    "Distancia",
+    "≈ 1400 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Año",
+    "≈ 385 días"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,6 veces el radio de la Tierra"
+   ]
+  ],
+  "relacionados": [
+   "kepler-186f",
+   "kepler-22b"
+  ],
+  "imagen": {
+   "commons": "File:Kepler-452b artist concept.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Kepler-452b, un planeta con una estrella parecida al Sol"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kepler-452b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler-22b",
+  "slug": "kepler-22b",
+  "nombre": "Kepler-22b",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Supertierra / mini-Neptuno",
+  "nivel": "C",
+  "resumen": "El primer planeta en la zona habitable de una estrella parecida al Sol confirmado por Kepler (2011).",
+  "datos": [
+   [
+    "Tipo",
+    "Supertierra o mini-Neptuno"
+   ],
+   [
+    "Distancia",
+    "≈ 620 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Año",
+    "≈ 290 días"
+   ],
+   [
+    "Tamaño",
+    "≈ 2,4 veces el radio de la Tierra"
+   ]
+  ],
+  "relacionados": [
+   "kepler-452b",
+   "kepler-186f"
+  ],
+  "imagen": {
+   "commons": "File:Kepler22b-artwork.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Kepler-22b, un planeta en la zona habitable de una estrella parecida al Sol"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kepler-22b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "k2-18b",
+  "slug": "k2-18b",
+  "nombre": "K2-18 b",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Subneptuno (candidato hicénico)",
+  "nivel": "B",
+  "resumen": "Un mundo mayor que la Tierra donde Webb detectó metano y dióxido de carbono en su atmósfera.",
+  "descripcion": "K2-18 b orbita una enana roja a unos 124 años luz, en la zona donde la temperatura permitiría agua líquida. Es mayor que la Tierra y menor que Neptuno. En 2023 el telescopio Webb detectó metano y dióxido de carbono en su atmósfera. Algunos científicos creen que podría ser un «mundo hicénico», con océano bajo una atmósfera de hidrógeno. Otras señales químicas anunciadas después no están confirmadas.",
+  "datos": [
+   [
+    "Tipo",
+    "Subneptuno, posible mundo hicénico"
+   ],
+   [
+    "Distancia",
+    "≈ 124 años luz"
+   ],
+   [
+    "Constelación",
+    "Leo"
+   ],
+   [
+    "Año",
+    "≈ 33 días"
+   ],
+   [
+    "Tamaño",
+    "≈ 2,6 veces el radio de la Tierra"
+   ],
+   [
+    "Gases detectados",
+    "Metano y dióxido de carbono"
+   ],
+   [
+    "Estado",
+    "Posibles biofirmas sin confirmar"
+   ]
+  ],
+  "curiosidades": [
+   "Es el primer planeta en zona habitable donde se midió dióxido de carbono.",
+   "Los datos son difíciles: aún se discute si el planeta tiene océano o no."
+  ],
+  "relacionados": [
+   "trappist-1",
+   "kepler-22b"
+  ],
+  "imagen": {
+   "commons": "File:Exoplanet K2-18 b (Illustration).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: K2-18 b, un mundo cubierto de agua o de atmósfera densa, con su estrella roja de fondo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/missions/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/K2-18_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "wasp-121b",
+  "slug": "wasp-121b",
+  "nombre": "WASP-121b",
+  "alias": [
+   "Tylos"
+  ],
+  "portal": "exoplanetas",
+  "subgrupo": "Júpiteres calientes",
+  "tipo": "Júpiter ultracaliente",
+  "nivel": "C",
+  "resumen": "Un gigante gaseoso tan caliente y cercano a su estrella que se deforma y orbita en 30 horas.",
+  "datos": [
+   [
+    "Tipo",
+    "Júpiter ultracaliente"
+   ],
+   [
+    "Distancia",
+    "≈ 880 años luz"
+   ],
+   [
+    "Constelación",
+    "Popa"
+   ],
+   [
+    "Año",
+    "≈ 30 horas"
+   ],
+   [
+    "Temperatura",
+    "Más de 2500 °C en la cara diurna"
+   ]
+  ],
+  "relacionados": [
+   "51-pegasi-b",
+   "osiris"
+  ],
+  "imagen": {
+   "commons": "File:WASP-121b 01.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: WASP-121b, un gigante ultracaliente deformado por su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/missions/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/WASP-121b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "beta-pictoris-b",
+  "slug": "beta-pictoris-b",
+  "nombre": "Beta Pictoris b",
+  "portal": "exoplanetas",
+  "subgrupo": "Imagen directa",
+  "tipo": "Gigante gaseoso joven",
+  "nivel": "C",
+  "resumen": "Un planeta gigante joven fotografiado directamente dentro del disco de polvo de su estrella.",
+  "datos": [
+   [
+    "Tipo",
+    "Gigante gaseoso joven"
+   ],
+   [
+    "Distancia",
+    "≈ 63 años luz"
+   ],
+   [
+    "Constelación",
+    "Pintor"
+   ],
+   [
+    "Masa",
+    "≈ 9 a 13 veces la de Júpiter"
+   ],
+   [
+    "Estado",
+    "Fotografiado directamente desde 2008"
+   ]
+  ],
+  "relacionados": [
+   "beta-pictoris",
+   "fomalhaut-b"
+  ],
+  "imagen": {
+   "commons": "File:Beta Pictoris b (artist’s impression).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Beta Pictoris b, un gigante joven dentro del disco de su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Beta_Pictoris_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "fomalhaut-b",
+  "slug": "fomalhaut-b",
+  "nombre": "Fomalhaut b",
+  "portal": "exoplanetas",
+  "subgrupo": "Imagen directa",
+  "tipo": "Candidato a planeta",
+  "nivel": "C",
+  "resumen": "El primer exoplaneta que se creyó fotografiado en luz visible (2008); hoy se cree que podría ser una nube de polvo.",
+  "datos": [
+   [
+    "Tipo",
+    "Candidato, posible nube de polvo"
+   ],
+   [
+    "Distancia",
+    "≈ 25 años luz"
+   ],
+   [
+    "Constelación",
+    "Pez Austral"
+   ],
+   [
+    "Anunciado",
+    "2008, con el telescopio Hubble"
+   ],
+   [
+    "Estado",
+    "Naturaleza en discusión (sin confirmar)"
+   ]
+  ],
+  "relacionados": [
+   "fomalhaut",
+   "beta-pictoris-b"
+  ],
+  "imagen": {
+   "commons": "File:Fomalhaut planet.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Fomalhaut b junto al anillo de polvo de su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Fomalhaut_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "psr-b1257",
+  "slug": "psr-b1257",
+  "nombre": "PSR B1257+12",
+  "portal": "exoplanetas",
+  "subgrupo": "Mundos extremos",
+  "tipo": "Planetas de púlsar",
+  "nivel": "C",
+  "resumen": "Los primeros exoplanetas confirmados (1992): tres mundos que orbitan un púlsar.",
+  "datos": [
+   [
+    "Tipo",
+    "Planetas de púlsar"
+   ],
+   [
+    "Distancia",
+    "≈ 2300 años luz"
+   ],
+   [
+    "Constelación",
+    "Virgo"
+   ],
+   [
+    "Planetas",
+    "3 (A, B y C)"
+   ],
+   [
+    "Descubrimiento",
+    "1992, Aleksander Wolszczan y Dale Frail"
+   ]
+  ],
+  "relacionados": [
+   "51-pegasi-b",
+   "55-cancri-e"
+  ],
+  "imagen": {
+   "commons": "File:Artist's concept of PSR B1257+12 system.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: los planetas que orbitan al púlsar PSR B1257+12"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/PSR_B1257+12"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler-16b",
+  "slug": "kepler-16b",
+  "nombre": "Kepler-16b",
+  "portal": "exoplanetas",
+  "subgrupo": "Mundos extremos",
+  "tipo": "Planeta circumbinario",
+  "nivel": "C",
+  "resumen": "Un planeta del tamaño de Saturno que gira alrededor de dos estrellas, con dos soles en su cielo.",
+  "datos": [
+   [
+    "Tipo",
+    "Planeta circumbinario"
+   ],
+   [
+    "Distancia",
+    "≈ 200 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Año",
+    "≈ 229 días"
+   ],
+   [
+    "Descubierto",
+    "2011, con Kepler"
+   ]
+  ],
+  "relacionados": [
+   "trappist-1",
+   "kepler-22b"
+  ],
+  "imagen": {
+   "commons": "File:Kepler-16.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Kepler-16b, un planeta que orbita dos estrellas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kepler-16b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "proxima-b",
+  "slug": "proxima-b",
+  "nombre": "Próxima b",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Planeta rocoso",
+  "nivel": "C",
+  "resumen": "El planeta más cercano fuera del Sistema Solar, en la zona habitable de Próxima Centauri.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 4,2 años luz"
+   ],
+   [
+    "Estrella",
+    "Próxima Centauri"
+   ],
+   [
+    "Masa",
+    "≥ 1,1 veces la de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "11,2 días"
+   ],
+   [
+    "Descubierto",
+    "2016, ESO"
+   ]
+  ],
+  "relacionados": [
+   "proxima-centauri",
+   "trappist-1",
+   "k2-18b"
+  ],
+  "imagen": {
+   "commons": "File:Artist's impression of the planet orbiting Proxima Centauri (eso1629e).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: el planeta Próxima b frente a su estrella roja"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, Próxima b",
+    "url": "https://www.eso.org/public/news/eso1629/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Próxima_Centauri_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "wasp-12b",
+  "slug": "wasp-12b",
+  "nombre": "WASP-12b",
+  "portal": "exoplanetas",
+  "subgrupo": "Júpiteres calientes",
+  "tipo": "Júpiter caliente",
+  "nivel": "C",
+  "resumen": "Un gigante tan cerca de su estrella que la gravedad lo estira como un huevo y se lo va tragando.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 1400 años luz"
+   ],
+   [
+    "Constelación",
+    "Auriga"
+   ],
+   [
+    "Masa",
+    "≈ 1,4 veces Júpiter"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 26 horas"
+   ],
+   [
+    "Descubierto",
+    "2008, SuperWASP"
+   ]
+  ],
+  "relacionados": [
+   "51-pegasi-b",
+   "osiris",
+   "wasp-121b"
+  ],
+  "imagen": {
+   "commons": "File:WASP-12b (NASA).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: WASP-12b, un gigante gaseoso estirado por la gravedad de su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/WASP-12b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "lhs-1140b",
+  "slug": "lhs-1140b",
+  "nombre": "LHS 1140 b",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Súper Tierra",
+  "nivel": "C",
+  "resumen": "Una súper Tierra rocosa en la zona habitable de una enana roja, que podría tener océanos.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 40 años luz"
+   ],
+   [
+    "Constelación",
+    "Ballena"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,7 veces el radio de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 24,7 días"
+   ],
+   [
+    "Descubierto",
+    "2017, proyecto MEarth"
+   ]
+  ],
+  "relacionados": [
+   "k2-18b",
+   "trappist-1",
+   "proxima-b"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of the super-Earth exoplanet LHS 1140b.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: LHS 1140 b, una súper Tierra que orbita una enana roja"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/LHS_1140_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "hd-189733b",
+  "slug": "hd-189733b",
+  "nombre": "HD 189733 b",
+  "portal": "exoplanetas",
+  "subgrupo": "Júpiteres calientes",
+  "tipo": "Júpiter caliente",
+  "nivel": "C",
+  "resumen": "Un gigante de color azul intenso donde, según los modelos, podría llover vidrio de lado.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 64 años luz"
+   ],
+   [
+    "Constelación",
+    "Zorra"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,1 veces Júpiter"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 2,2 días"
+   ],
+   [
+    "Descubierto",
+    "2005"
+   ]
+  ],
+  "relacionados": [
+   "wasp-121b",
+   "osiris",
+   "51-pegasi-b"
+  ],
+  "imagen": {
+   "commons": "File:Hubble Finds Carbon Dioxide on an Extrasolar Planet.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: HD 189733 b, un gigante azul muy cercano a su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/HD_189733_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler-1649c",
+  "slug": "kepler-1649c",
+  "nombre": "Kepler-1649c",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Planeta rocoso",
+  "nivel": "C",
+  "resumen": "Un mundo casi del tamaño de la Tierra que recibe el 75 % de la luz que recibe nuestro planeta.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 300 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,06 veces el radio de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 19,5 días"
+   ],
+   [
+    "Descubierto",
+    "2020, con datos del telescopio Kepler"
+   ]
+  ],
+  "relacionados": [
+   "kepler-186f",
+   "kepler-452b",
+   "kepler-22b"
+  ],
+  "imagen": {
+   "commons": "File:PIA23690-Exoplanet-Kepler1649c-20200415.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Kepler-1649c, un planeta casi del tamaño de la Tierra"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kepler-1649c"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "corot-7b",
+  "slug": "corot-7b",
+  "nombre": "CoRoT-7b",
+  "portal": "exoplanetas",
+  "subgrupo": "Mundos extremos",
+  "tipo": "Súper Tierra de lava",
+  "nivel": "C",
+  "resumen": "La primera súper Tierra rocosa con tamaño medido: un mundo ardiente con años de 20 horas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 490 años luz"
+   ],
+   [
+    "Constelación",
+    "Unicornio"
+   ],
+   [
+    "Masa",
+    "≈ 5 veces la de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 20,4 horas"
+   ],
+   [
+    "Descubierto",
+    "2009, satélite CoRoT"
+   ]
+  ],
+  "relacionados": [
+   "55-cancri-e",
+   "psr-b1257"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of Corot-7b (alternative).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: CoRoT-7b, un planeta rocoso abrasado por su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, CoRoT-7b",
+    "url": "https://www.eso.org/public/news/eso0933/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/CoRoT-7b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "2m1207b",
+  "slug": "2m1207b",
+  "nombre": "2M1207 b",
+  "portal": "exoplanetas",
+  "subgrupo": "Imagen directa",
+  "tipo": "Planeta gigante",
+  "nivel": "C",
+  "resumen": "El primer planeta fuera del Sistema Solar que se fotografió directamente, en 2004.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 170 años luz"
+   ],
+   [
+    "Constelación",
+    "Centauro"
+   ],
+   [
+    "Masa",
+    "≈ 5 veces la de Júpiter"
+   ],
+   [
+    "Estrella",
+    "Enana marrón 2M1207 A"
+   ],
+   [
+    "Primera imagen",
+    "2004, telescopio VLT"
+   ]
+  ],
+  "relacionados": [
+   "beta-pictoris-b",
+   "fomalhaut-b",
+   "hd-189733b"
+  ],
+  "imagen": {
+   "commons": "File:2M1207b - First image of an exoplanet.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "2M1207 b, el primer planeta fotografiado, junto a su enana marrón"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, 2M1207 b",
+    "url": "https://www.eso.org/public/news/eso0428/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/2M1207b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "gliese-667cc",
+  "slug": "gliese-667cc",
+  "nombre": "Gliese 667 Cc",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Súper Tierra",
+  "nivel": "C",
+  "resumen": "Una súper Tierra en la zona habitable de una enana roja que forma parte de un sistema de tres estrellas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 23 años luz"
+   ],
+   [
+    "Constelación",
+    "Escorpio"
+   ],
+   [
+    "Masa",
+    "≥ 3,8 veces la de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 28 días"
+   ],
+   [
+    "Descubierto",
+    "2011, instrumento HARPS"
+   ]
+  ],
+  "relacionados": [
+   "proxima-b",
+   "lhs-1140b",
+   "kepler-186f"
+  ],
+  "imagen": {
+   "commons": "File:Gliese 667 Cc sunset.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: un atardecer en Gliese 667 Cc, con su estrella roja y otras dos estrellas en el cielo"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, Gliese 667 Cc",
+    "url": "https://www.eso.org/public/news/eso1214/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Gliese_667_Cc"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler-62f",
+  "slug": "kepler-62f",
+  "nombre": "Kepler-62f",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Súper Tierra",
+  "nivel": "C",
+  "resumen": "Un planeta 1,4 veces más grande que la Tierra, en la zona habitable de su estrella.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 1200 años luz"
+   ],
+   [
+    "Constelación",
+    "Lira"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,4 veces el radio de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 267 días"
+   ],
+   [
+    "Descubierto",
+    "2013, telescopio Kepler"
+   ]
+  ],
+  "relacionados": [
+   "kepler-186f",
+   "kepler-452b",
+   "kepler-22b"
+  ],
+  "imagen": {
+   "commons": "File:This artist's concept depicts Kepler-62f.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Kepler-62f, un planeta con océanos y continentes (la composición real no se conoce)"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kepler-62f"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "toi-700d",
+  "slug": "toi-700d",
+  "nombre": "TOI-700 d",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Planeta rocoso",
+  "nivel": "C",
+  "resumen": "El primer planeta del tamaño de la Tierra en zona habitable descubierto por el satélite TESS.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 100 años luz"
+   ],
+   [
+    "Constelación",
+    "Dorado"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,1 veces el radio de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 37 días"
+   ],
+   [
+    "Descubierto",
+    "2020, satélite TESS"
+   ]
+  ],
+  "relacionados": [
+   "proxima-b",
+   "lhs-1140b",
+   "kepler-1649c"
+  ],
+  "imagen": {
+   "commons": "File:PIA23408-Exoplanet-TOI700d-20200106.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: TOI-700 d, un planeta rocoso del tamaño casi igual al de la Tierra"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/TOI-700_d"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler-10b",
+  "slug": "kepler-10b",
+  "nombre": "Kepler-10b",
+  "portal": "exoplanetas",
+  "subgrupo": "Mundos extremos",
+  "tipo": "Planeta rocoso de lava",
+  "nivel": "C",
+  "resumen": "El primer planeta rocoso confirmado por el telescopio Kepler: un mundo ardiente con años de 20 horas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 560 años luz"
+   ],
+   [
+    "Constelación",
+    "Dragón"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,5 veces el radio de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 20 horas"
+   ],
+   [
+    "Descubierto",
+    "2011, telescopio Kepler"
+   ]
+  ],
+  "relacionados": [
+   "corot-7b",
+   "55-cancri-e",
+   "psr-b1257"
+  ],
+  "imagen": {
+   "commons": "File:Kepler10b artist.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Kepler-10b, un planeta rocoso muy cerca de su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kepler-10b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "kepler-69c",
+  "slug": "kepler-69c",
+  "nombre": "Kepler-69c",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Súper Tierra",
+  "nivel": "C",
+  "resumen": "Un mundo 1,7 veces más ancho que la Tierra que podría parecerse a una versión gigante de Venus.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 2700 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Tamaño",
+    "≈ 1,7 veces el radio de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 242 días"
+   ],
+   [
+    "Descubierto",
+    "2013, telescopio Kepler"
+   ]
+  ],
+  "relacionados": [
+   "kepler-62f",
+   "kepler-186f",
+   "kepler-1649c"
+  ],
+  "imagen": {
+   "commons": "File:Kepler-69c- Super-Venus.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Kepler-69c, un posible mundo parecido a una súper Venus"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Kepler-69c"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "trappist-1e",
+  "slug": "trappist-1e",
+  "nombre": "TRAPPIST-1 e",
+  "portal": "exoplanetas",
+  "subgrupo": "Zona habitable",
+  "tipo": "Planeta rocoso",
+  "nivel": "C",
+  "resumen": "Uno de los siete planetas de TRAPPIST-1 y el más parecido a la Tierra en tamaño y energía recibida.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 40 años luz"
+   ],
+   [
+    "Constelación",
+    "Acuario"
+   ],
+   [
+    "Tamaño",
+    "≈ 0,92 veces el radio de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 6,1 días"
+   ],
+   [
+    "Descubierto",
+    "2017, telescopio Spitzer y otros"
+   ]
+  ],
+  "relacionados": [
+   "trappist-1",
+   "proxima-b",
+   "lhs-1140b"
+  ],
+  "imagen": {
+   "commons": "File:PIA21422 - TRAPPIST-1 Planet Lineup.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: los siete planetas de TRAPPIST-1 en fila (el planeta e es el cuarto desde la estrella)"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/TRAPPIST-1"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "pds-70b",
+  "slug": "pds-70b",
+  "nombre": "PDS 70 b",
+  "portal": "exoplanetas",
+  "subgrupo": "Imagen directa",
+  "tipo": "Gigante gaseoso joven",
+  "nivel": "C",
+  "resumen": "Un planeta gigante todavía en formación, visto dentro del hueco del disco de su estrella joven.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 370 años luz"
+   ],
+   [
+    "Constelación",
+    "Centauro"
+   ],
+   [
+    "Masa",
+    "≈ 3 veces la de Júpiter"
+   ],
+   [
+    "Órbita",
+    "≈ 20 veces la distancia Tierra-Sol"
+   ],
+   [
+    "Descubierto",
+    "2018, telescopio VLT"
+   ]
+  ],
+  "relacionados": [
+   "beta-pictoris-b",
+   "2m1207b",
+   "fomalhaut-b"
+  ],
+  "imagen": {
+   "commons": "File:PDS 70 - eso2111b (cropped).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El disco de gas y polvo de PDS 70, visto por ALMA, donde se forma un planeta"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, PDS 70 b",
+    "url": "https://www.eso.org/public/news/eso1821/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/PDS_70"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "wasp-39b",
+  "slug": "wasp-39b",
+  "nombre": "WASP-39 b",
+  "portal": "exoplanetas",
+  "subgrupo": "Júpiteres calientes",
+  "tipo": "Gigante caliente",
+  "nivel": "C",
+  "resumen": "El planeta donde el telescopio James Webb detectó por primera vez dióxido de carbono en una atmósfera exoplanetaria.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 700 años luz"
+   ],
+   [
+    "Constelación",
+    "Virgen"
+   ],
+   [
+    "Masa",
+    "≈ 0,3 veces la de Júpiter"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 4 días"
+   ],
+   [
+    "Hallazgo",
+    "2022, CO₂ detectado por Webb"
+   ]
+  ],
+  "relacionados": [
+   "wasp-121b",
+   "hd-189733b",
+   "osiris"
+  ],
+  "imagen": {
+   "commons": "File:Wasp-39b and its parent star (artist’s impression).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: WASP-39 b, un gigante caliente cerca de su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/WASP-39b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "gliese-1214b",
+  "slug": "gliese-1214b",
+  "nombre": "Gliese 1214 b",
+  "portal": "exoplanetas",
+  "subgrupo": "Mundos extremos",
+  "tipo": "Mini Neptuno",
+  "nivel": "C",
+  "resumen": "Un mundo entre la Tierra y Neptuno, envuelto en una atmósfera espesa que Webb ha estudiado.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 48 años luz"
+   ],
+   [
+    "Constelación",
+    "Ofiuco"
+   ],
+   [
+    "Tamaño",
+    "≈ 2,7 veces el radio de la Tierra"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 1,6 días"
+   ],
+   [
+    "Descubierto",
+    "2009, proyecto MEarth"
+   ]
+  ],
+  "relacionados": [
+   "k2-18b",
+   "55-cancri-e",
+   "lhs-1140b"
+  ],
+  "imagen": {
+   "commons": "File:Exoplanet GJ 1214 b and Its Star (Illustration) (2021-054-01FMJA3A8205K9X4M9QXJK5JX9).png",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: Gliese 1214 b, un mundo con atmósfera espesa junto a su enana roja"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, exoplanetas",
+    "url": "https://science.nasa.gov/exoplanets/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Gliese_1214_b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "wasp-17b",
+  "slug": "wasp-17b",
+  "nombre": "WASP-17 b",
+  "portal": "exoplanetas",
+  "subgrupo": "Júpiteres calientes",
+  "tipo": "Júpiter hinchado",
+  "nivel": "C",
+  "resumen": "El primer planeta que se descubrió girando en sentido contrario al giro de su estrella.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 1300 años luz"
+   ],
+   [
+    "Constelación",
+    "Escorpio"
+   ],
+   [
+    "Masa",
+    "≈ 0,5 veces la de Júpiter"
+   ],
+   [
+    "Año (órbita)",
+    "≈ 3,7 días"
+   ],
+   [
+    "Descubierto",
+    "2009, proyecto WASP"
+   ]
+  ],
+  "relacionados": [
+   "wasp-12b",
+   "wasp-121b",
+   "hd-189733b"
+  ],
+  "imagen": {
+   "commons": "File:WASP-17b.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: WASP-17 b, un gigante muy poco denso que gira en sentido contrario a su estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESA/Hubble, WASP-17 b",
+    "url": "https://esahubble.org/news/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/WASP-17b"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]

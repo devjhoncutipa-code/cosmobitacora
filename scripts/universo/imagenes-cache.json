@@ -1,0 +1,2682 @@
+{
+ "sol": {
+  "autor": "NASA/SDO (AIA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/sol.webp",
+  "detalle": "/img/astros/sol-g.webp"
+ },
+ "mercurio": {
+  "autor": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/mercurio.webp",
+  "detalle": "/img/astros/mercurio-g.webp"
+ },
+ "venus": {
+  "autor": "NASA/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-NewlyProcessedView-20200608_(cropped).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/venus.webp",
+  "detalle": "/img/astros/venus-g.webp"
+ },
+ "tierra": {
+  "autor": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/tierra.webp",
+  "detalle": "/img/astros/tierra-g.webp"
+ },
+ "marte": {
+  "autor": "NASA / USGS (see PIA04304 catalog page)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris.jpeg",
+  "tipo": "foto",
+  "archivo": "/img/astros/marte.webp",
+  "detalle": "/img/astros/marte-g.webp"
+ },
+ "jupiter": {
+  "autor": "NASA, ESA, and A. Simon (Goddard Space Flight Center)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Jupiter_and_its_shrunken_Great_Red_Spot.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/jupiter.webp",
+  "detalle": "/img/astros/jupiter-g.webp"
+ },
+ "saturno": {
+  "autor": "NASA, ESA, A. Simon (Goddard Space Flight Center), M.H. Wong (UC Berkeley), OPAL Team",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Saturn_-_HST_2019-06-20.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/saturno.webp",
+  "detalle": "/img/astros/saturno-g.webp"
+ },
+ "urano": {
+  "autor": "NASA/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/urano.webp",
+  "detalle": "/img/astros/urano-g.webp"
+ },
+ "neptuno": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/neptuno.webp",
+  "detalle": "/img/astros/neptuno-g.webp"
+ },
+ "pluton": {
+  "autor": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pluton.webp",
+  "detalle": "/img/astros/pluton-g.webp"
+ },
+ "eris": {
+  "autor": "NASA, ESA, and A. Schaller (for STScI)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2006-16-a-full-1-.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/eris.webp",
+  "detalle": "/img/astros/eris-g.webp"
+ },
+ "haumea": {
+  "autor": "A. Feild (Space Telescope Science Institute)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:2003EL61art.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/haumea.webp",
+  "detalle": "/img/astros/haumea-g.webp"
+ },
+ "makemake": {
+  "autor": "ESO/L. Calçada/Nick Risinger",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_surface_of_the_distant_dwarf_planet_Makemake.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/makemake.webp",
+  "detalle": "/img/astros/makemake-g.webp"
+ },
+ "sedna": {
+  "autor": "NASA, ESA and Adolf Schaller",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Sedna_mystery_deepens_as_Hubble_offers_best_look_at_farthest_planetoid_(artist%27s_impression)_(opo0414e).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/sedna.webp",
+  "detalle": "/img/astros/sedna-g.webp"
+ },
+ "quaoar": {
+  "autor": "ESA; Acknowledgement: Work performed by ATG under contract",
+  "licencia": "CC BY-SA 3.0 igo",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist_impression_of_Quaoar_and_its_ring_ESA24681885.jpeg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/quaoar.webp",
+  "detalle": "/img/astros/quaoar-g.webp"
+ },
+ "gonggong": {
+  "autor": "Alex H. Parker",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_rendering_of_2007_OR10_(ann19021a).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/gonggong.webp",
+  "detalle": "/img/astros/gonggong-g.webp"
+ },
+ "orcus": {
+  "autor": "Hubble Space Telescope/Michael E. Brown",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Orcus-Vanth_10801.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/orcus.webp",
+  "detalle": "/img/astros/orcus-g.webp"
+ },
+ "vesta": {
+  "autor": "NASA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Vesta_as_seen_with_the_Dawn_spacecraft_(ann14003b).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/vesta.webp",
+  "detalle": "/img/astros/vesta-g.webp"
+ },
+ "pallas": {
+  "autor": "Credit: ESO/Vernazza et al.",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Potw1749a_Pallas_crop.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/pallas.webp",
+  "detalle": "/img/astros/pallas-g.webp"
+ },
+ "hygiea": {
+  "autor": "ESO/P. Vernazza et al./MISTRAL algorithm (ONERA/CNRS)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:SPHERE_image_of_Hygiea_(eso1918a).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hygiea.webp",
+  "detalle": "/img/astros/hygiea-g.webp"
+ },
+ "eros": {
+  "autor": "NASA/JPL/JHUAPL (color version published at Planetary Society)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Eros_-_PIA02923_(color).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/eros.webp",
+  "detalle": "/img/astros/eros-g.webp"
+ },
+ "ida": {
+  "autor": "NASA/JPL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Ida_and_Dactyl_by_Galileo_(P-44131).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ida.webp",
+  "detalle": "/img/astros/ida-g.webp"
+ },
+ "mathilde": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:253_Mathilde_HQ.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/mathilde.webp",
+  "detalle": "/img/astros/mathilde-g.webp"
+ },
+ "gaspra": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Galileo_Gaspra_Mosaic.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/gaspra.webp",
+  "detalle": "/img/astros/gaspra-g.webp"
+ },
+ "itokawa": {
+  "autor": "JAXA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Asteroid_(25143)_Itokawa_seen_in_close-up_(eso1405c).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/itokawa.webp",
+  "detalle": "/img/astros/itokawa-g.webp"
+ },
+ "ryugu": {
+  "autor": "Original image taken by JAXA/ISAS, processed by User:Anonymsiy, image adjusted by User:Nrco0e",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:162173_Ryugu_brightened.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/ryugu.webp",
+  "detalle": "/img/astros/ryugu-g.webp"
+ },
+ "bennu": {
+  "autor": "NASA/Goddard/University of Arizona",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+  "tipo": "foto",
+  "archivo": "/img/astros/bennu.webp",
+  "detalle": "/img/astros/bennu-g.webp"
+ },
+ "psyche": {
+  "autor": "NASA/JPL-Caltech/ASU/Peter Rubin",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Psyche_asteroid_(Artist%27s_Concept)_(1).png",
+  "tipo": "concepto",
+  "archivo": "/img/astros/psyche.webp",
+  "detalle": "/img/astros/psyche-g.webp"
+ },
+ "oumuamua": {
+  "autor": "ESA/Hubble, NASA, ESO, M. Kornmesser",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_interstellar_asteroid_%60Oumuamua.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/oumuamua.webp",
+  "detalle": "/img/astros/oumuamua-g.webp"
+ },
+ "halley": {
+  "autor": "ESA/MPS",
+  "licencia": "CC BY-SA 3.0 igo",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_Halley_close_up.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/halley.webp",
+  "detalle": "/img/astros/halley-g.webp"
+ },
+ "c67p": {
+  "autor": "ESA/Rosetta/NAVCAM, CC BY-SA IGO 3.0",
+  "licencia": "CC BY-SA 3.0 igo",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_67P_on_19_September_2014_NavCam_mosaic.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/c67p.webp",
+  "detalle": "/img/astros/c67p-g.webp"
+ },
+ "hale-bopp": {
+  "autor": "ESO/E. Slawik",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_Phot-mar14-hbs-2.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hale-bopp.webp",
+  "detalle": "/img/astros/hale-bopp-g.webp"
+ },
+ "hyakutake": {
+  "autor": "Bill Ingalls",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_Hyakutake_by_Bill_Ingalls.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hyakutake.webp",
+  "detalle": "/img/astros/hyakutake-g.webp"
+ },
+ "tempel1": {
+  "autor": "NASA/JPL-Caltech/UMD",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Deep_Impact_HRI.jpeg",
+  "tipo": "foto",
+  "archivo": "/img/astros/tempel1.webp",
+  "detalle": "/img/astros/tempel1-g.webp"
+ },
+ "ison": {
+  "autor": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hubble_snaps_icy_Comet_ISON.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ison.webp",
+  "detalle": "/img/astros/ison-g.webp"
+ },
+ "mcnaught": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_McNaught_-_Eso0705g.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/mcnaught.webp",
+  "detalle": "/img/astros/mcnaught-g.webp"
+ },
+ "lovejoy": {
+  "autor": "NASA/Dan Burbank",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Iss030e015472_Edit.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/lovejoy.webp",
+  "detalle": "/img/astros/lovejoy-g.webp"
+ },
+ "luna": {
+  "autor": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Full_Moon_(5836482263).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/luna.webp",
+  "detalle": "/img/astros/luna-g.webp"
+ },
+ "fobos": {
+  "autor": "NASA / JPL-Caltech / University of Arizona",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/fobos.webp",
+  "detalle": "/img/astros/fobos-g.webp"
+ },
+ "deimos": {
+  "autor": "NASA/JPL/University of Arizona",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NASA-Deimos-MarsMoon-20090221.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/deimos.webp",
+  "detalle": "/img/astros/deimos-g.webp"
+ },
+ "io": {
+  "autor": "NASA / JPL / University of Arizona",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/io.webp",
+  "detalle": "/img/astros/io-g.webp"
+ },
+ "europa": {
+  "autor": "NASA/JPL/DLR",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Europa-moon.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/europa.webp",
+  "detalle": "/img/astros/europa-g.webp"
+ },
+ "ganimedes": {
+  "autor": "NASA /JPL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Juno_Ganymede_PIA25028.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ganimedes.webp",
+  "detalle": "/img/astros/ganimedes-g.webp"
+ },
+ "titan": {
+  "autor": "NASA/JPL-Caltech/Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/titan.webp",
+  "detalle": "/img/astros/titan-g.webp"
+ },
+ "japeto": {
+  "autor": "NASA / JPL / Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Iapetus_as_seen_by_the_Cassini_probe_-_20071008.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/japeto.webp",
+  "detalle": "/img/astros/japeto-g.webp"
+ },
+ "rea": {
+  "autor": "NASA/JPL/Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA07763_Rhea_full_globe5.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/rea.webp",
+  "detalle": "/img/astros/rea-g.webp"
+ },
+ "miranda": {
+  "autor": "NASA / JPL / Ted Stryk",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Voyager_2%27s_best_image_of_Miranda.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/miranda.webp",
+  "detalle": "/img/astros/miranda-g.webp"
+ },
+ "titania": {
+  "autor": "NASA/JPL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Titania_(moon)_color.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/titania.webp",
+  "detalle": "/img/astros/titania-g.webp"
+ },
+ "oberon": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Voyager_2_picture_of_Oberon.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/oberon.webp",
+  "detalle": "/img/astros/oberon-g.webp"
+ },
+ "triton": {
+  "autor": "NASA / Jet Propulsion Lab / U.S. Geological Survey",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Triton_moon_mosaic_Voyager_2_(large).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/triton.webp",
+  "detalle": "/img/astros/triton-g.webp"
+ },
+ "caronte": {
+  "autor": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Charon_in_True_Color_-_High-Res.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/caronte.webp",
+  "detalle": "/img/astros/caronte-g.webp"
+ },
+ "encelado": {
+  "autor": "Justin Cowart",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Cassini_Rev_230_-_Enceladus_(40974335232).png",
+  "tipo": "foto",
+  "archivo": "/img/astros/encelado.webp",
+  "detalle": "/img/astros/encelado-g.webp"
+ },
+ "mimas": {
+  "autor": "NASA / JPL-Caltech / Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Mimas_Cassini.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/mimas.webp",
+  "detalle": "/img/astros/mimas-g.webp"
+ },
+ "dione": {
+  "autor": "NASA / Jet Propulsion Laboratory / Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Dione_and_Saturn.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/dione.webp",
+  "detalle": "/img/astros/dione-g.webp"
+ },
+ "m87-agujero": {
+  "autor": "Event Horizon Telescope, uploader cropped and converted TIF to JPG",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m87-agujero.webp",
+  "detalle": "/img/astros/m87-agujero-g.webp"
+ },
+ "sagitario-a": {
+  "autor": "EHT Collaboration",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Milky_Way_supermassive_black_hole_Sagittarius_A*_in_polarised_light_(eso2406a).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/sagitario-a.webp",
+  "detalle": "/img/astros/sagitario-a-g.webp"
+ },
+ "cygnus-x-1": {
+  "autor": "NASA, ESA, Martin Kornmesser (ESA/Hubble)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_Cygnus_X-1.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/cygnus-x-1.webp",
+  "detalle": "/img/astros/cygnus-x-1-g.webp"
+ },
+ "centaurus-a": {
+  "autor": "ESO/WFI (Optical); MPIfR/ESO/APEX/A.Weiss et al. (Submillimetre); NASA/CXC/CfA/R.Kraft et al. (X-ray) Derivative work including grading and ",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Black_Hole_Outflows_From_Centaurus_A.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/centaurus-a.webp",
+  "detalle": "/img/astros/centaurus-a-g.webp"
+ },
+ "orion": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Orion_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/orion.webp",
+  "detalle": "/img/astros/orion-g.webp"
+ },
+ "osa-mayor": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ursa_Major_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/osa-mayor.webp",
+  "detalle": "/img/astros/osa-mayor-g.webp"
+ },
+ "osa-menor": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ursa_Minor_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/osa-menor.webp",
+  "detalle": "/img/astros/osa-menor-g.webp"
+ },
+ "casiopea": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cassiopeia_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/casiopea.webp",
+  "detalle": "/img/astros/casiopea-g.webp"
+ },
+ "cruz-del-sur": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Crux_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/cruz-del-sur.webp",
+  "detalle": "/img/astros/cruz-del-sur-g.webp"
+ },
+ "escorpio": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Scorpius_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/escorpio.webp",
+  "detalle": "/img/astros/escorpio-g.webp"
+ },
+ "sagitario": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sagittarius_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/sagitario.webp",
+  "detalle": "/img/astros/sagitario-g.webp"
+ },
+ "leo": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Leo_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/leo.webp",
+  "detalle": "/img/astros/leo-g.webp"
+ },
+ "tauro": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Taurus_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/tauro.webp",
+  "detalle": "/img/astros/tauro-g.webp"
+ },
+ "geminis": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gemini_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/geminis.webp",
+  "detalle": "/img/astros/geminis-g.webp"
+ },
+ "cisne": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cygnus_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/cisne.webp",
+  "detalle": "/img/astros/cisne-g.webp"
+ },
+ "lira": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lyra_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/lira.webp",
+  "detalle": "/img/astros/lira-g.webp"
+ },
+ "aguila": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aquila_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/aguila.webp",
+  "detalle": "/img/astros/aguila-g.webp"
+ },
+ "centauro": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Centaurus_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/centauro.webp",
+  "detalle": "/img/astros/centauro-g.webp"
+ },
+ "sirio": {
+  "autor": "NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/sirio.webp",
+  "detalle": "/img/astros/sirio-g.webp"
+ },
+ "betelgeuse": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/betelgeuse.webp",
+  "detalle": "/img/astros/betelgeuse-g.webp"
+ },
+ "proxima-centauri": {
+  "autor": "ESA/Hubble & NASA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:New_shot_of_Proxima_Centauri,_our_nearest_neighbour.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/proxima-centauri.webp",
+  "detalle": "/img/astros/proxima-centauri-g.webp"
+ },
+ "umbriel": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Umbriel_Voyager2.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/umbriel.webp",
+  "detalle": "/img/astros/umbriel-g.webp"
+ },
+ "alfa-centauri": {
+  "autor": "ESA/Hubble & NASA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/alfa-centauri.webp",
+  "detalle": "/img/astros/alfa-centauri-g.webp"
+ },
+ "antares": {
+  "autor": "ESO/K. Ohnaka",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:VLTI_reconstructed_view_of_the_surface_of_Antares.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/antares.webp",
+  "detalle": "/img/astros/antares-g.webp"
+ },
+ "eta-carinae": {
+  "autor": "Nathan Smith (University of California, Berkeley), and NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:EtaCarinae.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/eta-carinae.webp",
+  "detalle": "/img/astros/eta-carinae-g.webp"
+ },
+ "woh-g64": {
+  "autor": "ESO/K. Ohnaka et al.",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:WOH_G64_VLTI.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/woh-g64.webp",
+  "detalle": "/img/astros/woh-g64-g.webp"
+ },
+ "v838-monocerotis": {
+  "autor": "NASA, ESA and H.E. Bond (STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:V838_Mon_HST.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/v838-monocerotis.webp",
+  "detalle": "/img/astros/v838-monocerotis-g.webp"
+ },
+ "mira": {
+  "autor": "ESO/S. Ramstedt (Uppsala University, Sweden) & W. Vlemmings (Chalmers University of Technology, Sweden)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Seeing_into_the_Heart_of_Mira_A_and_its_Partner.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/mira.webp",
+  "detalle": "/img/astros/mira-g.webp"
+ },
+ "fomalhaut": {
+  "autor": "NASA, ESA and A. Feild (STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Fomalhaut_Ring_Artwork_(opo0510f).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/fomalhaut.webp",
+  "detalle": "/img/astros/fomalhaut-g.webp"
+ },
+ "wr-124": {
+  "autor": "NASA, ESA, CSA, STScI, Webb ERO Production Team",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Wolf-Rayet_124_(MIRI_image)_(weic2307c).jpeg",
+  "tipo": "foto",
+  "archivo": "/img/astros/wr-124.webp",
+  "detalle": "/img/astros/wr-124-g.webp"
+ },
+ "t-tauri": {
+  "autor": "T. A. Rector/University of Alaska Anchorage, H. Schweiker/WIYN and NOIRLab/NSF/AURA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:T_Tauri_in_NGC_1555_(noao-ttau).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/t-tauri.webp",
+  "detalle": "/img/astros/t-tauri-g.webp"
+ },
+ "barnard": {
+  "autor": "International Gemini Observatory/NOIRLab/NSF/AURA/P. Marenfeld",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Illustration_of_Exoplanets_Orbiting_Barnard%E2%80%99s_Star_(noirlab2510a).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/barnard.webp",
+  "detalle": "/img/astros/barnard-g.webp"
+ },
+ "trappist-1": {
+  "autor": "ESO/N. Bartmann/spaceengine.org",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_view_from_one_of_the_middle_planets_in_the_TRAPPIST-1_system.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/trappist-1.webp",
+  "detalle": "/img/astros/trappist-1-g.webp"
+ },
+ "51-pegasi-b": {
+  "autor": "ESO/M. Kornmesser/Nick Risinger (skysurvey.org)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist_impression_of_the_exoplanet_51_Pegasi_b.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/51-pegasi-b.webp",
+  "detalle": "/img/astros/51-pegasi-b-g.webp"
+ },
+ "osiris": {
+  "autor": "ESA/Hubble",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Osiris_planet.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/osiris.webp",
+  "detalle": "/img/astros/osiris-g.webp"
+ },
+ "kepler-186f": {
+  "autor": "Jack Madden",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Habitable_Planet_Kepler_186f.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler-186f.webp",
+  "detalle": "/img/astros/kepler-186f-g.webp"
+ },
+ "kepler-452b": {
+  "autor": "NASA Ames/JPL-Caltech/T. Pyle",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kepler-452b_artist_concept.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler-452b.webp",
+  "detalle": "/img/astros/kepler-452b-g.webp"
+ },
+ "kepler-22b": {
+  "autor": "NASA/Ames/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kepler22b-artwork.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler-22b.webp",
+  "detalle": "/img/astros/kepler-22b-g.webp"
+ },
+ "k2-18b": {
+  "autor": "Illustration: NASA, ESA, CSA, Joseph Olmsted (STScI) Science: Nikku Madhusudhan (IoA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Exoplanet_K2-18_b_(Illustration).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/k2-18b.webp",
+  "detalle": "/img/astros/k2-18b-g.webp"
+ },
+ "wasp-121b": {
+  "autor": "NASA, ESA, and G. Bacon (STSci)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:WASP-121b_01.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/wasp-121b.webp",
+  "detalle": "/img/astros/wasp-121b-g.webp"
+ },
+ "beta-pictoris-b": {
+  "autor": "ESO/L. Calçada",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Beta_Pictoris_b_(artist%E2%80%99s_impression).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/beta-pictoris-b.webp",
+  "detalle": "/img/astros/beta-pictoris-b-g.webp"
+ },
+ "fomalhaut-b": {
+  "autor": "ESA, NASA, and L. Calcada (ESO for STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Fomalhaut_planet.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/fomalhaut-b.webp",
+  "detalle": "/img/astros/fomalhaut-b-g.webp"
+ },
+ "psr-b1257": {
+  "autor": "NASA/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%27s_concept_of_PSR_B1257%2B12_system.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/psr-b1257.webp",
+  "detalle": "/img/astros/psr-b1257-g.webp"
+ },
+ "kepler-16b": {
+  "autor": "NASA/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kepler-16.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler-16b.webp",
+  "detalle": "/img/astros/kepler-16b-g.webp"
+ },
+ "supernova-de-kepler": {
+  "autor": "NASA/ESA/JHU/R.Sankrit & W.Blair",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Keplers_supernova.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/supernova-de-kepler.webp",
+  "detalle": "/img/astros/supernova-de-kepler-g.webp"
+ },
+ "magnetar": {
+  "autor": "ESA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Magnetar_(artist%E2%80%99s_impression)_(heic2504a).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/magnetar.webp",
+  "detalle": "/img/astros/magnetar-g.webp"
+ },
+ "gamma-burst": {
+  "autor": "ESO/A. Roquette",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_a_gamma-ray_burst.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/gamma-burst.webp",
+  "detalle": "/img/astros/gamma-burst-g.webp"
+ },
+ "lente-gravitacional": {
+  "autor": "NASA, ESA, and STScI",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Einstein_cross.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/lente-gravitacional.webp",
+  "detalle": "/img/astros/lente-gravitacional-g.webp"
+ },
+ "fondo-cosmico": {
+  "autor": "ESA and the Planck Collaboration",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/fondo-cosmico.webp",
+  "detalle": "/img/astros/fondo-cosmico-g.webp"
+ },
+ "aurora": {
+  "autor": "ISS Expedition 23 crew",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG",
+  "tipo": "foto",
+  "archivo": "/img/astros/aurora.webp",
+  "detalle": "/img/astros/aurora-g.webp"
+ },
+ "llamarada-solar": {
+  "autor": "NASA/SDO",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:X3.2_Solar_flare_on_2013-05-14_at_four_wavelengths.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/llamarada-solar.webp",
+  "detalle": "/img/astros/llamarada-solar-g.webp"
+ },
+ "eclipse-solar": {
+  "autor": "Michael S Adler",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Total_Solar_Eclipse_8-21-17.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/eclipse-solar.webp",
+  "detalle": "/img/astros/eclipse-solar-g.webp"
+ },
+ "eclipse-lunar": {
+  "autor": "Feel free to use my photos, but please mention me as the author and if you want send me a message. or (rufre@lenz-nenning.at)",
+  "licencia": "CC BY-SA 3.0 at",
+  "url": "https://commons.wikimedia.org/wiki/File:Total_Lunar_Eclipse_28_09_2015.JPG",
+  "tipo": "foto",
+  "archivo": "/img/astros/eclipse-lunar.webp",
+  "detalle": "/img/astros/eclipse-lunar-g.webp"
+ },
+ "luz-zodiacal": {
+  "autor": "ESO/Y.Beletsky",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Zodiacal_Light_Seen_from_Paranal.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/luz-zodiacal.webp",
+  "detalle": "/img/astros/luz-zodiacal-g.webp"
+ },
+ "nubes-noctilucentes": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Noctilucent_clouds_from_ISS_-_13-06-2012.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nubes-noctilucentes.webp",
+  "detalle": "/img/astros/nubes-noctilucentes-g.webp"
+ },
+ "perseidas": {
+  "autor": "Bill Ingalls",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Perseid_Meteor_Shower_(201508130001HQ).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/perseidas.webp",
+  "detalle": "/img/astros/perseidas-g.webp"
+ },
+ "calisto": {
+  "autor": "Kevin Gill from Los Angeles, CA, United States",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Callisto_-_July_8_1979_(38926064465).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/calisto.webp",
+  "detalle": "/img/astros/calisto-g.webp"
+ },
+ "tetis": {
+  "autor": "NASA / JPL-Caltech / SSI / Gordan Ugarkovic",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Global_view_of_Tethys_from_Cassini.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/tetis.webp",
+  "detalle": "/img/astros/tetis-g.webp"
+ },
+ "hiperion": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hyperion_Cassini_december_2010.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hiperion.webp",
+  "detalle": "/img/astros/hiperion-g.webp"
+ },
+ "apolo-11": {
+  "autor": "Neil Armstrong",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/apolo-11.webp",
+  "detalle": "/img/astros/apolo-11-g.webp"
+ },
+ "voyager": {
+  "autor": "NASA/JPL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/voyager.webp",
+  "detalle": "/img/astros/voyager-g.webp"
+ },
+ "webb": {
+  "autor": "NASA/MSFC/David Higginbotham",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:James_Webb_Primary_Mirror.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/webb.webp",
+  "detalle": "/img/astros/webb-g.webp"
+ },
+ "cassini": {
+  "autor": "NASA/JPL-Caltech/SSI/Cornell",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/cassini.webp",
+  "detalle": "/img/astros/cassini-g.webp"
+ },
+ "new-horizons": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:New_Horizons_spacecraft_model_2.png",
+  "tipo": "concepto",
+  "archivo": "/img/astros/new-horizons.webp",
+  "detalle": "/img/astros/new-horizons-g.webp"
+ },
+ "parker": {
+  "autor": "NASA/Johns Hopkins APL/Steve Gribben",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Parker_Solar_Probe.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/parker.webp",
+  "detalle": "/img/astros/parker-g.webp"
+ },
+ "curiosity": {
+  "autor": "semeion.photo",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Curiosity_rover_selfie_at_Mont_Mercou_Sol_3070_(53677088587).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/curiosity.webp",
+  "detalle": "/img/astros/curiosity-g.webp"
+ },
+ "juno": {
+  "autor": "NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichstadt/Sean Doran",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA21972_Jupiter_Blues.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/juno.webp",
+  "detalle": "/img/astros/juno-g.webp"
+ },
+ "nebulosa-de-orion": {
+  "autor": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nebulosa-de-orion.webp",
+  "detalle": "/img/astros/nebulosa-de-orion-g.webp"
+ },
+ "nebulosa-del-cangrejo": {
+  "autor": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nebulosa-del-cangrejo.webp",
+  "detalle": "/img/astros/nebulosa-del-cangrejo-g.webp"
+ },
+ "pilares-de-la-creacion": {
+  "autor": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pilares-de-la-creacion.webp",
+  "detalle": "/img/astros/pilares-de-la-creacion-g.webp"
+ },
+ "nebulosa-del-anillo": {
+  "autor": "NASA, ESA, and C. Robert O’Dell (Vanderbilt University)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hubble_image_of_the_Ring_Nebula_(Messier_57).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nebulosa-del-anillo.webp",
+  "detalle": "/img/astros/nebulosa-del-anillo-g.webp"
+ },
+ "nebulosa-de-la-helice": {
+  "autor": "NASA, ESA, C.R. O'Dell (Vanderbilt University), M. Meixner and P. McCullough (STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NGC7293_(2004).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nebulosa-de-la-helice.webp",
+  "detalle": "/img/astros/nebulosa-de-la-helice-g.webp"
+ },
+ "nebulosa-ojo-de-gato": {
+  "autor": "ESA/Hubble & NASA, Z. Tsvetanov",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Looking_at_the_Cat%E2%80%99s_Eye_Nebula_with_Hubble_(potm2602b).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nebulosa-ojo-de-gato.webp",
+  "detalle": "/img/astros/nebulosa-ojo-de-gato-g.webp"
+ },
+ "nebulosa-cabeza-de-caballo": {
+  "autor": "NASA/ESA/Hubble Heritage Team",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hubble_Sees_a_Horsehead_of_a_Different_Color.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nebulosa-cabeza-de-caballo.webp",
+  "detalle": "/img/astros/nebulosa-cabeza-de-caballo-g.webp"
+ },
+ "nebulosa-de-la-laguna": {
+  "autor": "ESO/VVV",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:VISTA%27s_infrared_view_of_the_Lagoon_Nebula_(Messier_8).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nebulosa-de-la-laguna.webp",
+  "detalle": "/img/astros/nebulosa-de-la-laguna-g.webp"
+ },
+ "nebulosa-del-anillo-sur": {
+  "autor": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https:",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Southern_Ring_Nebula_by_Webb_Telescope_(2022).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nebulosa-del-anillo-sur.webp",
+  "detalle": "/img/astros/nebulosa-del-anillo-sur-g.webp"
+ },
+ "cosmic-cliffs-carina": {
+  "autor": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https:",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/cosmic-cliffs-carina.webp",
+  "detalle": "/img/astros/cosmic-cliffs-carina-g.webp"
+ },
+ "omega-centauri": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Omega_Centauri_by_ESO.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/omega-centauri.webp",
+  "detalle": "/img/astros/omega-centauri-g.webp"
+ },
+ "m13": {
+  "autor": "en:NASA, en:STScI, en:WikiSky",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Messier_13_Hubble_WikiSky.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m13.webp",
+  "detalle": "/img/astros/m13-g.webp"
+ },
+ "pleyades": {
+  "autor": "NASA, ESA, AURA/Caltech, Palomar Observatory The science team consists of: D. Soderblom and E. Nelan (STScI), F. Benedict and B. Arthur (U. ",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pleiades_large.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pleyades.webp",
+  "detalle": "/img/astros/pleyades-g.webp"
+ },
+ "triangulo": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:VST_snaps_a_very_detailed_view_of_the_Triangulum_Galaxy.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/triangulo.webp",
+  "detalle": "/img/astros/triangulo-g.webp"
+ },
+ "remolino": {
+  "autor": "NASA and European Space Agency",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/remolino.webp",
+  "detalle": "/img/astros/remolino-g.webp"
+ },
+ "sombrero": {
+  "autor": "NASA/ESA and The Hubble Heritage Team (STScI/AURA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:M104_ngc4594_sombrero_galaxy_hi-res.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/sombrero.webp",
+  "detalle": "/img/astros/sombrero-g.webp"
+ },
+ "rueda-de-carro": {
+  "autor": "NASA, ESA, CSA, STScI",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Cartwheel_Galaxy_(NIRCam_and_MIRI_Composite_Image)_(weic2211a).jpeg",
+  "tipo": "foto",
+  "archivo": "/img/astros/rueda-de-carro.webp",
+  "detalle": "/img/astros/rueda-de-carro-g.webp"
+ },
+ "antenas": {
+  "autor": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Antennae_galaxies_xl.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/antenas.webp",
+  "detalle": "/img/astros/antenas-g.webp"
+ },
+ "nube-magallanes": {
+  "autor": "ESA/NASA/JPL-Caltech/STScI",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Large_Magellanic_Cloud.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nube-magallanes.webp",
+  "detalle": "/img/astros/nube-magallanes-g.webp"
+ },
+ "campo-ultraprofundo": {
+  "autor": "NASA and the European Space Agency.",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/campo-ultraprofundo.webp",
+  "detalle": "/img/astros/campo-ultraprofundo-g.webp"
+ },
+ "primer-campo-profundo-webb": {
+  "autor": "NASA, ESA, CSA, and STScI",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/primer-campo-profundo-webb.webp",
+  "detalle": "/img/astros/primer-campo-profundo-webb-g.webp"
+ },
+ "3c-273": {
+  "autor": "NASA/ESA and J. Bahcall (IAS)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Quasar_3C_273_(opo0303c).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/3c-273.webp",
+  "detalle": "/img/astros/3c-273-g.webp"
+ },
+ "ariel": {
+  "autor": "NASA/JPL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Ariel_HiRes.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ariel.webp",
+  "detalle": "/img/astros/ariel-g.webp"
+ },
+ "ton-618": {
+  "autor": "ESO/M. Kornmesser",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_record-breaking_quasar_J0529-4351_(eso2402a).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/ton-618.webp",
+  "detalle": "/img/astros/ton-618-g.webp"
+ },
+ "gw150914": {
+  "autor": "LIGO Laboratory",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:LIGO_Hanford_aerial_05.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/gw150914.webp",
+  "detalle": "/img/astros/gw150914-g.webp"
+ },
+ "dimorphos": {
+  "autor": "NASA/Johns Hopkins APL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Dimorphos_from_DART_aprox._3_sec_before_impact.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/dimorphos.webp",
+  "detalle": "/img/astros/dimorphos-g.webp"
+ },
+ "lutetia": {
+  "autor": "Credit: ESA 2010 MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:An_image_of_the_strange_asteroid_Lutetia_from_the_ESA_Rosetta_probe.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/lutetia.webp",
+  "detalle": "/img/astros/lutetia-g.webp"
+ },
+ "shoemaker-levy-9": {
+  "autor": "Comet P/Shoemaker-Levy 9",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_P-Shoemaker-Levy_9_(1994-43-202).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/shoemaker-levy-9.webp",
+  "detalle": "/img/astros/shoemaker-levy-9-g.webp"
+ },
+ "arrokoth": {
+  "autor": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Roman Tkachenko.",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:UltimaThule_CA06_color_20190516.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/arrokoth.webp",
+  "detalle": "/img/astros/arrokoth-g.webp"
+ },
+ "polaris": {
+  "autor": "NASA, ESA, N. Evans (Harvard-Smithsonian CfA), and H. Bond (STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Polaris_A_and_Polaris_B_(2006-02-1844).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/polaris.webp",
+  "detalle": "/img/astros/polaris-g.webp"
+ },
+ "beta-pictoris": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Disc_around_Beta_Pictoris_(eso9714a).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/beta-pictoris.webp",
+  "detalle": "/img/astros/beta-pictoris-g.webp"
+ },
+ "55-cancri-e": {
+  "autor": "ESA/Hubble, M. Kornmesser",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_55_Cancri_e.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/55-cancri-e.webp",
+  "detalle": "/img/astros/55-cancri-e-g.webp"
+ },
+ "sn-1987a": {
+  "autor": "ESA/Hubble & NASA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:SN_1987A_HST.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/sn-1987a.webp",
+  "detalle": "/img/astros/sn-1987a-g.webp"
+ },
+ "kilonova": {
+  "autor": "ESO/L. Calçada/M. Kornmesser",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_merging_neutron_stars_(ann17040a).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kilonova.webp",
+  "detalle": "/img/astros/kilonova-g.webp"
+ },
+ "chelyabinsk": {
+  "autor": "Alex Alishevskikh",
+  "licencia": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2013_Chelyabinsk_meteor_trace.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/chelyabinsk.webp",
+  "detalle": "/img/astros/chelyabinsk-g.webp"
+ },
+ "febe": {
+  "autor": "NASA/JPL/Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Phoebe_cassini_full.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/febe.webp",
+  "detalle": "/img/astros/febe-g.webp"
+ },
+ "sputnik-1": {
+  "autor": "Soyuz235",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Sputnik_1_satellite_replica.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/sputnik-1.webp",
+  "detalle": "/img/astros/sputnik-1-g.webp"
+ },
+ "ceres": {
+  "autor": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA19633-Ceres-DwarfPlanet-Dawn-3rdMapOrbit-HAMO-image3-20150818.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ceres.webp",
+  "detalle": "/img/astros/ceres-g.webp"
+ },
+ "salacia": {
+  "autor": "NASA, ESA, and G. Bacon (STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:14-281-KuiperBeltObject-ArtistsConcept-20141015.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/salacia.webp",
+  "detalle": "/img/astros/salacia-g.webp"
+ },
+ "andromeda": {
+  "autor": "T.A.Rector and B.A.Wolpa/NOIRLab/NSF/AURA/",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Andromeda_Galaxy_(noao-m31).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/andromeda.webp",
+  "detalle": "/img/astros/andromeda-g.webp"
+ },
+ "via-lactea": {
+  "autor": "Astrobond",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Milky_Way_arch_in_the_steppes_of_Kazakhstan.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/via-lactea.webp",
+  "detalle": "/img/astros/via-lactea-g.webp"
+ },
+ "apofis": {
+  "autor": "NASA/JPL-Caltech and NSF/AUI/GBO",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA24168-Asteroid-99942Apophis-RadarImages-20210326.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/apofis.webp",
+  "detalle": "/img/astros/apofis-g.webp"
+ },
+ "kleopatra": {
+  "autor": "ESO/Vernazza, Marchis et al./MISTRAL algorithm (ONERA/CNRS)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kleopatra_VLT-SPHERE_-_eso2113a.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/kleopatra.webp",
+  "detalle": "/img/astros/kleopatra-g.webp"
+ },
+ "steins": {
+  "autor": "ESA 2008 MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA; processing by T. Stryk.",
+  "licencia": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2867_%C5%A0teins_by_Rosetta_(reprocessed).png",
+  "tipo": "foto",
+  "archivo": "/img/astros/steins.webp",
+  "detalle": "/img/astros/steins-g.webp"
+ },
+ "toutatis": {
+  "autor": "Yun Jiang, Jianghui Ji, Jiangchuan Huang, Simone Marchi, Yuan Li & Wing-Huen Ip",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Asteroid_4179_Toutatis_close-up.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/toutatis.webp",
+  "detalle": "/img/astros/toutatis-g.webp"
+ },
+ "didymos": {
+  "autor": "NASA/Johns Hopkins APL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Didymos_%26_Dimorphos_by_DART.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/didymos.webp",
+  "detalle": "/img/astros/didymos-g.webp"
+ },
+ "dinkinesh": {
+  "autor": "NASA/Goddard/SwRI/Johns Hopkins APL/NOIRLab",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Dinkinesh_First_Look_L%27LORRI.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/dinkinesh.webp",
+  "detalle": "/img/astros/dinkinesh-g.webp"
+ },
+ "neowise": {
+  "autor": "Palonitor",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kom%C3%A9ta_C-2020_F3_(NEOWISE).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/neowise.webp",
+  "detalle": "/img/astros/neowise-g.webp"
+ },
+ "chariklo": {
+  "autor": "ESO/L. Calçada/Nick Risinger (skysurvey.org)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_rings_around_Chariklo.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/chariklo.webp",
+  "detalle": "/img/astros/chariklo-g.webp"
+ },
+ "amaltea": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Jupiter%27s_moon_Amalthea_photographed_by_Galileo.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/amaltea.webp",
+  "detalle": "/img/astros/amaltea-g.webp"
+ },
+ "himalia": {
+  "autor": "NASA/JPL/University of Arizona",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Cassini-Huygens_Image_of_Himalia.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/himalia.webp",
+  "detalle": "/img/astros/himalia-g.webp"
+ },
+ "pan": {
+  "autor": "NASA/JPL-Caltech/Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pan_(moon_of_Saturn).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pan.webp",
+  "detalle": "/img/astros/pan-g.webp"
+ },
+ "atlas": {
+  "autor": "NASA/JPL-Caltech/Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Atlas_color_PIA21449.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/atlas.webp",
+  "detalle": "/img/astros/atlas-g.webp"
+ },
+ "prometeo": {
+  "autor": "NASA/JPL-Caltech/Space Science Institute",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Prometheus_moon_by_Cassini_on_2015-12-06.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/prometeo.webp",
+  "detalle": "/img/astros/prometeo-g.webp"
+ },
+ "epimeteo": {
+  "autor": "Nasa, Cassini",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Epimetheus_Mai2016.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/epimeteo.webp",
+  "detalle": "/img/astros/epimeteo-g.webp"
+ },
+ "jano": {
+  "autor": "Janus_2006_closeup_by_Cassini.jpg: NASA (Cassini-Huygens mission) derivative work: WolfmanSF (talk)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Janus_2006_closeup_by_Cassinix2.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/jano.webp",
+  "detalle": "/img/astros/jano-g.webp"
+ },
+ "helena": {
+  "autor": "NASA / Jet Propulsion Laboratory / Space Science Institute.",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Leading_hemisphere_of_Helene_-_20110618.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/helena.webp",
+  "detalle": "/img/astros/helena-g.webp"
+ },
+ "calipso": {
+  "autor": "NASA/JPL-Caltech/SSI, processed by Nrco0e",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Calypso_Cassini_color_20100213.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/calipso.webp",
+  "detalle": "/img/astros/calipso-g.webp"
+ },
+ "telesto": {
+  "autor": "NASA/JPL-Caltech/SSI",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Telesto_N1507754980_2.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/telesto.webp",
+  "detalle": "/img/astros/telesto-g.webp"
+ },
+ "dafnis": {
+  "autor": "NASA/JPL-Caltech/Space Science Institute; editing by Matúš Motlo",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Daphnis_(Saturn%27s_Moon).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/dafnis.webp",
+  "detalle": "/img/astros/dafnis-g.webp"
+ },
+ "nereida": {
+  "autor": "NASA/JPL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Nereid-Voyager2.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nereida.webp",
+  "detalle": "/img/astros/nereida-g.webp"
+ },
+ "hidra": {
+  "autor": "NASA/JHUAPL/SWRI",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NH-PlutoMoons-Nix-Hydra-20150714.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hidra.webp",
+  "detalle": "/img/astros/hidra-g.webp"
+ },
+ "puck": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Uranus_moon_Puck.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/puck.webp",
+  "detalle": "/img/astros/puck-g.webp"
+ },
+ "proteo": {
+  "autor": "Voyager 2, NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Proteus_(Voyager_2).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/proteo.webp",
+  "detalle": "/img/astros/proteo-g.webp"
+ },
+ "nix": {
+  "autor": "NASA/JHUAPL/SWRI",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NH-PlutoMoons-Nix-Hydra-20150714.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/nix.webp",
+  "detalle": "/img/astros/nix-g.webp"
+ },
+ "epsilon-eridani": {
+  "autor": "NASA, ESA, G. Bacon",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Epsilon_Eridani_b.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/epsilon-eridani.webp",
+  "detalle": "/img/astros/epsilon-eridani-g.webp"
+ },
+ "ross-128": {
+  "autor": "ESO/M. Kornmesser",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_planet_Ross_128_b.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/ross-128.webp",
+  "detalle": "/img/astros/ross-128-g.webp"
+ },
+ "luhman-16": {
+  "autor": "ESO/I. Crossfield/N. Risinger (skysurvey.org)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_Luhman_16B_recreated_from_VLT_observations.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/luhman-16.webp",
+  "detalle": "/img/astros/luhman-16-g.webp"
+ },
+ "gliese-581": {
+  "autor": "ESO/L. Calçada",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gliese_581_Artist%27s_impression.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/gliese-581.webp",
+  "detalle": "/img/astros/gliese-581-g.webp"
+ },
+ "pistol-star": {
+  "autor": "Don F. Figer (UCLA) and NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pistol_star_and_nebula.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pistol-star.webp",
+  "detalle": "/img/astros/pistol-star-g.webp"
+ },
+ "mu-cephei": {
+  "autor": "Rudy Kokich",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Garnet_Star_(HD_206936,_HR_8316,_HIP_107259,_SAO_33693),_Cepheus.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/mu-cephei.webp",
+  "detalle": "/img/astros/mu-cephei-g.webp"
+ },
+ "alnitak": {
+  "autor": "gjdonatiello",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Alnitak,_Sigma_Orionis,_B33_and_the_Flame_Nebula_(55650591988).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/alnitak.webp",
+  "detalle": "/img/astros/alnitak-g.webp"
+ },
+ "mizar": {
+  "autor": "Chuck Ayoub",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mizar_and_Alcor.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/mizar.webp",
+  "detalle": "/img/astros/mizar-g.webp"
+ },
+ "tabby": {
+  "autor": "NASA/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA22081-KIC8462852-TabbysStar-UnevenDustRing-Illustration-20171004.png",
+  "tipo": "concepto",
+  "archivo": "/img/astros/tabby.webp",
+  "detalle": "/img/astros/tabby-g.webp"
+ },
+ "hr-8799": {
+  "autor": "Spitzer space telescope, NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:HR_8799_Debris_Disk.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hr-8799.webp",
+  "detalle": "/img/astros/hr-8799-g.webp"
+ },
+ "gamma-cassiopeiae": {
+  "autor": "Neil Michael Wyatt",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gamma_Cassiopeiae_and_its_associated_nebulosity.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/gamma-cassiopeiae.webp",
+  "detalle": "/img/astros/gamma-cassiopeiae-g.webp"
+ },
+ "vega": {
+  "autor": "Courtesy NASA/JPL-Caltech/University of Arizona",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Vega_Spitzer.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/vega.webp",
+  "detalle": "/img/astros/vega-g.webp"
+ },
+ "wolf-359": {
+  "autor": "Klaus Hohmann, http://astrofotografie.hohmann-edv.de/",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Wolf359.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/wolf-359.webp",
+  "detalle": "/img/astros/wolf-359-g.webp"
+ },
+ "r136a1": {
+  "autor": "International Gemini Observatory/NOIRLab/NSF/AURA Acknowledgment: Image processing: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLa",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Noirlab2220a_Sharpest_Image_Ever_of_R136a1,_Largest_Known_Star.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/r136a1.webp",
+  "detalle": "/img/astros/r136a1-g.webp"
+ },
+ "tarantula": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:A_New_View_of_the_Tarantula_Nebula.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/tarantula.webp",
+  "detalle": "/img/astros/tarantula-g.webp"
+ },
+ "velo": {
+  "autor": "NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Veil_Nebula_by_Hubble_2007,_segment_2.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/velo.webp",
+  "detalle": "/img/astros/velo-g.webp"
+ },
+ "burbuja": {
+  "autor": "NASA, ESA, Hubble Heritage Team",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Bubble_Nebula_-_NGC_7635_-_Heic1608a.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/burbuja.webp",
+  "detalle": "/img/astros/burbuja-g.webp"
+ },
+ "mariposa": {
+  "autor": "NASA, ESA and the Hubble SM4 ERO Team",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NGC_6302_Hubble_2009.full.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/mariposa.webp",
+  "detalle": "/img/astros/mariposa-g.webp"
+ },
+ "molinete": {
+  "autor": "Credit: Image: European Space Agency & NASA Acknowledgements: Project Investigators for the original Hubble data: K.D. Kuntz (GSFC), F. Bres",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:M101_hires_STScI-PRC2006-10a.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/molinete.webp",
+  "detalle": "/img/astros/molinete-g.webp"
+ },
+ "cigarro": {
+  "autor": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:M82_HST_ACS_2006-14-a-large_web.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/cigarro.webp",
+  "detalle": "/img/astros/cigarro-g.webp"
+ },
+ "m81-bode": {
+  "autor": "NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Messier_81_HST.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m81-bode.webp",
+  "detalle": "/img/astros/m81-bode-g.webp"
+ },
+ "ngc-1300": {
+  "autor": "NASA, ESA, and The Hubble Heritage Team STScI/AURA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ngc-1300.webp",
+  "detalle": "/img/astros/ngc-1300-g.webp"
+ },
+ "hormiga": {
+  "autor": "NASA, ESA & the Hubble Heritage Team (STScI/AURA). Acknowledgment: R. Sahai (Jet Propulsion Lab), B. Balick (University of Washington",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Ant_Nebula.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hormiga.webp",
+  "detalle": "/img/astros/hormiga-g.webp"
+ },
+ "uy-scuti": {
+  "autor": "PanSTARRS DR1",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:UY_Scuti_PanSTARRS_DR1.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/uy-scuti.webp",
+  "detalle": "/img/astros/uy-scuti-g.webp"
+ },
+ "albireo": {
+  "autor": "Henryk Kowalewski",
+  "licencia": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Albireo_a.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/albireo.webp",
+  "detalle": "/img/astros/albireo-g.webp"
+ },
+ "gaia-bh1": {
+  "autor": "International Gemini Observatory/NOIRLab/NSF/AURA/J. da Silva/Spaceengine/M. Zamani",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_closest_black_hole_to_Earth_and_its_Sun-like_companion_star.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/gaia-bh1.webp",
+  "detalle": "/img/astros/gaia-bh1-g.webp"
+ },
+ "ngc-4889": {
+  "autor": "Hubble ESA",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_sleeping_giant_NGC_4889_(24415737923).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ngc-4889.webp",
+  "detalle": "/img/astros/ngc-4889-g.webp"
+ },
+ "holmberg-15a": {
+  "autor": "X-ray (NASA/CXC/SAO/A.Vikhlinin et al.); Optical (SDSS)",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Holmberg_15A_chandra.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/holmberg-15a.webp",
+  "detalle": "/img/astros/holmberg-15a-g.webp"
+ },
+ "proxima-b": {
+  "autor": "ESO/M. Kornmesser",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_planet_orbiting_Proxima_Centauri_(eso1629e).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/proxima-b.webp",
+  "detalle": "/img/astros/proxima-b-g.webp"
+ },
+ "wasp-12b": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:WASP-12b_(NASA).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/wasp-12b.webp",
+  "detalle": "/img/astros/wasp-12b-g.webp"
+ },
+ "lhs-1140b": {
+  "autor": "ESO/spaceengine.org",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_super-Earth_exoplanet_LHS_1140b.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/lhs-1140b.webp",
+  "detalle": "/img/astros/lhs-1140b-g.webp"
+ },
+ "hd-189733b": {
+  "autor": "ESA, NASA, M. Kornmesser (ESA/Hubble), and STScI",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hubble_Finds_Carbon_Dioxide_on_an_Extrasolar_Planet.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/hd-189733b.webp",
+  "detalle": "/img/astros/hd-189733b-g.webp"
+ },
+ "51-eridani-b": {
+  "autor": "IMAGE: Gemini Observatory, NOIRLab, NSF, AURA, Julien Rameau (University of Montreal), Christian Marois (NRC Herzberg)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Exoplanet_51_Eridani_b_(Gemini)_(2021-023-01F3NW3168GX8E53DYH0C9X247).png",
+  "tipo": "foto",
+  "archivo": "/img/astros/51-eridani-b.webp",
+  "detalle": "/img/astros/51-eridani-b-g.webp"
+ },
+ "kepler-1649c": {
+  "autor": "NASA/Ames Research Center/Daniel Rutter",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA23690-Exoplanet-Kepler1649c-20200415.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler-1649c.webp",
+  "detalle": "/img/astros/kepler-1649c-g.webp"
+ },
+ "corot-7b": {
+  "autor": "ESO/L. Calçada",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_Corot-7b_(alternative).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/corot-7b.webp",
+  "detalle": "/img/astros/corot-7b-g.webp"
+ },
+ "2m1207b": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2M1207b_-_First_image_of_an_exoplanet.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/2m1207b.webp",
+  "detalle": "/img/astros/2m1207b-g.webp"
+ },
+ "virgo": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Virgo_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/virgo.webp",
+  "detalle": "/img/astros/virgo-g.webp"
+ },
+ "libra": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Libra_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/libra.webp",
+  "detalle": "/img/astros/libra-g.webp"
+ },
+ "capricornio": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Capricornus_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/capricornio.webp",
+  "detalle": "/img/astros/capricornio-g.webp"
+ },
+ "acuario": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aquarius_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/acuario.webp",
+  "detalle": "/img/astros/acuario-g.webp"
+ },
+ "piscis": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pisces_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/piscis.webp",
+  "detalle": "/img/astros/piscis-g.webp"
+ },
+ "aries": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aries_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/aries.webp",
+  "detalle": "/img/astros/aries-g.webp"
+ },
+ "cancer": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cancer_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/cancer.webp",
+  "detalle": "/img/astros/cancer-g.webp"
+ },
+ "can-mayor": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Canis_Major_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/can-mayor.webp",
+  "detalle": "/img/astros/can-mayor-g.webp"
+ },
+ "pegaso": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pegasus_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/pegaso.webp",
+  "detalle": "/img/astros/pegaso-g.webp"
+ },
+ "perseo": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Perseus_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/perseo.webp",
+  "detalle": "/img/astros/perseo-g.webp"
+ },
+ "ofiuco": {
+  "autor": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ophiuchus_IAU.svg",
+  "tipo": "diagrama",
+  "archivo": "/img/astros/ofiuco.webp",
+  "detalle": "/img/astros/ofiuco-g.webp"
+ },
+ "messenger": {
+  "autor": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/messenger.webp",
+  "detalle": "/img/astros/messenger-g.webp"
+ },
+ "hubble": {
+  "autor": "Ruffnax (Crew of STS-125)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hubble.webp",
+  "detalle": "/img/astros/hubble-g.webp"
+ },
+ "perseverance": {
+  "autor": "NASA/JPL-Caltech/MSSS",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Perseverance_Stuns_in_New_Selfie.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/perseverance.webp",
+  "detalle": "/img/astros/perseverance-g.webp"
+ },
+ "pioneer-10": {
+  "autor": "Designed by Carl Sagan and Frank Drake. Artwork prepared by Linda Salzman Sagan. Photograph by NASA Ames Research Center (NASA-ARC)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pioneer10-plaque.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pioneer-10.webp",
+  "detalle": "/img/astros/pioneer-10-g.webp"
+ },
+ "galileo-sonda": {
+  "autor": "Don Davis",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Galileo_spacecraft_leaves_the_Orbiter.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/galileo-sonda.webp",
+  "detalle": "/img/astros/galileo-sonda-g.webp"
+ },
+ "osiris-rex": {
+  "autor": "NASA/GSFC",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Artist%E2%80%99s_conception.png",
+  "tipo": "concepto",
+  "archivo": "/img/astros/osiris-rex.webp",
+  "detalle": "/img/astros/osiris-rex-g.webp"
+ },
+ "rosetta": {
+  "autor": "ESA/Rosetta/NAVCAM, CC BY-SA IGO 3.0",
+  "licencia": "CC BY-SA 3.0 igo",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_67P_on_19_September_2014_NavCam_mosaic.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/rosetta.webp",
+  "detalle": "/img/astros/rosetta-g.webp"
+ },
+ "chandra": {
+  "autor": "X-ray: NASA/CXC/Rutgers/J.Hughes; Optical: NASA/STScI",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/chandra.webp",
+  "detalle": "/img/astros/chandra-g.webp"
+ },
+ "iss": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/iss.webp",
+  "detalle": "/img/astros/iss-g.webp"
+ },
+ "chang-e-4": {
+  "autor": "CNSA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Yutu-2_leaving_Chang_e-4-iau1901a.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/chang-e-4.webp",
+  "detalle": "/img/astros/chang-e-4-g.webp"
+ },
+ "spitzer": {
+  "autor": "Credit: NASA/JPL-Caltech/S. Stolovy (Spitzer Science Center/Caltech)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Milky_Way_IR_Spitzer.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/spitzer.webp",
+  "detalle": "/img/astros/spitzer-g.webp"
+ },
+ "viking": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Viking2lander1.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/viking.webp",
+  "detalle": "/img/astros/viking-g.webp"
+ },
+ "kepler": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kepler_Space_Telescope_spacecraft_model_2.png",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler.webp",
+  "detalle": "/img/astros/kepler-g.webp"
+ },
+ "lucy": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Lucy_spacecraft_model.png",
+  "tipo": "concepto",
+  "archivo": "/img/astros/lucy.webp",
+  "detalle": "/img/astros/lucy-g.webp"
+ },
+ "gran-mancha-roja": {
+  "autor": "NASA/JPL-Caltech/MSSS/SwRI/Kevin M. Gill",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Jupiter%27s_Great_Red_Spot_-_Juno_Perijove_7.png",
+  "tipo": "foto",
+  "archivo": "/img/astros/gran-mancha-roja.webp",
+  "detalle": "/img/astros/gran-mancha-roja-g.webp"
+ },
+ "hexagono-de-saturno": {
+  "autor": "NASA / Jet Propulsion Lab / University of Arizona",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Saturn_hexagonal_north_pole_feature.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hexagono-de-saturno.webp",
+  "detalle": "/img/astros/hexagono-de-saturno-g.webp"
+ },
+ "tormenta-de-polvo-marciana": {
+  "autor": "J. Bell (Cornell University)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Four_views_of_the_global_dust_storm_(opo0131d).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/tormenta-de-polvo-marciana.webp",
+  "detalle": "/img/astros/tormenta-de-polvo-marciana-g.webp"
+ },
+ "transito-de-venus": {
+  "autor": "NASA/SDO, AIA",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_(304_Angstrom_Full_Disc_02).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/transito-de-venus.webp",
+  "detalle": "/img/astros/transito-de-venus-g.webp"
+ },
+ "eyeccion-de-masa-coronal": {
+  "autor": "NASA/SOHO",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:05_Coronal_Mass_Ejection_(2819895025).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/eyeccion-de-masa-coronal.webp",
+  "detalle": "/img/astros/eyeccion-de-masa-coronal-g.webp"
+ },
+ "leonidas": {
+  "autor": "NOIRLab/NSF/AURA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Four_views_of_the_Leonid_meteor_shower_of_1966_Noao-4127A.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/leonidas.webp",
+  "detalle": "/img/astros/leonidas-g.webp"
+ },
+ "supernova-de-tycho": {
+  "autor": "NASA/CXC/Rutgers/J.Warren & J.Hughes et al.",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Tycho-supernova-xray.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/supernova-de-tycho.webp",
+  "detalle": "/img/astros/supernova-de-tycho-g.webp"
+ },
+ "halo-solar": {
+  "autor": "NathanScientific",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Solar_halo_over_Colorado,_U.S.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/halo-solar.webp",
+  "detalle": "/img/astros/halo-solar-g.webp"
+ },
+ "trifida": {
+  "autor": "NASA, ESA, STScI. Image processing: J. DePasquale (STScI)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Trifid_Nebula_(Wide_Field_Camera_3_Image)_(heic2608a).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/trifida.webp",
+  "detalle": "/img/astros/trifida-g.webp"
+ },
+ "mycn18": {
+  "autor": "Raghvendra Sahai and John Trauger (JPL), the WFPC2 science team, and NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Planetary_Nebula_MyCn18-_An_Hourglass_Pattern_Around_a_Dying_Star_(1996-07-398).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/mycn18.webp",
+  "detalle": "/img/astros/mycn18-g.webp"
+ },
+ "saturno-nebulosa": {
+  "autor": "NOIRLab/NSF/AURA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Saturn_Nebula,_NGC_7009_(noao-02211).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/saturno-nebulosa.webp",
+  "detalle": "/img/astros/saturno-nebulosa-g.webp"
+ },
+ "m64": {
+  "autor": "NASA and The Hubble Heritage Team (AURA/STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Blackeyegalaxy.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m64.webp",
+  "detalle": "/img/astros/m64-g.webp"
+ },
+ "girasol": {
+  "autor": "ESA/Hubble & NASA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A_galactic_sunflower.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/girasol.webp",
+  "detalle": "/img/astros/girasol-g.webp"
+ },
+ "escultor": {
+  "autor": "SSRO/PROMPT/CTIO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sculptor_Galaxy,_NGC_253_(noao-ngc-253).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/escultor.webp",
+  "detalle": "/img/astros/escultor-g.webp"
+ },
+ "ngc-1365": {
+  "autor": "W. Freedman (Carnegie Observatories), the Hubble Space Telescope Key Project team, and NASA/ESA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Galaxy_NGC_1365_(opo9621a1).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ngc-1365.webp",
+  "detalle": "/img/astros/ngc-1365-g.webp"
+ },
+ "ngc-4414": {
+  "autor": "The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarters - Greatest Images of NASA (NASA-HQ-GRIN)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NGC_4414_(NASA-med).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ngc-4414.webp",
+  "detalle": "/img/astros/ngc-4414-g.webp"
+ },
+ "ngc-6872": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:NGC_6872_and_IC_4970_by_ESO_VLT.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ngc-6872.webp",
+  "detalle": "/img/astros/ngc-6872-g.webp"
+ },
+ "m83": {
+  "autor": "Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA) Acknowledgement: William Blair (Johns Hopkins University)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Messier83_-_Heic1403a.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m83.webp",
+  "detalle": "/img/astros/m83-g.webp"
+ },
+ "m100": {
+  "autor": "Hubble Legacy Archive, NASA, ESA - Processing & Licence: Judy Schmidt",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Messier_100_galaxy_Hubble.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m100.webp",
+  "detalle": "/img/astros/m100-g.webp"
+ },
+ "47-tucanae": {
+  "autor": "Dr. R. Jedrzejewski (STScI), NASA, ESA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:47_Tucanae_(1994-11-145).tiff",
+  "tipo": "foto",
+  "archivo": "/img/astros/47-tucanae.webp",
+  "detalle": "/img/astros/47-tucanae-g.webp"
+ },
+ "m22": {
+  "autor": "ESA/Hubble & NASA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_crammed_centre_of_Messier_22.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m22.webp",
+  "detalle": "/img/astros/m22-g.webp"
+ },
+ "m15": {
+  "autor": "Credit: NASA, ESA",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:New_Hubble_image_of_star_cluster_Messier_15.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m15.webp",
+  "detalle": "/img/astros/m15-g.webp"
+ },
+ "caja-de-joyas": {
+  "autor": "ESO/Y. Beletsky",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A_Snapshot_of_the_Jewel_Box_cluster_with_the_ESO_VLT.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/caja-de-joyas.webp",
+  "detalle": "/img/astros/caja-de-joyas-g.webp"
+ },
+ "m6-mariposa": {
+  "autor": "N.A.Sharp, Mark Hanna, REU program/NOIRLab/NSF/AURA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:M6,_NGC_6405;_Butterfly_Cluster_(noao-02637).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/m6-mariposa.webp",
+  "detalle": "/img/astros/m6-mariposa-g.webp"
+ },
+ "quinteto-de-stephan": {
+  "autor": "NASA, ESA, and the Hubble SM4 ERO Team",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Stephan%27s_Quintet_Hubble_2009.full.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/quinteto-de-stephan.webp",
+  "detalle": "/img/astros/quinteto-de-stephan-g.webp"
+ },
+ "abell-2744": {
+  "autor": "NASA Hubble",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Galaxy_Cluster_Abell_2744_(Pandora%27s_Cluster).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/abell-2744.webp",
+  "detalle": "/img/astros/abell-2744-g.webp"
+ },
+ "ngc-346": {
+  "autor": "Ngc1535",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:NGC_346_in_the_Small_Magellanic_Cloud.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ngc-346.webp",
+  "detalle": "/img/astros/ngc-346-g.webp"
+ },
+ "rs-puppis": {
+  "autor": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-Hubble/Europe Collaboration; Acknowledgment: H. Bond (STScI and Penn State University)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Heic1323a_-1243686232.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/rs-puppis.webp",
+  "detalle": "/img/astros/rs-puppis-g.webp"
+ },
+ "wr-140": {
+  "autor": "NASA, ESA, CSA, STScI, JPL-Caltech, NSF'S NOIRLab",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:WR_140_with_JWST_(WR140).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/wr-140.webp",
+  "detalle": "/img/astros/wr-140-g.webp"
+ },
+ "apep": {
+  "autor": "europeanspaceagency",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Wolf-Rayet_Apep_(MIRI_Image)_(54933363987).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/apep.webp",
+  "detalle": "/img/astros/apep-g.webp"
+ },
+ "ag-carinae": {
+  "autor": "NASA, ESA and STScI",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A_magnificent_view_of_AG_Carinae.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ag-carinae.webp",
+  "detalle": "/img/astros/ag-carinae-g.webp"
+ },
+ "zeta-ophiuchi": {
+  "autor": "NASA/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Zeta_Oph_Runaway_Star.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/zeta-ophiuchi.webp",
+  "detalle": "/img/astros/zeta-ophiuchi-g.webp"
+ },
+ "r-aquarii": {
+  "autor": "NASA, ESA, M. Stute, M. Karovska, D. de Martin & M. Zamani (ESA/Hubble)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:R_Aquarii_(heic2413a).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/r-aquarii.webp",
+  "detalle": "/img/astros/r-aquarii-g.webp"
+ },
+ "cassiopeia-a": {
+  "autor": "NASA, ESA, CSA, JPL-Caltech, T. Temim (Columbia University), R. Arendt (UMBC), D. Milisavljevic (Purdue University). Image Processing: A. Pa",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cassiopeia_A_(Spitzer_and_Webb_image)_(weic2624c).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/cassiopeia-a.webp",
+  "detalle": "/img/astros/cassiopeia-a-g.webp"
+ },
+ "huevo": {
+  "autor": "ESA/Hubble & NASA, B. Balick (University of Washington)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Egg_Nebula_(heic2604a).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/huevo.webp",
+  "detalle": "/img/astros/huevo-g.webp"
+ },
+ "rho-ophiuchi": {
+  "autor": "Image",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Rho_Ophiuchi_(NIRCam_Image)_(2023-128).png",
+  "tipo": "foto",
+  "archivo": "/img/astros/rho-ophiuchi.webp",
+  "detalle": "/img/astros/rho-ophiuchi-g.webp"
+ },
+ "hl-tauri": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hl-tauri.webp",
+  "detalle": "/img/astros/hl-tauri-g.webp"
+ },
+ "tw-hydrae": {
+  "autor": "S. Andrews (Harvard-Smithsonian CfA); B. Saxton (NRAO/AUI/NSF); ALMA (ESO/NAOJ/NRAO)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:TW_Hydrae_protoplanetary_disc.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/tw-hydrae.webp",
+  "detalle": "/img/astros/tw-hydrae-g.webp"
+ },
+ "hd-142527": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)/M. Kornmesser (ESO)/Nick Risinger (skysurvey.org)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_disc_and_gas_streams_around_HD_142527.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/hd-142527.webp",
+  "detalle": "/img/astros/hd-142527-g.webp"
+ },
+ "red-rectangle": {
+  "autor": "pingnews.com",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Released_to_Public_Hubble_Red_Rectangle_Nebula_(NASA)_(433794740).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/red-rectangle.webp",
+  "detalle": "/img/astros/red-rectangle-g.webp"
+ },
+ "cw-leonis": {
+  "autor": "(Credit) ESA/Hubble & NASA, T. Ueta, H. Kim",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:CW_Leonis_-_HST_-_Heic2112a.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/cw-leonis.webp",
+  "detalle": "/img/astros/cw-leonis-g.webp"
+ },
+ "rigel": {
+  "autor": "Giuseppe Donatiello from Oria (Brindisi), Italy",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Rigel_and_IC_2118_-_The_Witch_Head_Nebula_-_Flickr_-_gjdonatiello.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/rigel.webp",
+  "detalle": "/img/astros/rigel-g.webp"
+ },
+ "r-doradus": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)/W. Vlemmings et al.",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Detailed_images_of_the_surface_of_the_star_R_Doradus_(no_annotations)_(eso2412b).tiff",
+  "tipo": "foto",
+  "archivo": "/img/astros/r-doradus.webp",
+  "detalle": "/img/astros/r-doradus-g.webp"
+ },
+ "pi1-gruis": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_surface_of_the_red_giant_star_%CF%801_Gruis_from_PIONIER_on_the_VLT.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pi1-gruis.webp",
+  "detalle": "/img/astros/pi1-gruis-g.webp"
+ },
+ "vy-canis-majoris": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:VLT_image_of_the_surroundings_of_VY_Canis_Majoris_seen_with_SPHERE.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/vy-canis-majoris.webp",
+  "detalle": "/img/astros/vy-canis-majoris-g.webp"
+ },
+ "pulsar-del-cangrejo": {
+  "autor": "NASA, ESA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Moving_heart_of_the_Crab_Nebula.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pulsar-del-cangrejo.webp",
+  "detalle": "/img/astros/pulsar-del-cangrejo-g.webp"
+ },
+ "vela-pulsar": {
+  "autor": "(Credit: NASA/SAO/CXC)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Vela_Pulsar_Composite_(2001-velawv-more-3).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/vela-pulsar.webp",
+  "detalle": "/img/astros/vela-pulsar-g.webp"
+ },
+ "geminga": {
+  "autor": "NASA/DOE/Fermi LAT Collaboration",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Halo_around_pulsar_Geminga.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/geminga.webp",
+  "detalle": "/img/astros/geminga-g.webp"
+ },
+ "gliese-667cc": {
+  "autor": "ESO/L. Calçada",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gliese_667_Cc_sunset.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/gliese-667cc.webp",
+  "detalle": "/img/astros/gliese-667cc-g.webp"
+ },
+ "kepler-62f": {
+  "autor": "NASA Ames/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:This_artist%27s_concept_depicts_Kepler-62f.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler-62f.webp",
+  "detalle": "/img/astros/kepler-62f-g.webp"
+ },
+ "toi-700d": {
+  "autor": "NASA's Goddard Space Flight Center",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA23408-Exoplanet-TOI700d-20200106.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/toi-700d.webp",
+  "detalle": "/img/astros/toi-700d-g.webp"
+ },
+ "kepler-10b": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kepler10b_artist.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler-10b.webp",
+  "detalle": "/img/astros/kepler-10b-g.webp"
+ },
+ "kepler-69c": {
+  "autor": "NASA Ames/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kepler-69c-_Super-Venus.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/kepler-69c.webp",
+  "detalle": "/img/astros/kepler-69c-g.webp"
+ },
+ "trappist-1e": {
+  "autor": "NASA/JPL-Caltech",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:PIA21422_-_TRAPPIST-1_Planet_Lineup.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/trappist-1e.webp",
+  "detalle": "/img/astros/trappist-1e-g.webp"
+ },
+ "luna-creciente": {
+  "autor": "Wojciech Mazur",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mg%C5%82awica_P%C3%B3%C5%82ksi%C4%99%C5%BCyc_NGC_6888.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/luna-creciente.webp",
+  "detalle": "/img/astros/luna-creciente-g.webp"
+ },
+ "casco-de-thor": {
+  "autor": "T.A. Rector (University of Alaska Anchorage) and NOIRLab/NSF/AURA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Thor%E2%80%99s_Helmet,_NGC_2359,_IC_468_(noao-ic468).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/casco-de-thor.webp",
+  "detalle": "/img/astros/casco-de-thor-g.webp"
+ },
+ "sirio-b": {
+  "autor": "NASA, ESA and G. Bacon (STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_artwork.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/sirio-b.webp",
+  "detalle": "/img/astros/sirio-b-g.webp"
+ },
+ "procion": {
+  "autor": "Giuseppe Donatiello",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Procyon_A_and_Procyon_B_(29468251154).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/procion.webp",
+  "detalle": "/img/astros/procion-g.webp"
+ },
+ "ll-pegasi": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)/H. Kim et al., ESA/NASA & R. Sahai",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:ALMA_and_Hubble_observe_LL_Pegasi_(Potw1710b).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ll-pegasi.webp",
+  "detalle": "/img/astros/ll-pegasi-g.webp"
+ },
+ "hd-163296": {
+  "autor": "ALMA (ESO/NAOJ/NRAO); A. Isella; B. Saxton (NRAO/AUI/NSF)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Planets_in_the_Making.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hd-163296.webp",
+  "detalle": "/img/astros/hd-163296-g.webp"
+ },
+ "hh-30": {
+  "autor": "ESA/Webb, NASA & CSA, ESA/Hubble, ALMA (ESO/NAOJ/NRAO)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_many_faces_of_HH_30_(potm2501b).tiff",
+  "tipo": "foto",
+  "archivo": "/img/astros/hh-30.webp",
+  "detalle": "/img/astros/hh-30-g.webp"
+ },
+ "hh-212": {
+  "autor": "ESO/M.McCaughrean",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Herbig-Haro_212_jets.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/hh-212.webp",
+  "detalle": "/img/astros/hh-212-g.webp"
+ },
+ "hh-46-47": {
+  "autor": "ESO/Bo Reipurth",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Herbig-Haro_object_HH_46-47_seen_with_ESO%E2%80%99s_New_Technology_Telescope_(eso1336c).tiff",
+  "tipo": "foto",
+  "archivo": "/img/astros/hh-46-47.webp",
+  "detalle": "/img/astros/hh-46-47-g.webp"
+ },
+ "ab-aurigae": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)/Tang et al.",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:ALMA_image_of_the_circumstellar_disk_AB_Aurigae.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ab-aurigae.webp",
+  "detalle": "/img/astros/ab-aurigae-g.webp"
+ },
+ "au-microscopii": {
+  "autor": "NASA, ESA, J.E. Krist (STScI/JPL); D.R. Ardila (JHU); D.A. Golimowski (JHU); M. Clampin (NASA/Goddard); H.C. Ford (JHU); G.D. Illingworth (U",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Disk_of_Debris_Around_Red_Dwarf_Star_AU_Microscopii_(2004-33-1614).tiff",
+  "tipo": "foto",
+  "archivo": "/img/astros/au-microscopii.webp",
+  "detalle": "/img/astros/au-microscopii-g.webp"
+ },
+ "hd-100546": {
+  "autor": "ESO/L. Calçada",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_a_gas_giant_planet_forming_in_the_disc_around_the_young_star_HD_100546.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/hd-100546.webp",
+  "detalle": "/img/astros/hd-100546-g.webp"
+ },
+ "cygnus-a": {
+  "autor": "X-ray: NASA/CXC/SAO; Optical: NASA/STScI; Radio: NSF/NRAO/AUI/VLA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Cygnus_A_composite.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/cygnus-a.webp",
+  "detalle": "/img/astros/cygnus-a-g.webp"
+ },
+ "ngc-1068": {
+  "autor": "X-ray (NASA/CXC/MIT/C.Canizares, D.Evans et al), Optical (NASA/STScI), Radio (NSF/NRAO/VLA)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NGC_1068-_Winds_of_Change-_How_Black_Holes_May_Shape_Galaxies_(2010-ngc1068_-_lg).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/ngc-1068.webp",
+  "detalle": "/img/astros/ngc-1068-g.webp"
+ },
+ "pds-70b": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)/Benisty et al.",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:PDS_70_-_eso2111b_(cropped).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/pds-70b.webp",
+  "detalle": "/img/astros/pds-70b-g.webp"
+ },
+ "wasp-39b": {
+  "autor": "NASA, ESA, and G. Bacon (STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Wasp-39b_and_its_parent_star_(artist%E2%80%99s_impression).jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/wasp-39b.webp",
+  "detalle": "/img/astros/wasp-39b-g.webp"
+ },
+ "gliese-1214b": {
+  "autor": "ARTWORK: NASA, ESA, CSA, Dani Player (STScI)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Exoplanet_GJ_1214_b_and_Its_Star_(Illustration)_(2021-054-01FMJA3A8205K9X4M9QXJK5JX9).png",
+  "tipo": "concepto",
+  "archivo": "/img/astros/gliese-1214b.webp",
+  "detalle": "/img/astros/gliese-1214b-g.webp"
+ },
+ "wasp-17b": {
+  "autor": "ESA/Hubble & NASA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:WASP-17b.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/wasp-17b.webp",
+  "detalle": "/img/astros/wasp-17b-g.webp"
+ },
+ "boomerang": {
+  "autor": "NASA, ESA and The Hubble Heritage Team STScI/AURA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hubble_catches_scattered_light_from_the_Boomerang_Nebula_(opo0525a).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/boomerang.webp",
+  "detalle": "/img/astros/boomerang-g.webp"
+ },
+ "stingray": {
+  "autor": "ESA/Hubble & NASA",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Stingray_Nebula_and_SAO_244567.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/stingray.webp",
+  "detalle": "/img/astros/stingray-g.webp"
+ },
+ "cono": {
+  "autor": "NASA, H. Ford (JHU), G. Illingworth (UCSC/LO), M.Clampin (STScI), G. Hartig (STScI), the ACS Science Team, and ESA The ACS Science Team: H. ",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cone_Nebula_(NGC_2264)_Star-Forming_Pillar_of_Gas_and_Dust.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/cono.webp",
+  "detalle": "/img/astros/cono-g.webp"
+ },
+ "medusa": {
+  "autor": "KPNO/NOIRLab/NSF/AURA/Al and Andy Ferayorni/Adam Block",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:PK205%2B14_1-_The_Medusa_Nebula_(noao-medusaferayorni).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/medusa.webp",
+  "detalle": "/img/astros/medusa-g.webp"
+ },
+ "trompa-de-elefante": {
+  "autor": "Ram samudrala",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Elephant%27s_Trunk_nebula.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/trompa-de-elefante.webp",
+  "detalle": "/img/astros/trompa-de-elefante-g.webp"
+ },
+ "wild-2": {
+  "autor": "NASA/JPL-Caltech (misión Stardust)",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_Wild2.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/wild-2.webp",
+  "detalle": "/img/astros/wild-2-g.webp"
+ },
+ "borrelly": {
+  "autor": "NASA/JPL",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Comet_Borrelly_Nucleus.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/borrelly.webp",
+  "detalle": "/img/astros/borrelly-g.webp"
+ },
+ "r-sculptoris": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Curious_spiral_spotted_by_ALMA_around_red_giant_star_R_Sculptoris_(data_visualisation).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/r-sculptoris.webp",
+  "detalle": "/img/astros/r-sculptoris-g.webp"
+ },
+ "objeto-de-sakurai": {
+  "autor": "ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sakurai%27s_Object.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/objeto-de-sakurai.webp",
+  "detalle": "/img/astros/objeto-de-sakurai-g.webp"
+ },
+ "ss-433": {
+  "autor": "ALMA (ESO/NAOJ/NRAO)/K. Blundell (University of Oxford, UK), R. Laing, S. Lee & A. Richards, Ap J Letters.",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A_game-changer_SS-433.tif",
+  "tipo": "foto",
+  "archivo": "/img/astros/ss-433.webp",
+  "detalle": "/img/astros/ss-433-g.webp"
+ },
+ "wr-104": {
+  "autor": "Télescope Keck",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Wr104_sslkeck_big.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/wr-104.webp",
+  "detalle": "/img/astros/wr-104-g.webp"
+ },
+ "wr-31a": {
+  "autor": "ESA/Hubble & NASA Acknowledgement: Judy Schmidt",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:WR_31a.jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/wr-31a.webp",
+  "detalle": "/img/astros/wr-31a-g.webp"
+ },
+ "gamma-velorum": {
+  "autor": "Nicocarver",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gamma_Velorum_(cropped).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/gamma-velorum.webp",
+  "detalle": "/img/astros/gamma-velorum-g.webp"
+ },
+ "duendes-rojos": {
+  "autor": "P. Horálek/ESO",
+  "licencia": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Paranal_red_sprites_(150127paranal2419_rs).jpg",
+  "tipo": "foto",
+  "archivo": "/img/astros/duendes-rojos.webp",
+  "detalle": "/img/astros/duendes-rojos-g.webp"
+ },
+ "mars-express": {
+  "autor": "ESA - European Space Agency",
+  "licencia": "CC BY-SA 3.0 igo",
+  "url": "https://commons.wikimedia.org/wiki/File:Mars_Express.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/mars-express.webp",
+  "detalle": "/img/astros/mars-express-g.webp"
+ },
+ "maven": {
+  "autor": "NASA",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_MAVEN_spacecraft_and_the_limb_of_Mars.jpg",
+  "tipo": "concepto",
+  "archivo": "/img/astros/maven.webp",
+  "detalle": "/img/astros/maven-g.webp"
+ }
+}

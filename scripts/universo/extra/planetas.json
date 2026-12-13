@@ -1,0 +1,38 @@
+{
+  "sol": [
+    "El Sol reúne más del 99 % de toda la masa del Sistema Solar, y con su gravedad mantiene en órbita a los planetas, los asteroides y los cometas. En su núcleo une átomos de hidrógeno para formar helio: esa fusión es la fuente de su luz y su calor, que tardan algo más de 8 minutos en llegar a la Tierra.",
+    "Su actividad sube y baja en ciclos de unos 11 años, con más o menos manchas, llamaradas y eyecciones de material. La sonda Parker se ha acercado más que ninguna otra para estudiarlo. Nunca se debe mirar directamente sin un filtro adecuado."
+  ],
+  "mercurio": [
+    "Mercurio es el planeta más pequeño, apenas mayor que la Luna, y está cubierto de cráteres. Como casi no tiene atmósfera que guarde el calor, pasa de unos 430 °C de día a unos 180 °C bajo cero de noche. Aun así, hay hielo en cráteres de sus polos donde nunca entra la luz del Sol.",
+    "Gira tres veces sobre sí mismo por cada dos vueltas al Sol. Lo visitaron la sonda Mariner 10 y la sonda MESSENGER, que lo orbitó entre 2011 y 2015. La misión BepiColombo, de Europa y Japón, se lanzó en 2018 para estudiarlo desde su órbita."
+  ],
+  "venus": [
+    "Venus se parece a la Tierra en tamaño, pero es un mundo muy distinto. Su atmósfera espesa de dióxido de carbono atrapa el calor y lo convierte en el planeta más caliente, con unos 465 °C, más que Mercurio aunque está más lejos del Sol. Sus nubes son de ácido sulfúrico.",
+    "Gira al revés que la mayoría de los planetas y tan despacio que una rotación dura más que su año. Las sondas soviéticas Venera lograron posarse en él, y la sonda Magallanes cartografió su superficie con radar, que atraviesa las nubes."
+  ],
+  "tierra": [
+    "La Tierra es el único mundo conocido con vida y con océanos de agua líquida en su superficie. Su atmósfera permite respirar, la capa de ozono frena buena parte de la radiación ultravioleta y su campo magnético desvía las partículas que llegan del Sol.",
+    "Su superficie está dividida en placas que se mueven despacio y forman montañas, volcanes y terremotos. Las estaciones se deben a la inclinación de su eje, y no a que esté más cerca o más lejos del Sol. La Luna ayuda a que esa inclinación se mantenga estable."
+  ],
+  "marte": [
+    "Marte se ve rojizo por los óxidos de hierro de su suelo. Tiene el volcán más alto conocido del Sistema Solar, el monte Olimpo, y un sistema de cañones, Valles Marineris, de unos 4000 km de largo. Sus polos guardan hielo.",
+    "Hay cauces secos y minerales que indican que hace miles de millones de años tuvo agua líquida. Los vehículos Curiosity y Perseverance exploran hoy su superficie para saber si pudo albergar vida. Tiene dos lunas pequeñas, Fobos y Deimos."
+  ],
+  "jupiter": [
+    "Júpiter es el planeta más grande: tiene más del doble de masa que todos los demás juntos. Es un gigante de hidrógeno y helio sin una superficie sólida donde posarse. La Gran Mancha Roja es una tormenta mayor que la Tierra que se observa desde hace más de un siglo y medio.",
+    "Sus cuatro lunas mayores, Ío, Europa, Ganimedes y Calisto, las vio Galileo en 1610 y fueron la prueba de que no todo giraba alrededor de la Tierra. La sonda Galileo lo orbitó desde 1995 y la sonda Juno lo estudia desde 2016."
+  ],
+  "saturno": [
+    "Saturno destaca por sus anillos, formados sobre todo por incontables trozos de hielo, desde granos diminutos hasta bloques del tamaño de una casa. Es tan poco denso que, en promedio, pesa menos que el agua.",
+    "La sonda Cassini lo estudió desde su órbita entre 2004 y 2017. Mostró chorros de agua que salen de la luna Encélado, mares de metano en Titán y una corriente con forma de hexágono en el polo norte del planeta."
+  ],
+  "urano": [
+    "Urano fue el primer planeta descubierto con telescopio: lo encontró William Herschel en 1781. Su eje está tan inclinado, unos 98 grados, que parece rodar alrededor del Sol, y cada polo pasa décadas seguidas con luz y décadas a oscuras.",
+    "Su color verde azulado se debe al metano de la atmósfera. Tiene anillos finos y oscuros. Solo una nave lo ha visitado, la Voyager 2, que pasó a su lado en 1986."
+  ],
+  "neptuno": [
+    "Neptuno se descubrió con cálculos antes que con los ojos: las irregularidades en la órbita de Urano indicaban otro planeta, y en 1846 Johann Galle lo encontró donde había previsto Urbain Le Verrier. Tarda unos 165 años en dar la vuelta al Sol.",
+    "Es el planeta más lejano y tiene vientos muy veloces. La Voyager 2, la única nave que lo ha visitado, pasó en 1989. Su luna mayor, Tritón, gira en sentido contrario al planeta, señal de que probablemente fue capturada."
+  ]
+}

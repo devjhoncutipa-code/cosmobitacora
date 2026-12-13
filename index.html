@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- «resizes-content»: al salir el teclado de Android la página se encoge y no tapa los resultados. -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#07060F" />
+    <meta
+      name="description"
+      content="Atlas del universo en español: Sol, planetas, estrellas y galaxias, con herramientas para entender sus tamaños."
+    />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Atlas del Universo" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- La fuente de los títulos se baja desde el inicio: así el título no cambia de tamaño al cargar. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/playfair-display/files/playfair-display-latin-wght-normal.woff2" />
+    <title>Atlas del Universo</title>
+    <script>
+      // Aplica el tema antes de pintar para evitar un destello claro.
+      // Debe coincidir con src/lib/theme.ts.
+      (function () {
+        var tema;
+        try {
+          tema = JSON.parse(localStorage.getItem("atlas-reto:tema")).state.tema;
+        } catch (e) {}
+        // Sin elección guardada se usa el tema oscuro.
+        var oscuro =
+          tema !== "claro" &&
+          (tema !== "sistema" || matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", oscuro);
+        document.querySelector('meta[name="theme-color"]').content = oscuro ? "#07060F" : "#F6F4FF";
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

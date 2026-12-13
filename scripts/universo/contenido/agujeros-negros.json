@@ -1,0 +1,718 @@
+[
+ {
+  "id": "m87-agujero",
+  "slug": "m87-agujero",
+  "nombre": "M87*",
+  "alias": [
+   "Messier 87*",
+   "Agujero negro de M87"
+  ],
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Agujero negro supermasivo",
+  "nivel": "B",
+  "resumen": "El primer agujero negro fotografiado, en 2019: una sombra oscura rodeada por un anillo de gas caliente.",
+  "descripcion": "En el centro de la galaxia M87 hay un agujero negro con unos 6500 millones de veces la masa del Sol. En abril de 2019 el Event Horizon Telescope, una red de radiotelescopios repartidos por la Tierra, publicó su imagen: un anillo brillante de gas y luz que rodea una sombra oscura. El anillo es más brillante en un lado porque el gas gira hacia nosotros. En 2021 se publicó además su luz polarizada, que muestra los campos magnéticos cerca del borde.",
+  "datos": [
+   [
+    "Tipo",
+    "Agujero negro supermasivo"
+   ],
+   [
+    "Galaxia",
+    "M87 (Virgo)"
+   ],
+   [
+    "Distancia",
+    "≈ 55 millones de años luz"
+   ],
+   [
+    "Masa",
+    "≈ 6500 millones de veces la del Sol"
+   ],
+   [
+    "Imagen",
+    "Event Horizon Telescope, abril de 2019"
+   ],
+   [
+    "Tamaño de la sombra",
+    "≈ 40 000 millones de km"
+   ],
+   [
+    "Chorro",
+    "Visible, de miles de años luz"
+   ]
+  ],
+  "curiosidades": [
+   "Es una imagen obtenida con ocho radiotelescopios que funcionan como uno del tamaño de la Tierra.",
+   "Los datos llenaron unos cinco petabytes y viajaron en discos duros por avión."
+  ],
+  "relacionados": [
+   "sagitario-a",
+   "centaurus-a",
+   "3c-273"
+  ],
+  "imagen": {
+   "commons": "File:Black hole - Messier 87 crop max res.jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Primera imagen de un agujero negro: un anillo naranja de luz alrededor de una sombra oscura"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, primera imagen de un agujero negro",
+    "url": "https://www.eso.org/public/news/eso1907/"
+   },
+   {
+    "nombre": "NASA, agujeros negros",
+    "url": "https://science.nasa.gov/universe/black-holes/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Messier_87"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "sagitario-a",
+  "slug": "sagitario-a",
+  "nombre": "Sagitario A*",
+  "alias": [
+   "Sgr A*",
+   "Sagittarius A*"
+  ],
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Agujero negro supermasivo",
+  "nivel": "B",
+  "resumen": "El agujero negro supermasivo que está en el centro de nuestra galaxia, a unos 26 000 años luz.",
+  "descripcion": "Sagitario A* tiene unos 4,3 millones de veces la masa del Sol y está en el corazón de la Vía Láctea, en dirección a la constelación de Sagitario. Durante años se dedujo su existencia por el movimiento de las estrellas que lo orbitan a gran velocidad. En 2022 el Event Horizon Telescope publicó su primera imagen y en 2024 su versión en luz polarizada, que muestra campos magnéticos en espiral. Su descubrimiento por seguimiento estelar recibió el Nobel de Física de 2020.",
+  "datos": [
+   [
+    "Tipo",
+    "Agujero negro supermasivo"
+   ],
+   [
+    "Constelación",
+    "Sagitario"
+   ],
+   [
+    "Distancia",
+    "≈ 26 000 años luz"
+   ],
+   [
+    "Masa",
+    "≈ 4,3 millones de veces la del Sol"
+   ],
+   [
+    "Imagen",
+    "Event Horizon Telescope, 2022"
+   ],
+   [
+    "Estrella más cercana",
+    "S2, órbita de ≈ 16 años"
+   ]
+  ],
+  "curiosidades": [
+   "La estrella S2 pasa a unos 20 000 millones de km de él a unos 8000 km/s.",
+   "Reinhard Genzel y Andrea Ghez recibieron el Nobel de Física de 2020 por estudiarlo."
+  ],
+  "relacionados": [
+   "m87-agujero",
+   "cygnus-x-1",
+   "sagitario"
+  ],
+  "imagen": {
+   "commons": "File:A view of the Milky Way supermassive black hole Sagittarius A* in polarised light (eso2406a).jpg",
+   "forma": "negro",
+   "tipo": "foto",
+   "alt": "Sagitario A*, el agujero negro de la Vía Láctea, en luz polarizada, con líneas de campo magnético en espiral"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, Sagitario A* en luz polarizada",
+    "url": "https://www.eso.org/public/news/eso2406/"
+   },
+   {
+    "nombre": "NASA, agujeros negros",
+    "url": "https://science.nasa.gov/universe/black-holes/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Sagitario_A*"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cygnus-x-1",
+  "slug": "cygnus-x-1",
+  "nombre": "Cygnus X-1",
+  "alias": [
+   "Cisne X-1"
+  ],
+  "portal": "agujeros-negros",
+  "subgrupo": "Estelares",
+  "tipo": "Agujero negro estelar",
+  "nivel": "B",
+  "resumen": "Uno de los primeros agujeros negros confirmados: devora gas de una gigante azul compañera.",
+  "descripcion": "Cygnus X-1 es una fuente de rayos X descubierta en 1964. En los años setenta se concluyó que su compañera invisible era demasiado masiva para ser una estrella de neutrones y se convirtió en el primer candidato firme a agujero negro estelar. Su masa es de unas 21 veces la del Sol. Está a unos 7200 años luz y arranca gas a una supergigante azul, que forma un disco muy caliente que emite rayos X antes de caer.",
+  "datos": [
+   [
+    "Tipo",
+    "Agujero negro estelar"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Distancia",
+    "≈ 7200 años luz"
+   ],
+   [
+    "Masa",
+    "≈ 21 veces la del Sol"
+   ],
+   [
+    "Compañera",
+    "HDE 226868, supergigante azul"
+   ],
+   [
+    "Órbita",
+    "≈ 5,6 días"
+   ],
+   [
+    "Descubierto",
+    "1964, cohete con detectores de rayos X"
+   ]
+  ],
+  "curiosidades": [
+   "Stephen Hawking apostó en 1975 que no era un agujero negro y reconoció su derrota en 1990.",
+   "Su disco de gas emite rayos X hasta millones de grados."
+  ],
+  "relacionados": [
+   "sagitario-a",
+   "m87-agujero",
+   "cisne"
+  ],
+  "imagen": {
+   "commons": "File:Artist's impression of Cygnus X-1.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de Cygnus X-1: un agujero negro que absorbe gas de una estrella azul"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, agujeros negros",
+    "url": "https://science.nasa.gov/universe/black-holes/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Cygnus_X-1"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ton-618",
+  "slug": "ton-618",
+  "nombre": "TON 618",
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Cuásar con agujero negro ultramasivo",
+  "nivel": "C",
+  "resumen": "Un cuásar lejanísimo que alimentaría uno de los agujeros negros más masivos conocidos.",
+  "datos": [
+   [
+    "Tipo",
+    "Cuásar, agujero negro ultramasivo"
+   ],
+   [
+    "Constelación",
+    "Perros de Caza"
+   ],
+   [
+    "Distancia",
+    "≈ 10 400 millones de años luz"
+   ],
+   [
+    "Masa del agujero",
+    "≈ 40 000 millones de masas solares (estimación, sin confirmar)"
+   ],
+   [
+    "Luminosidad",
+    "Más de un billón de veces la del Sol"
+   ]
+  ],
+  "relacionados": [
+   "3c-273",
+   "m87-agujero"
+  ],
+  "imagen": {
+   "commons": "File:Artist’s impression of the record-breaking quasar J0529-4351 (eso2402a).jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista de un cuásar: un agujero negro ultramasivo rodeado de un disco brillante (ilustración general, no es TON 618)"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, agujeros negros",
+    "url": "https://science.nasa.gov/universe/black-holes/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/TON_618"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "centaurus-a",
+  "slug": "centaurus-a",
+  "nombre": "Centaurus A",
+  "alias": [
+   "NGC 5128"
+  ],
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Galaxia activa",
+  "nivel": "C",
+  "resumen": "La galaxia activa más cercana: un agujero negro central lanza chorros que se extienden cientos de miles de años luz.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxia activa"
+   ],
+   [
+    "Distancia",
+    "≈ 12 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Centauro"
+   ],
+   [
+    "Masa del agujero negro",
+    "≈ 55 millones de masas solares"
+   ],
+   [
+    "Chorros",
+    "Cientos de miles de años luz"
+   ]
+  ],
+  "relacionados": [
+   "m87-agujero",
+   "3c-273",
+   "centauro"
+  ],
+  "imagen": {
+   "commons": "File:Black Hole Outflows From Centaurus A.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia Centaurus A con chorros de su agujero negro central vistos en ondas de radio"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, Centaurus A",
+    "url": "https://www.eso.org/public/images/eso0903a/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Centaurus_A"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "3c-273",
+  "slug": "3c-273",
+  "nombre": "3C 273",
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Cuásar",
+  "nivel": "C",
+  "resumen": "El primer cuásar identificado, en 1963: un núcleo galáctico tan brillante que supera a toda su galaxia.",
+  "datos": [
+   [
+    "Tipo",
+    "Cuásar"
+   ],
+   [
+    "Constelación",
+    "Virgo"
+   ],
+   [
+    "Distancia",
+    "≈ 2400 millones de años luz"
+   ],
+   [
+    "Identificado",
+    "1963, Maarten Schmidt"
+   ],
+   [
+    "Chorro",
+    "≈ 200 000 años luz"
+   ]
+  ],
+  "relacionados": [
+   "ton-618",
+   "m87-agujero",
+   "centaurus-a"
+  ],
+  "imagen": {
+   "commons": "File:Quasar 3C 273 (opo0303c).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El cuásar 3C 273, fotografiado por Hubble, con su chorro"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, agujeros negros",
+    "url": "https://science.nasa.gov/universe/black-holes/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/3C_273"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "gw150914",
+  "slug": "gw150914",
+  "nombre": "GW150914",
+  "portal": "agujeros-negros",
+  "subgrupo": "Ondas gravitacionales",
+  "tipo": "Fusión de agujeros negros",
+  "nivel": "B",
+  "resumen": "La primera detección directa de ondas gravitacionales, producidas por la fusión de dos agujeros negros.",
+  "descripcion": "El 14 de septiembre de 2015 los detectores LIGO, en Estados Unidos, registraron una vibración mínima del espacio-tiempo. Venía de dos agujeros negros de unas 36 y 29 masas solares que se fundieron hace unos 1300 millones de años. El resultado fue un agujero negro de unas 62 masas solares; las tres masas restantes salieron en forma de ondas gravitacionales. El hallazgo se anunció en febrero de 2016 y ganó el Nobel de Física de 2017.",
+  "datos": [
+   [
+    "Tipo",
+    "Fusión de dos agujeros negros"
+   ],
+   [
+    "Fecha de la detección",
+    "14 de septiembre de 2015"
+   ],
+   [
+    "Distancia",
+    "≈ 1300 millones de años luz"
+   ],
+   [
+    "Masas iniciales",
+    "≈ 36 y 29 masas solares"
+   ],
+   [
+    "Masa final",
+    "≈ 62 masas solares"
+   ],
+   [
+    "Energía irradiada",
+    "≈ 3 masas solares en ondas"
+   ],
+   [
+    "Detectores",
+    "LIGO (Livingston y Hanford)"
+   ]
+  ],
+  "curiosidades": [
+   "La señal duró menos de un segundo.",
+   "La energía liberada en ese instante superó la que emiten todas las estrellas del universo observable juntas."
+  ],
+  "relacionados": [
+   "cygnus-x-1",
+   "m87-agujero"
+  ],
+  "imagen": {
+   "commons": "File:LIGO Hanford aerial 05.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Vista aérea del detector LIGO de Hanford, uno de los dos que captaron la onda gravitacional GW150914"
+  },
+  "fuentes": [
+   {
+    "nombre": "LIGO, comunicado GW150914",
+    "url": "https://www.ligo.caltech.edu/page/press-release-gw150914"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/GW150914"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "gaia-bh1",
+  "slug": "gaia-bh1",
+  "nombre": "Gaia BH1",
+  "portal": "agujeros-negros",
+  "subgrupo": "Estelares",
+  "tipo": "Agujero negro estelar",
+  "nivel": "C",
+  "resumen": "El agujero negro más cercano a la Tierra que se conoce, con una estrella parecida al Sol como compañera.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 1560 años luz"
+   ],
+   [
+    "Constelación",
+    "Ofiuco"
+   ],
+   [
+    "Masa",
+    "≈ 10 veces la del Sol"
+   ],
+   [
+    "Compañera",
+    "Estrella parecida al Sol, órbita de ≈ 186 días"
+   ],
+   [
+    "Descubierto",
+    "2022, telescopio Gaia"
+   ]
+  ],
+  "relacionados": [
+   "cygnus-x-1",
+   "gw150914",
+   "sagitario-a"
+  ],
+  "imagen": {
+   "commons": "File:Artist's impression of the closest black hole to Earth and its Sun-like companion star.jpg",
+   "forma": "completa",
+   "tipo": "concepto",
+   "alt": "Concepto del artista: el agujero negro Gaia BH1 y su estrella compañera parecida al Sol"
+  },
+  "fuentes": [
+   {
+    "nombre": "NOIRLab, Gaia BH1",
+    "url": "https://noirlab.edu/public/news/noirlab2227/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Gaia_BH1"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ngc-4889",
+  "slug": "ngc-4889",
+  "nombre": "NGC 4889",
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Agujero negro supermasivo",
+  "nivel": "C",
+  "resumen": "Una galaxia elíptica gigante cuyo agujero negro central es de los más grandes medidos.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 300 millones de años luz"
+   ],
+   [
+    "Galaxia",
+    "NGC 4889 (cúmulo de Coma)"
+   ],
+   [
+    "Masa",
+    "≈ 21 000 millones de veces la del Sol (estimación incierta)"
+   ],
+   [
+    "Constelación",
+    "Cabellera de Berenice"
+   ],
+   [
+    "Descubierta",
+    "1785, William Herschel"
+   ]
+  ],
+  "relacionados": [
+   "ton-618",
+   "m87-agujero",
+   "centaurus-a"
+  ],
+  "imagen": {
+   "commons": "File:The sleeping giant NGC 4889 (24415737923).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "NGC 4889, una galaxia elíptica gigante que alberga un agujero negro enorme"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_4889"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "holmberg-15a",
+  "slug": "holmberg-15a",
+  "nombre": "Holmberg 15A",
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Agujero negro supermasivo",
+  "nivel": "C",
+  "resumen": "Una galaxia gigante cuyo agujero negro, medido en 2019, es uno de los mayores conocidos.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 700 millones de años luz"
+   ],
+   [
+    "Galaxia",
+    "Holmberg 15A (cúmulo Abell 85)"
+   ],
+   [
+    "Masa",
+    "≈ 40 000 millones de veces la del Sol"
+   ],
+   [
+    "Constelación",
+    "Ballena"
+   ],
+   [
+    "Medición",
+    "2019, con el telescopio VLT"
+   ]
+  ],
+  "relacionados": [
+   "ton-618",
+   "ngc-4889",
+   "m87-agujero"
+  ],
+  "imagen": {
+   "commons": "File:Holmberg 15A chandra.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Holmberg 15A, una galaxia elíptica gigante vista en rayos X y luz visible"
+  },
+  "fuentes": [
+   {
+    "nombre": "Chandra, NASA",
+    "url": "https://chandra.si.edu/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Holmberg_15A"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cygnus-a",
+  "slug": "cygnus-a",
+  "nombre": "Cygnus A",
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Agujero negro supermasivo",
+  "nivel": "C",
+  "resumen": "Una de las radiogalaxias más potentes del cielo, con dos chorros gigantes que parten de su agujero negro.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 760 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Tipo",
+    "Radiogalaxia"
+   ],
+   [
+    "Masa del agujero",
+    "≈ 2500 millones de veces la del Sol"
+   ],
+   [
+    "Imagen",
+    "Chandra, Hubble y VLA"
+   ]
+  ],
+  "relacionados": [
+   "m87-agujero",
+   "centaurus-a",
+   "3c-273"
+  ],
+  "imagen": {
+   "commons": "File:Cygnus A composite.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Cygnus A: una galaxia con dos chorros enormes vistos en radio y rayos X"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, agujeros negros",
+    "url": "https://science.nasa.gov/universe/black-holes/"
+   },
+   {
+    "nombre": "Wikipedia (inglés)",
+    "url": "https://en.wikipedia.org/wiki/Cygnus_A"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ngc-1068",
+  "slug": "ngc-1068",
+  "nombre": "M77 (NGC 1068)",
+  "portal": "agujeros-negros",
+  "subgrupo": "Supermasivos",
+  "tipo": "Agujero negro supermasivo",
+  "nivel": "C",
+  "resumen": "Una galaxia activa muy estudiada, que además es una fuente de neutrinos de alta energía.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 35 a 47 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Ballena"
+   ],
+   [
+    "Tipo",
+    "Galaxia Seyfert"
+   ],
+   [
+    "Masa del agujero",
+    "≈ 10 millones de veces la del Sol"
+   ],
+   [
+    "Neutrinos",
+    "Indicios en 2022, IceCube"
+   ]
+  ],
+  "relacionados": [
+   "sagitario-a",
+   "m87-agujero",
+   "centaurus-a"
+  ],
+  "imagen": {
+   "commons": "File:NGC 1068- Winds of Change- How Black Holes May Shape Galaxies (2010-ngc1068 - lg).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "M77, una galaxia espiral con un agujero negro activo en su centro, vista en rayos X y óptico"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, agujeros negros",
+    "url": "https://science.nasa.gov/universe/black-holes/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Messier_77"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]

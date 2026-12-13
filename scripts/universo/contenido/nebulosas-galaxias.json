@@ -1,0 +1,3292 @@
+[
+ {
+  "id": "nebulosa-de-orion",
+  "slug": "nebulosa-de-orion",
+  "nombre": "Nebulosa de Orión",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa de emisión",
+  "nivel": "B",
+  "resumen": "La nebulosa donde nacen estrellas más cercana y brillante: se ve a simple vista en la espada de Orión.",
+  "descripcion": "La nebulosa de Orión, o M42, es una enorme nube de gas y polvo iluminada por estrellas jóvenes muy calientes. Está a unos 1350 años luz y mide unos 24 años luz de ancho. En su interior se forman estrellas, y el Hubble ha fotografiado discos de polvo alrededor de muchas de ellas, donde se están formando planetas. A simple vista se ve como una mancha difusa debajo del cinturón de Orión.",
+  "datos": [
+   [
+    "Tipo",
+    "Nebulosa de emisión"
+   ],
+   [
+    "Constelación",
+    "Orión"
+   ],
+   [
+    "Distancia",
+    "≈ 1350 años luz"
+   ],
+   [
+    "Tamaño",
+    "≈ 24 años luz"
+   ],
+   [
+    "Catálogo",
+    "M42 / NGC 1976"
+   ],
+   [
+    "Visible a simple vista",
+    "Sí"
+   ]
+  ],
+  "curiosidades": [
+   "Contiene el Trapecio, un grupo de estrellas jóvenes que ilumina la nube.",
+   "Se han visto discos donde nacen planetas alrededor de decenas de sus estrellas."
+  ],
+  "relacionados": [
+   "orion",
+   "nebulosa-cabeza-de-caballo",
+   "betelgeuse"
+  ],
+  "imagen": {
+   "commons": "File:Orion Nebula - Hubble 2006 mosaic 18000.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de Orión, nube de gas rosada con estrellas jóvenes, mosaico del Hubble"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_de_Orión"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nebulosa-del-cangrejo",
+  "slug": "nebulosa-del-cangrejo",
+  "nombre": "Nebulosa del Cangrejo",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Remanente de supernova",
+  "nivel": "B",
+  "resumen": "Los restos de una supernova observada en el año 1054, con un púlsar que gira 30 veces por segundo en su centro.",
+  "descripcion": "La nebulosa del Cangrejo, M1, es lo que queda de una estrella masiva que explotó como supernova y fue registrada por astrónomos chinos y de otras culturas en el año 1054. En su centro hay un púlsar, el núcleo restante de la estrella, que gira unas 30 veces por segundo. Los filamentos de gas siguen expandiéndose a más de 1500 km/s. Sirve de referencia en astronomía porque su brillo es muy estable en rayos X.",
+  "datos": [
+   [
+    "Tipo",
+    "Remanente de supernova"
+   ],
+   [
+    "Constelación",
+    "Tauro"
+   ],
+   [
+    "Distancia",
+    "≈ 6500 años luz"
+   ],
+   [
+    "Tamaño",
+    "≈ 11 años luz"
+   ],
+   [
+    "Supernova",
+    "Observada en el año 1054"
+   ],
+   [
+    "Púlsar central",
+    "≈ 30 vueltas por segundo"
+   ]
+  ],
+  "curiosidades": [
+   "Se expande a más de 1500 km por segundo.",
+   "Fue el primer objeto del catálogo de Messier, en 1758."
+  ],
+  "relacionados": [
+   "tauro",
+   "orion"
+  ],
+  "imagen": {
+   "commons": "File:Crab Nebula.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa del Cangrejo, restos de una estrella explotada, con filamentos de colores"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_del_Cangrejo"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "pilares-de-la-creacion",
+  "slug": "pilares-de-la-creacion",
+  "nombre": "Pilares de la Creación",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Región de formación estelar",
+  "nivel": "B",
+  "resumen": "Columnas de gas y polvo de la nebulosa del Águila, donde nacen estrellas, fotografiadas por Hubble.",
+  "descripcion": "Los Pilares de la Creación son columnas de gas frío y polvo dentro de la nebulosa del Águila (M16), a unos 6500 años luz. Miden varios años luz de alto. La radiación de las estrellas jóvenes cercanas los va erosionando. En su interior hay estrellas en formación. La imagen de 1995 de Hubble es una de las más famosas de la astronomía, y se repitió en 2014 y con el telescopio Webb en 2022.",
+  "datos": [
+   [
+    "Tipo",
+    "Región de formación estelar"
+   ],
+   [
+    "Constelación",
+    "Serpiente"
+   ],
+   [
+    "Distancia",
+    "≈ 6500 años luz"
+   ],
+   [
+    "Altura de los pilares",
+    "≈ 4 a 5 años luz"
+   ],
+   [
+    "Nebulosa",
+    "Del Águila (M16)"
+   ],
+   [
+    "Imágenes famosas",
+    "Hubble 1995, 2014; Webb 2022"
+   ]
+  ],
+  "curiosidades": [
+   "La luz que vemos nació hace unos 6500 años.",
+   "La radiación de estrellas vecinas los va desgastando poco a poco."
+  ],
+  "relacionados": [
+   "nebulosa-de-orion",
+   "nebulosa-de-la-laguna"
+  ],
+  "imagen": {
+   "commons": "File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Los Pilares de la Creación, columnas de gas y polvo en la nebulosa del Águila"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Pilares_de_la_Creación"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nebulosa-del-anillo",
+  "slug": "nebulosa-del-anillo",
+  "nombre": "Nebulosa del Anillo",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una nebulosa planetaria con forma de anillo: la cáscara de gas que dejó una estrella parecida al Sol al morir.",
+  "datos": [
+   [
+    "Tipo",
+    "Nebulosa planetaria"
+   ],
+   [
+    "Constelación",
+    "Lira"
+   ],
+   [
+    "Distancia",
+    "≈ 2300 años luz"
+   ],
+   [
+    "Catálogo",
+    "M57"
+   ],
+   [
+    "Descubrimiento",
+    "1779, Antoine Darquier"
+   ]
+  ],
+  "relacionados": [
+   "lira",
+   "nebulosa-de-la-helice"
+  ],
+  "imagen": {
+   "commons": "File:Hubble image of the Ring Nebula (Messier 57).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa del Anillo vista por Hubble, un halo de gas de colores con una estrella blanca en el centro"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_del_Anillo"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nebulosa-de-la-helice",
+  "slug": "nebulosa-de-la-helice",
+  "nombre": "Nebulosa de la Hélice",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una de las nebulosas planetarias más cercanas, apodada «el Ojo de Dios».",
+  "datos": [
+   [
+    "Tipo",
+    "Nebulosa planetaria"
+   ],
+   [
+    "Constelación",
+    "Acuario"
+   ],
+   [
+    "Distancia",
+    "≈ 650 años luz"
+   ],
+   [
+    "Catálogo",
+    "NGC 7293"
+   ],
+   [
+    "Tamaño",
+    "≈ 2,5 años luz"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-del-anillo",
+   "nebulosa-ojo-de-gato"
+  ],
+  "imagen": {
+   "commons": "File:NGC7293 (2004).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Hélice, un gran anillo de gas de colores"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_de_la_Hélice"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nebulosa-ojo-de-gato",
+  "slug": "nebulosa-ojo-de-gato",
+  "nombre": "Nebulosa Ojo de Gato",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una nebulosa planetaria de estructura muy compleja, con capas concéntricas de gas.",
+  "datos": [
+   [
+    "Tipo",
+    "Nebulosa planetaria"
+   ],
+   [
+    "Constelación",
+    "Dragón"
+   ],
+   [
+    "Distancia",
+    "≈ 3300 años luz"
+   ],
+   [
+    "Catálogo",
+    "NGC 6543"
+   ],
+   [
+    "Descubrimiento",
+    "1786, William Herschel"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-del-anillo",
+   "nebulosa-de-la-helice"
+  ],
+  "imagen": {
+   "commons": "File:Looking at the Cat’s Eye Nebula with Hubble (potm2602b).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa Ojo de Gato con sus capas concéntricas de gas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_6543"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nebulosa-cabeza-de-caballo",
+  "slug": "nebulosa-cabeza-de-caballo",
+  "nombre": "Nebulosa Cabeza de Caballo",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa oscura",
+  "nivel": "C",
+  "resumen": "Una nube oscura de polvo con forma de cabeza de caballo, frente a gas que brilla en rojo.",
+  "datos": [
+   [
+    "Tipo",
+    "Nebulosa oscura"
+   ],
+   [
+    "Constelación",
+    "Orión"
+   ],
+   [
+    "Distancia",
+    "≈ 1400 años luz"
+   ],
+   [
+    "Catálogo",
+    "Barnard 33"
+   ],
+   [
+    "Altura",
+    "≈ 3,5 años luz"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-de-orion",
+   "orion"
+  ],
+  "imagen": {
+   "commons": "File:Hubble Sees a Horsehead of a Different Color.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa Cabeza de Caballo, una nube oscura con forma de cabeza de caballo recortada sobre gas rosado"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_Cabeza_de_Caballo"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nebulosa-de-la-laguna",
+  "slug": "nebulosa-de-la-laguna",
+  "nombre": "Nebulosa de la Laguna",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa de emisión",
+  "nivel": "C",
+  "resumen": "Una nube de gas donde nacen estrellas, visible a simple vista como una mancha en Sagitario.",
+  "datos": [
+   [
+    "Tipo",
+    "Nebulosa de emisión"
+   ],
+   [
+    "Constelación",
+    "Sagitario"
+   ],
+   [
+    "Distancia",
+    "≈ 4000 años luz"
+   ],
+   [
+    "Catálogo",
+    "M8"
+   ],
+   [
+    "Visible a simple vista",
+    "Sí, con cielo oscuro"
+   ]
+  ],
+  "relacionados": [
+   "sagitario",
+   "pilares-de-la-creacion"
+  ],
+  "imagen": {
+   "commons": "File:VISTA's infrared view of the Lagoon Nebula (Messier 8).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Laguna en infrarrojo, vista por el telescopio VISTA"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, nebulosa de la Laguna",
+    "url": "https://www.eso.org/public/images/eso1118a/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_de_la_Laguna"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nebulosa-del-anillo-sur",
+  "slug": "nebulosa-del-anillo-sur",
+  "nombre": "Nebulosa del Anillo Austral",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una nebulosa planetaria fotografiada por Webb en 2022, con una estrella moribunda y una compañera.",
+  "datos": [
+   [
+    "Tipo",
+    "Nebulosa planetaria"
+   ],
+   [
+    "Constelación",
+    "Vela"
+   ],
+   [
+    "Distancia",
+    "≈ 2500 años luz"
+   ],
+   [
+    "Catálogo",
+    "NGC 3132"
+   ],
+   [
+    "Imagen",
+    "Telescopio Webb, 2022"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-del-anillo",
+   "nebulosa-de-la-helice"
+  ],
+  "imagen": {
+   "commons": "File:Southern Ring Nebula by Webb Telescope (2022).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa del Anillo Austral vista por el telescopio Webb, con su estrella central doble"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/mission/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_3132"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cosmic-cliffs-carina",
+  "slug": "cosmic-cliffs-carina",
+  "nombre": "Acantilados Cósmicos",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Región de formación estelar",
+  "nivel": "B",
+  "resumen": "El borde de una gigantesca cavidad de gas en la nebulosa de Carina, una de las primeras imágenes de Webb.",
+  "descripcion": "Los Acantilados Cósmicos son el borde de una enorme burbuja de gas y polvo dentro de la nebulosa de Carina, a unos 7600 años luz. Fue una de las primeras imágenes del telescopio espacial James Webb, publicada en julio de 2022. Las estrellas jóvenes y calientes que hay dentro de la burbuja esculpen la nube con su radiación y con sus vientos de partículas, y dejan ver miles de estrellas en formación que antes quedaban ocultas.",
+  "datos": [
+   [
+    "Tipo",
+    "Región de formación estelar"
+   ],
+   [
+    "Constelación",
+    "Quilla (Carina)"
+   ],
+   [
+    "Distancia",
+    "≈ 7600 años luz"
+   ],
+   [
+    "Región",
+    "NGC 3324, en la nebulosa de Carina"
+   ],
+   [
+    "Altura de los «picos»",
+    "Hasta ≈ 7 años luz"
+   ],
+   [
+    "Imagen",
+    "Telescopio Webb, julio de 2022"
+   ]
+  ],
+  "curiosidades": [
+   "Muchas de las estrellas que se ven en la imagen estaban escondidas en el polvo para los telescopios ópticos.",
+   "El «cielo» azul de la imagen es gas ionizado por radiación estelar."
+  ],
+  "relacionados": [
+   "nebulosa-de-orion",
+   "pilares-de-la-creacion",
+   "eta-carinae"
+  ],
+  "imagen": {
+   "commons": "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Los Acantilados Cósmicos, el borde de una cavidad de gas en la nebulosa de Carina, visto por el telescopio Webb"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/mission/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_de_Carina"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "omega-centauri",
+  "slug": "omega-centauri",
+  "nombre": "Omega Centauri",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Cúmulos",
+  "tipo": "Cúmulo globular",
+  "nivel": "B",
+  "resumen": "El mayor cúmulo globular visible desde la Tierra, con millones de estrellas, quizá el núcleo de una galaxia absorbida.",
+  "descripcion": "Omega Centauri contiene unos diez millones de estrellas en una esfera de unos 150 años luz de diámetro, y está a unos 17 000 años luz. Se ve a simple vista como una estrella borrosa en el hemisferio sur. Es tan masivo y complejo que se piensa que no es un cúmulo normal, sino el núcleo de una galaxia enana que la Vía Láctea absorbió hace mucho. Podría tener un agujero negro de masa intermedia.",
+  "datos": [
+   [
+    "Tipo",
+    "Cúmulo globular"
+   ],
+   [
+    "Constelación",
+    "Centauro"
+   ],
+   [
+    "Distancia",
+    "≈ 17 000 años luz"
+   ],
+   [
+    "Diámetro",
+    "≈ 150 años luz"
+   ],
+   [
+    "Estrellas",
+    "Millones (≈ 10 millones)"
+   ],
+   [
+    "Catálogo",
+    "NGC 5139"
+   ]
+  ],
+  "curiosidades": [
+   "Ptolomeo lo catalogó como una estrella.",
+   "Sus estrellas son muy antiguas, de hace más de 10 000 millones de años."
+  ],
+  "relacionados": [
+   "centauro",
+   "m13"
+  ],
+  "imagen": {
+   "commons": "File:Omega Centauri by ESO.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Omega Centauri, un cúmulo globular con millones de estrellas apretadas"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, Omega Centauri",
+    "url": "https://www.eso.org/public/images/eso0844a/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Omega_Centauri"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "m13",
+  "slug": "m13",
+  "nombre": "Cúmulo de Hércules",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Cúmulos",
+  "tipo": "Cúmulo globular",
+  "nivel": "C",
+  "resumen": "El cúmulo globular más famoso del hemisferio norte; hacia él se envió el mensaje de Arecibo de 1974.",
+  "datos": [
+   [
+    "Tipo",
+    "Cúmulo globular"
+   ],
+   [
+    "Constelación",
+    "Hércules"
+   ],
+   [
+    "Distancia",
+    "≈ 22 000 años luz"
+   ],
+   [
+    "Estrellas",
+    "≈ 300 000"
+   ],
+   [
+    "Catálogo",
+    "M13 / NGC 6205"
+   ]
+  ],
+  "relacionados": [
+   "omega-centauri",
+   "pleyades"
+  ],
+  "imagen": {
+   "commons": "File:Messier 13 Hubble WikiSky.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El cúmulo globular M13 de Hércules, una esfera de estrellas muy apretadas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Cúmulo_de_Hércules"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "pleyades",
+  "slug": "pleyades",
+  "nombre": "Pléyades",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Cúmulos",
+  "tipo": "Cúmulo abierto",
+  "nivel": "C",
+  "resumen": "El cúmulo de las «Siete Hermanas»: estrellas azules jóvenes, visibles a simple vista en Tauro.",
+  "datos": [
+   [
+    "Tipo",
+    "Cúmulo abierto"
+   ],
+   [
+    "Constelación",
+    "Tauro"
+   ],
+   [
+    "Distancia",
+    "≈ 440 años luz"
+   ],
+   [
+    "Edad",
+    "≈ 100 millones de años"
+   ],
+   [
+    "Catálogo",
+    "M45"
+   ]
+  ],
+  "relacionados": [
+   "tauro",
+   "omega-centauri"
+  ],
+  "imagen": {
+   "commons": "File:Pleiades large.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Las Pléyades, un cúmulo de estrellas azules jóvenes rodeadas de nebulosidad"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Pléyades_(cúmulo_abierto)"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "andromeda",
+  "slug": "andromeda",
+  "nombre": "Galaxia de Andrómeda",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "B",
+  "resumen": "La galaxia grande más cercana a la Vía Láctea y el objeto más lejano visible a simple vista.",
+  "descripcion": "Andrómeda, o M31, es una galaxia espiral con aproximadamente un billón de estrellas, a unos 2,5 millones de años luz. Se ve a simple vista, en un cielo oscuro, como una mancha alargada. Se acerca a la Vía Láctea a unos 110 km por segundo, y en unos 4500 millones de años ambas se fusionarán. Edwin Hubble demostró en 1923 que es una galaxia independiente, lo que cambió la idea del tamaño del universo.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxia espiral"
+   ],
+   [
+    "Constelación",
+    "Andrómeda"
+   ],
+   [
+    "Distancia",
+    "≈ 2,5 millones de años luz"
+   ],
+   [
+    "Diámetro",
+    "≈ 220 000 años luz"
+   ],
+   [
+    "Estrellas",
+    "≈ 1 billón"
+   ],
+   [
+    "Velocidad de acercamiento",
+    "≈ 110 km/s"
+   ],
+   [
+    "Catálogo",
+    "M31 / NGC 224"
+   ]
+  ],
+  "curiosidades": [
+   "Chocará con la Vía Láctea dentro de unos 4500 millones de años.",
+   "Es el objeto más lejano que se ve sin telescopio."
+  ],
+  "relacionados": [
+   "via-lactea",
+   "triangulo",
+   "nube-magallanes"
+  ],
+  "imagen": {
+   "commons": "File:The Andromeda Galaxy (noao-m31).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia de Andrómeda completa, con su disco de estrellas y polvo y sus galaxias satélite"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_de_Andrómeda"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "triangulo",
+  "slug": "triangulo",
+  "nombre": "Galaxia del Triángulo",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "La tercera galaxia más grande del Grupo Local, después de Andrómeda y la Vía Láctea.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxia espiral"
+   ],
+   [
+    "Constelación",
+    "Triángulo"
+   ],
+   [
+    "Distancia",
+    "≈ 2,7 millones de años luz"
+   ],
+   [
+    "Diámetro",
+    "≈ 60 000 años luz"
+   ],
+   [
+    "Catálogo",
+    "M33"
+   ]
+  ],
+  "relacionados": [
+   "andromeda",
+   "via-lactea"
+  ],
+  "imagen": {
+   "commons": "File:VST snaps a very detailed view of the Triangulum Galaxy.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Triángulo vista por el telescopio VST"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, galaxia del Triángulo",
+    "url": "https://www.eso.org/public/images/eso1403a/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Triángulo"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "remolino",
+  "slug": "remolino",
+  "nombre": "Galaxia del Remolino",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "Una galaxia espiral de brazos muy marcados que interactúa con una galaxia vecina.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxia espiral"
+   ],
+   [
+    "Constelación",
+    "Perros de Caza"
+   ],
+   [
+    "Distancia",
+    "≈ 23 millones de años luz"
+   ],
+   [
+    "Compañera",
+    "NGC 5195"
+   ],
+   [
+    "Catálogo",
+    "M51"
+   ]
+  ],
+  "relacionados": [
+   "andromeda",
+   "sombrero"
+  ],
+  "imagen": {
+   "commons": "File:Messier51 sRGB.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Remolino con sus brazos espirales y su galaxia compañera"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Remolino"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "sombrero",
+  "slug": "sombrero",
+  "nombre": "Galaxia del Sombrero",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "Una galaxia con un bulbo central brillante y un anillo de polvo oscuro que recuerda a un sombrero.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxia espiral"
+   ],
+   [
+    "Constelación",
+    "Virgo"
+   ],
+   [
+    "Distancia",
+    "≈ 29 millones de años luz"
+   ],
+   [
+    "Diámetro",
+    "≈ 50 000 años luz"
+   ],
+   [
+    "Catálogo",
+    "M104"
+   ]
+  ],
+  "relacionados": [
+   "remolino",
+   "andromeda"
+  ],
+  "imagen": {
+   "commons": "File:M104 ngc4594 sombrero galaxy hi-res.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Sombrero, con su bulbo central y un disco oscuro de polvo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Sombrero"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "rueda-de-carro",
+  "slug": "rueda-de-carro",
+  "nombre": "Galaxia de la Rueda de Carro",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia en anillo",
+  "nivel": "C",
+  "resumen": "Una galaxia que se deformó al ser atravesada por otra, y quedó con forma de rueda.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxia en anillo"
+   ],
+   [
+    "Constelación",
+    "Escultor"
+   ],
+   [
+    "Distancia",
+    "≈ 500 millones de años luz"
+   ],
+   [
+    "Diámetro",
+    "≈ 145 000 años luz"
+   ],
+   [
+    "Imagen",
+    "Telescopio Webb, 2022"
+   ]
+  ],
+  "relacionados": [
+   "antenas",
+   "remolino"
+  ],
+  "imagen": {
+   "commons": "File:Cartwheel Galaxy (NIRCam and MIRI Composite Image) (weic2211a).jpeg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia de la Rueda de Carro vista por Webb, con un anillo exterior y radios"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/mission/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_de_la_Rueda_de_Carro"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "antenas",
+  "slug": "antenas",
+  "nombre": "Galaxias de las Antenas",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxias en colisión",
+  "nivel": "C",
+  "resumen": "Dos galaxias que chocan y disparan el nacimiento de millones de estrellas.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxias en colisión"
+   ],
+   [
+    "Constelación",
+    "Cuervo"
+   ],
+   [
+    "Distancia",
+    "≈ 60 millones de años luz"
+   ],
+   [
+    "Catálogo",
+    "NGC 4038 y NGC 4039"
+   ],
+   [
+    "Choque",
+    "Comenzó hace unos 600 millones de años"
+   ]
+  ],
+  "relacionados": [
+   "rueda-de-carro",
+   "andromeda"
+  ],
+  "imagen": {
+   "commons": "File:Antennae galaxies xl.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Las galaxias de las Antenas, dos galaxias en colisión con zonas de formación estelar"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxias_de_las_Antenas"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "nube-magallanes",
+  "slug": "nube-magallanes",
+  "nombre": "Gran Nube de Magallanes",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia enana irregular",
+  "nivel": "C",
+  "resumen": "Una galaxia satélite de la Vía Láctea, visible a simple vista en el hemisferio sur.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxia enana irregular"
+   ],
+   [
+    "Constelación",
+    "Dorado y Mesa"
+   ],
+   [
+    "Distancia",
+    "≈ 160 000 años luz"
+   ],
+   [
+    "Supernova famosa",
+    "SN 1987A"
+   ],
+   [
+    "Visible desde",
+    "Hemisferio sur"
+   ]
+  ],
+  "relacionados": [
+   "via-lactea",
+   "woh-g64",
+   "andromeda"
+  ],
+  "imagen": {
+   "commons": "File:Large Magellanic Cloud.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La Gran Nube de Magallanes, galaxia satélite de la Vía Láctea, con nubes de gas rosadas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Gran_Nube_de_Magallanes"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "via-lactea",
+  "slug": "via-lactea",
+  "nombre": "Vía Láctea",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral barrada",
+  "nivel": "B",
+  "resumen": "Nuestra galaxia: un disco de cientos de miles de millones de estrellas, entre ellas el Sol.",
+  "descripcion": "La Vía Láctea es una galaxia espiral barrada con entre cien mil y cuatrocientos mil millones de estrellas. Su disco mide unos 100 000 años luz de ancho. El Sol está a unos 26 000 años luz del centro, en uno de sus brazos, y da una vuelta a la galaxia cada 230 millones de años. En el centro hay un agujero negro supermasivo, Sagitario A*. Vista desde dentro, aparece como una banda lechosa cruzando el cielo.",
+  "datos": [
+   [
+    "Tipo",
+    "Galaxia espiral barrada"
+   ],
+   [
+    "Diámetro",
+    "≈ 100 000 años luz"
+   ],
+   [
+    "Estrellas",
+    "100 000 a 400 000 millones"
+   ],
+   [
+    "Distancia del Sol al centro",
+    "≈ 26 000 años luz"
+   ],
+   [
+    "Vuelta del Sol",
+    "≈ 230 millones de años"
+   ],
+   [
+    "Agujero negro central",
+    "Sagitario A*"
+   ],
+   [
+    "Edad",
+    "≈ 13 600 millones de años"
+   ]
+  ],
+  "curiosidades": [
+   "La banda de la Vía Láctea que vemos es el disco de la galaxia visto de canto desde dentro.",
+   "El Sol ha dado menos de 20 vueltas desde que nació."
+  ],
+  "relacionados": [
+   "sagitario-a",
+   "andromeda",
+   "sol",
+   "nube-magallanes"
+  ],
+  "imagen": {
+   "commons": "File:The Milky Way arch in the steppes of Kazakhstan.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El arco de la Vía Láctea cruzando el cielo nocturno sobre una estepa"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, Vía Láctea",
+    "url": "https://www.eso.org/public/images/eso0932a/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Vía_Láctea"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "campo-ultraprofundo",
+  "slug": "campo-ultraprofundo",
+  "nombre": "Campo Ultra Profundo del Hubble",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Estructuras",
+  "tipo": "Imagen de campo profundo",
+  "nivel": "B",
+  "resumen": "Una pequeña porción de cielo, aparentemente vacía, que reveló unas 10 000 galaxias.",
+  "descripcion": "En 2003 y 2004 el Hubble apuntó a un trozo de cielo oscuro, del tamaño de una moneda vista desde lejos, durante más de 11 días de exposición total. La imagen resultante mostró unas 10 000 galaxias, algunas de hace más de 13 000 millones de años. Fue la prueba visual de que el universo está lleno de galaxias, y que las primeras eran más pequeñas y desordenadas que las actuales.",
+  "datos": [
+   [
+    "Tipo",
+    "Imagen de campo profundo"
+   ],
+   [
+    "Constelación",
+    "Horno"
+   ],
+   [
+    "Exposición total",
+    "Más de 11 días"
+   ],
+   [
+    "Galaxias",
+    "≈ 10 000"
+   ],
+   [
+    "Galaxias más lejanas",
+    "Luz de hace > 13 000 millones de años"
+   ],
+   [
+    "Año",
+    "2003–2004"
+   ]
+  ],
+  "curiosidades": [
+   "Cada punto de luz es una galaxia entera, con miles de millones de estrellas.",
+   "Cubre menos que una millonésima parte del cielo."
+  ],
+  "relacionados": [
+   "primer-campo-profundo-webb",
+   "via-lactea"
+  ],
+  "imagen": {
+   "commons": "File:Hubble ultra deep field.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El Campo Ultra Profundo de Hubble, con miles de galaxias de todas las formas y colores"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Campo_Ultra_Profundo_del_Hubble"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "primer-campo-profundo-webb",
+  "slug": "primer-campo-profundo-webb",
+  "nombre": "Primer Campo Profundo de Webb",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Estructuras",
+  "tipo": "Cúmulo de galaxias y lente gravitacional",
+  "nivel": "C",
+  "resumen": "El cúmulo SMACS 0723, que curva la luz de galaxias aún más lejanas, en la primera imagen del telescopio Webb.",
+  "datos": [
+   [
+    "Tipo",
+    "Cúmulo de galaxias, lente gravitacional"
+   ],
+   [
+    "Cúmulo",
+    "SMACS 0723"
+   ],
+   [
+    "Distancia",
+    "≈ 4600 millones de años luz"
+   ],
+   [
+    "Imagen",
+    "Publicada el 12 de julio de 2022"
+   ],
+   [
+    "Telescopio",
+    "James Webb"
+   ]
+  ],
+  "relacionados": [
+   "campo-ultraprofundo"
+  ],
+  "imagen": {
+   "commons": "File:Webb's First Deep Field.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El primer campo profundo de Webb, un cúmulo de galaxias que curva la luz de galaxias más lejanas en arcos"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/mission/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/SMACS_0723"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "tarantula",
+  "slug": "tarantula",
+  "nombre": "Nebulosa de la Tarántula",
+  "alias": [
+   "30 Doradus",
+   "NGC 2070"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa de emisión",
+  "nivel": "C",
+  "resumen": "La región de formación de estrellas más activa de nuestro vecindario galáctico.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 160 000 años luz"
+   ],
+   [
+    "Galaxia",
+    "Gran Nube de Magallanes"
+   ],
+   [
+    "Constelación",
+    "Dorado"
+   ],
+   [
+    "Tamaño",
+    "≈ 1000 años luz"
+   ],
+   [
+    "Contiene",
+    "El cúmulo R136 y la estrella R136a1"
+   ]
+  ],
+  "relacionados": [
+   "r136a1",
+   "nube-magallanes",
+   "nebulosa-de-orion"
+  ],
+  "imagen": {
+   "commons": "File:A New View of the Tarantula Nebula.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Tarántula, una enorme región de formación de estrellas en la Gran Nube de Magallanes"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_de_la_Tarántula"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "velo",
+  "slug": "velo",
+  "nombre": "Nebulosa del Velo",
+  "alias": [
+   "Cygnus Loop"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Resto de supernova",
+  "nivel": "C",
+  "resumen": "Los restos de una estrella que explotó hace entre 10 000 y 20 000 años.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 2400 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Origen",
+    "Supernova"
+   ],
+   [
+    "Edad",
+    "10 000 a 20 000 años"
+   ],
+   [
+    "Descubierta",
+    "1784, William Herschel"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-del-cangrejo",
+   "cisne",
+   "nebulosa-de-orion"
+  ],
+  "imagen": {
+   "commons": "File:Veil Nebula by Hubble 2007, segment 2.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Filamentos brillantes de la nebulosa del Velo, restos de una estrella que explotó"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_del_Velo"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "burbuja",
+  "slug": "burbuja",
+  "nombre": "Nebulosa de la Burbuja",
+  "alias": [
+   "NGC 7635"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa de emisión",
+  "nivel": "C",
+  "resumen": "Una burbuja de gas de unos 7 años luz inflada por el viento de una sola estrella caliente.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 8000 años luz"
+   ],
+   [
+    "Constelación",
+    "Casiopea"
+   ],
+   [
+    "Diámetro",
+    "≈ 7 años luz"
+   ],
+   [
+    "Estrella central",
+    "Unas 45 veces la masa del Sol"
+   ],
+   [
+    "Descubierta",
+    "1787, William Herschel"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-de-orion",
+   "nebulosa-de-la-laguna",
+   "casiopea"
+  ],
+  "imagen": {
+   "commons": "File:The Bubble Nebula - NGC 7635 - Heic1608a.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Burbuja, una esfera de gas inflada por el viento de una estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_de_la_Burbuja"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "mariposa",
+  "slug": "mariposa",
+  "nombre": "Nebulosa de la Mariposa",
+  "alias": [
+   "NGC 6302"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una estrella moribunda que expulsa gas en dos «alas» de unos 3 años luz.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 3400 años luz"
+   ],
+   [
+    "Constelación",
+    "Escorpio"
+   ],
+   [
+    "Tipo",
+    "Nebulosa planetaria bipolar"
+   ],
+   [
+    "Alas",
+    "≈ 3 años luz"
+   ],
+   [
+    "Estrella central",
+    "Una de las más calientes conocidas"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-del-anillo",
+   "nebulosa-de-la-helice",
+   "nebulosa-ojo-de-gato"
+  ],
+  "imagen": {
+   "commons": "File:NGC 6302 Hubble 2009.full.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Mariposa, con dos grandes alas de gas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_6302"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "hormiga",
+  "slug": "hormiga",
+  "nombre": "Nebulosa de la Hormiga",
+  "alias": [
+   "Mz 3"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una nebulosa con forma de hormiga formada por gas que sale en dos direcciones opuestas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 8000 años luz"
+   ],
+   [
+    "Constelación",
+    "Regla"
+   ],
+   [
+    "Tipo",
+    "Nebulosa planetaria bipolar"
+   ],
+   [
+    "Longitud",
+    "≈ 1,6 años luz"
+   ],
+   [
+    "Gas",
+    "Se mueve a unos 1000 km/s"
+   ]
+  ],
+  "relacionados": [
+   "mariposa",
+   "nebulosa-del-anillo",
+   "nebulosa-de-la-helice"
+  ],
+  "imagen": {
+   "commons": "File:Ant Nebula.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Hormiga, con dos lóbulos de gas que recuerdan a una hormiga"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Mz_3"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "molinete",
+  "slug": "molinete",
+  "nombre": "Galaxia del Molinete",
+  "alias": [
+   "M101"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "Una gran espiral vista de frente, casi dos veces más ancha que la Vía Láctea.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 21 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Osa Mayor"
+   ],
+   [
+    "Diámetro",
+    "≈ 170 000 años luz"
+   ],
+   [
+    "Estrellas",
+    "Cientos de miles de millones"
+   ],
+   [
+    "Descubierta",
+    "1781, Pierre Méchain"
+   ]
+  ],
+  "relacionados": [
+   "andromeda",
+   "remolino",
+   "via-lactea"
+  ],
+  "imagen": {
+   "commons": "File:M101 hires STScI-PRC2006-10a.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Molinete (M101), una gran espiral vista de frente"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Molinete"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cigarro",
+  "slug": "cigarro",
+  "nombre": "Galaxia del Cigarro",
+  "alias": [
+   "M82"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia con brote estelar",
+  "nivel": "C",
+  "resumen": "Una galaxia que forma estrellas unas diez veces más rápido que la Vía Láctea.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 12 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Osa Mayor"
+   ],
+   [
+    "Tipo",
+    "Galaxia con brote estelar"
+   ],
+   [
+    "Rasgo",
+    "Chorros de gas que salen del centro"
+   ],
+   [
+    "Descubierta",
+    "1774, Johann Bode"
+   ]
+  ],
+  "relacionados": [
+   "m81-bode",
+   "sombrero",
+   "antenas"
+  ],
+  "imagen": {
+   "commons": "File:M82 HST ACS 2006-14-a-large web.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Cigarro (M82) con chorros de gas rojo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Cigarro"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "m81-bode",
+  "slug": "m81-bode",
+  "nombre": "Galaxia de Bode",
+  "alias": [
+   "M81"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "Una espiral de brazos muy definidos, visible con prismáticos en la Osa Mayor.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 12 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Osa Mayor"
+   ],
+   [
+    "Diámetro",
+    "≈ 90 000 años luz"
+   ],
+   [
+    "Brillo",
+    "≈ 6,9 (se ve con prismáticos)"
+   ],
+   [
+    "Descubierta",
+    "1774, Johann Bode"
+   ]
+  ],
+  "relacionados": [
+   "cigarro",
+   "andromeda",
+   "triangulo"
+  ],
+  "imagen": {
+   "commons": "File:Messier 81 HST.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia de Bode (M81), una espiral con brazos muy definidos"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_de_Bode"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ngc-1300",
+  "slug": "ngc-1300",
+  "nombre": "NGC 1300",
+  "alias": [
+   "NGC 1300"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral barrada",
+  "nivel": "C",
+  "resumen": "Una espiral con una gran barra central, igual a la que tendría la Vía Láctea.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 61 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Erídano"
+   ],
+   [
+    "Tipo",
+    "Espiral barrada"
+   ],
+   [
+    "Diámetro",
+    "≈ 110 000 años luz"
+   ],
+   [
+    "Imagen",
+    "Hubble, 2005"
+   ]
+  ],
+  "relacionados": [
+   "via-lactea",
+   "remolino",
+   "andromeda"
+  ],
+  "imagen": {
+   "commons": "File:Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "NGC 1300, una galaxia espiral con una barra central de estrellas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_1300"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "trifida",
+  "slug": "trifida",
+  "nombre": "Nebulosa Trífida",
+  "alias": [
+   "M20"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa de emisión y reflexión",
+  "nivel": "C",
+  "resumen": "Una nebulosa dividida en tres por franjas de polvo, donde nacen estrellas nuevas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 5000 años luz"
+   ],
+   [
+    "Constelación",
+    "Sagitario"
+   ],
+   [
+    "Catálogo",
+    "Messier 20 (M20)"
+   ],
+   [
+    "Descubierta",
+    "1764, Charles Messier"
+   ],
+   [
+    "Tamaño",
+    "≈ 40 años luz"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-de-la-laguna",
+   "nebulosa-de-orion",
+   "sagitario"
+  ],
+  "imagen": {
+   "commons": "File:Trifid Nebula (Wide Field Camera 3 Image) (heic2608a).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa Trífida, dividida en tres por bandas de polvo oscuro"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_Trífida"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "mycn18",
+  "slug": "mycn18",
+  "nombre": "Nebulosa del Reloj de Arena",
+  "alias": [
+   "MyCn 18"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una nebulosa planetaria con forma de reloj de arena alrededor de una estrella que muere.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 8000 años luz"
+   ],
+   [
+    "Constelación",
+    "Mosca"
+   ],
+   [
+    "Tipo",
+    "Nebulosa planetaria"
+   ],
+   [
+    "Catálogo",
+    "MyCn 18"
+   ],
+   [
+    "Imagen",
+    "Hubble, 1996"
+   ]
+  ],
+  "relacionados": [
+   "mariposa",
+   "hormiga",
+   "nebulosa-ojo-de-gato"
+  ],
+  "imagen": {
+   "commons": "File:Planetary Nebula MyCn18- An Hourglass Pattern Around a Dying Star (1996-07-398).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa MyCn 18, con forma de reloj de arena, alrededor de una estrella moribunda"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/MyCn_18"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "saturno-nebulosa",
+  "slug": "saturno-nebulosa",
+  "nombre": "Nebulosa de Saturno",
+  "alias": [
+   "NGC 7009"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una nebulosa planetaria cuyo aspecto, con dos puntas laterales, recuerda a Saturno.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 5000 años luz"
+   ],
+   [
+    "Constelación",
+    "Acuario"
+   ],
+   [
+    "Catálogo",
+    "NGC 7009"
+   ],
+   [
+    "Descubierta",
+    "1782, William Herschel"
+   ],
+   [
+    "Tamaño",
+    "≈ 1 año luz"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-del-anillo",
+   "nebulosa-de-la-helice",
+   "mariposa"
+  ],
+  "imagen": {
+   "commons": "File:The Saturn Nebula, NGC 7009 (noao-02211).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de Saturno, con un anillo y dos puntas que recuerdan a Saturno visto de canto"
+  },
+  "fuentes": [
+   {
+    "nombre": "NOIRLab, Nebulosa de Saturno",
+    "url": "https://noirlab.edu/public/images/noao-02211/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_7009"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "m64",
+  "slug": "m64",
+  "nombre": "Galaxia del Ojo Negro",
+  "alias": [
+   "M64"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "Una galaxia con una banda oscura de polvo frente a su núcleo, que parece un ojo morado.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 17 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Cabellera de Berenice"
+   ],
+   [
+    "Catálogo",
+    "Messier 64"
+   ],
+   [
+    "Descubierta",
+    "1779, Edward Pigott"
+   ],
+   [
+    "Rasgo",
+    "Dos discos que giran en sentidos opuestos"
+   ]
+  ],
+  "relacionados": [
+   "sombrero",
+   "remolino",
+   "triangulo"
+  ],
+  "imagen": {
+   "commons": "File:Blackeyegalaxy.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Ojo Negro (M64), con una gran banda de polvo oscuro cerca del centro"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Ojo_Negro"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "girasol",
+  "slug": "girasol",
+  "nombre": "Galaxia del Girasol",
+  "alias": [
+   "M63"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "Una espiral de brazos fragmentados que, vista de lejos, recuerda a un girasol.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 27 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Perros de Caza"
+   ],
+   [
+    "Catálogo",
+    "Messier 63"
+   ],
+   [
+    "Descubierta",
+    "1779, Pierre Méchain"
+   ],
+   [
+    "Diámetro",
+    "≈ 100 000 años luz"
+   ]
+  ],
+  "relacionados": [
+   "molinete",
+   "remolino",
+   "andromeda"
+  ],
+  "imagen": {
+   "commons": "File:A galactic sunflower.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Girasol (M63), con brazos espirales fragmentados"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Girasol"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "escultor",
+  "slug": "escultor",
+  "nombre": "Galaxia del Escultor",
+  "alias": [
+   "NGC 253"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral con brote estelar",
+  "nivel": "C",
+  "resumen": "Una de las galaxias más brillantes del cielo, que forma estrellas a gran velocidad.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 11 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Escultor"
+   ],
+   [
+    "Catálogo",
+    "NGC 253"
+   ],
+   [
+    "Descubierta",
+    "1783, Caroline Herschel"
+   ],
+   [
+    "Tipo",
+    "Espiral con brote estelar"
+   ]
+  ],
+  "relacionados": [
+   "cigarro",
+   "m81-bode",
+   "sombrero"
+  ],
+  "imagen": {
+   "commons": "File:Sculptor Galaxy, NGC 253 (noao-ngc-253).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Escultor (NGC 253), una espiral vista casi de canto"
+  },
+  "fuentes": [
+   {
+    "nombre": "NOIRLab, galaxia del Escultor",
+    "url": "https://noirlab.edu/public/images/noao-ngc-253/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Escultor"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ngc-4414",
+  "slug": "ngc-4414",
+  "nombre": "NGC 4414",
+  "alias": [
+   "NGC 4414"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "Una galaxia espiral con el centro dorado, hecho de estrellas viejas, y brazos azules de estrellas jóvenes.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 60 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Cabellera de Berenice"
+   ],
+   [
+    "Catálogo",
+    "NGC 4414"
+   ],
+   [
+    "Descubierta",
+    "1785, William Herschel"
+   ],
+   [
+    "Diámetro",
+    "≈ 55 000 años luz"
+   ]
+  ],
+  "relacionados": [
+   "molinete",
+   "girasol",
+   "andromeda"
+  ],
+  "imagen": {
+   "commons": "File:NGC 4414 (NASA-med).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "NGC 4414, una galaxia espiral con un núcleo dorado y brazos azules"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_4414"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ngc-6872",
+  "slug": "ngc-6872",
+  "nombre": "NGC 6872",
+  "alias": [
+   "NGC 6872"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral barrada",
+  "nivel": "C",
+  "resumen": "Una de las galaxias espirales más grandes conocidas, con brazos estirados por una vecina.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 212 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Pavo"
+   ],
+   [
+    "Catálogo",
+    "NGC 6872"
+   ],
+   [
+    "Tamaño",
+    "≈ 500 000 años luz"
+   ],
+   [
+    "Vecina",
+    "IC 4970"
+   ]
+  ],
+  "relacionados": [
+   "antenas",
+   "ngc-1300",
+   "rueda-de-carro"
+  ],
+  "imagen": {
+   "commons": "File:NGC 6872 and IC 4970 by ESO VLT.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "NGC 6872, una gigantesca espiral con brazos muy estirados por una galaxia vecina"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, imágenes",
+    "url": "https://www.eso.org/public/images/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_6872"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "m83",
+  "slug": "m83",
+  "nombre": "Galaxia del Molinete Austral",
+  "alias": [
+   "M83"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral barrada",
+  "nivel": "C",
+  "resumen": "Una espiral donde han explotado numerosas supernovas, con regiones de nacimiento de estrellas muy activas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 15 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Hidra"
+   ],
+   [
+    "Catálogo",
+    "Messier 83"
+   ],
+   [
+    "Descubierta",
+    "1752, Nicolas-Louis de Lacaille"
+   ],
+   [
+    "Supernovas",
+    "Seis observadas en el último siglo"
+   ]
+  ],
+  "relacionados": [
+   "molinete",
+   "ngc-1300",
+   "centaurus-a"
+  ],
+  "imagen": {
+   "commons": "File:Messier83 - Heic1403a.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La galaxia del Molinete Austral (M83), con brazos llenos de estrellas jóvenes"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Galaxia_del_Molinete_Austral"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "m100",
+  "slug": "m100",
+  "nombre": "Messier 100",
+  "alias": [
+   "M100"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Galaxias",
+  "tipo": "Galaxia espiral",
+  "nivel": "C",
+  "resumen": "Una espiral de brazos muy definidos en el cúmulo de galaxias de Virgo.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 55 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Cabellera de Berenice"
+   ],
+   [
+    "Catálogo",
+    "Messier 100"
+   ],
+   [
+    "Descubierta",
+    "1781, Pierre Méchain"
+   ],
+   [
+    "Diámetro",
+    "≈ 100 000 años luz"
+   ]
+  ],
+  "relacionados": [
+   "m64",
+   "ngc-4414",
+   "molinete"
+  ],
+  "imagen": {
+   "commons": "File:Messier 100 galaxy Hubble.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "Messier 100, una espiral de brazos nítidos en el cúmulo de Virgo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Messier_100"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "m22",
+  "slug": "m22",
+  "nombre": "Messier 22",
+  "alias": [
+   "M22"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Cúmulos",
+  "tipo": "Cúmulo globular",
+  "nivel": "C",
+  "resumen": "Uno de los cúmulos globulares más cercanos y brillantes, visible a simple vista como una mancha.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 10 600 años luz"
+   ],
+   [
+    "Constelación",
+    "Sagitario"
+   ],
+   [
+    "Catálogo",
+    "Messier 22"
+   ],
+   [
+    "Descubierto",
+    "1665, Abraham Ihle"
+   ],
+   [
+    "Estrellas",
+    "Cientos de miles"
+   ]
+  ],
+  "relacionados": [
+   "m13",
+   "omega-centauri",
+   "m15"
+  ],
+  "imagen": {
+   "commons": "File:The crammed centre of Messier 22.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El centro repleto de estrellas del cúmulo globular Messier 22"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Messier_22"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "m15",
+  "slug": "m15",
+  "nombre": "Messier 15",
+  "alias": [
+   "M15"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Cúmulos",
+  "tipo": "Cúmulo globular",
+  "nivel": "C",
+  "resumen": "Un cúmulo globular con un centro tan denso que las estrellas casi se tocan.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 33 000 años luz"
+   ],
+   [
+    "Constelación",
+    "Pegaso"
+   ],
+   [
+    "Catálogo",
+    "Messier 15"
+   ],
+   [
+    "Descubierto",
+    "1746, Jean-Dominique Maraldi"
+   ],
+   [
+    "Edad",
+    "≈ 12 000 millones de años"
+   ]
+  ],
+  "relacionados": [
+   "m13",
+   "m22",
+   "omega-centauri"
+  ],
+  "imagen": {
+   "commons": "File:New Hubble image of star cluster Messier 15.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El cúmulo globular Messier 15, con un núcleo muy denso"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Messier_15"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "caja-de-joyas",
+  "slug": "caja-de-joyas",
+  "nombre": "Cúmulo de la Caja de Joyas",
+  "alias": [
+   "NGC 4755"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Cúmulos",
+  "tipo": "Cúmulo abierto",
+  "nivel": "C",
+  "resumen": "Un cúmulo joven con estrellas de colores variados, a los pies de la Cruz del Sur.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 6400 años luz"
+   ],
+   [
+    "Constelación",
+    "Cruz del Sur"
+   ],
+   [
+    "Catálogo",
+    "NGC 4755"
+   ],
+   [
+    "Edad",
+    "≈ 14 millones de años"
+   ],
+   [
+    "Descubierto",
+    "1751, Nicolas-Louis de Lacaille"
+   ]
+  ],
+  "relacionados": [
+   "pleyades",
+   "cruz-del-sur",
+   "omega-centauri"
+  ],
+  "imagen": {
+   "commons": "File:A Snapshot of the Jewel Box cluster with the ESO VLT.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El cúmulo de la Caja de Joyas, con estrellas de colores azul, blanco y rojo"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESO, imágenes",
+    "url": "https://www.eso.org/public/images/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_4755"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "m6-mariposa",
+  "slug": "m6-mariposa",
+  "nombre": "Cúmulo de la Mariposa",
+  "alias": [
+   "M6",
+   "NGC 6405"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Cúmulos",
+  "tipo": "Cúmulo abierto",
+  "nivel": "C",
+  "resumen": "Un cúmulo abierto cuya forma recuerda a una mariposa, visible a simple vista en Escorpio.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 1600 años luz"
+   ],
+   [
+    "Constelación",
+    "Escorpio"
+   ],
+   [
+    "Catálogo",
+    "Messier 6"
+   ],
+   [
+    "Edad",
+    "≈ 100 millones de años"
+   ],
+   [
+    "Brillo",
+    "≈ 4,2"
+   ]
+  ],
+  "relacionados": [
+   "pleyades",
+   "escorpio",
+   "m22"
+  ],
+  "imagen": {
+   "commons": "File:M6, NGC 6405; Butterfly Cluster (noao-02637).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El cúmulo de la Mariposa (M6), con una forma que recuerda a alas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NOIRLab, M6",
+    "url": "https://noirlab.edu/public/images/noao-02637/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Messier_6"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "quinteto-de-stephan",
+  "slug": "quinteto-de-stephan",
+  "nombre": "Quinteto de Stephan",
+  "alias": [
+   "NGC 7317-7320"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Estructuras",
+  "tipo": "Grupo de galaxias",
+  "nivel": "C",
+  "resumen": "Un grupo de galaxias tan cercanas que interactúan; la primera fue descubierta en 1877.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 290 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Pegaso"
+   ],
+   [
+    "Galaxias",
+    "Cinco (cuatro en grupo real)"
+   ],
+   [
+    "Descubierto",
+    "1877, Édouard Stephan"
+   ],
+   [
+    "Rasgo",
+    "Choque de gas entre galaxias"
+   ]
+  ],
+  "relacionados": [
+   "antenas",
+   "rueda-de-carro",
+   "campo-ultraprofundo"
+  ],
+  "imagen": {
+   "commons": "File:Stephan's Quintet Hubble 2009.full.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El Quinteto de Stephan, un grupo compacto de galaxias"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Quinteto_de_Stephan"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "abell-2744",
+  "slug": "abell-2744",
+  "nombre": "Cúmulo de Pandora (Abell 2744)",
+  "alias": [
+   "Abell 2744"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Estructuras",
+  "tipo": "Cúmulo de galaxias",
+  "nivel": "C",
+  "resumen": "Un cúmulo formado por el choque de varios cúmulos; su gravedad dobla la luz de galaxias lejanas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 3500 millones de años luz"
+   ],
+   [
+    "Constelación",
+    "Escultor"
+   ],
+   [
+    "Formación",
+    "Choque de al menos cuatro cúmulos"
+   ],
+   [
+    "Efecto",
+    "Lente gravitacional"
+   ],
+   [
+    "Observado por",
+    "Hubble y Webb"
+   ]
+  ],
+  "relacionados": [
+   "lente-gravitacional",
+   "campo-ultraprofundo",
+   "primer-campo-profundo-webb"
+  ],
+  "imagen": {
+   "commons": "File:Galaxy Cluster Abell 2744 (Pandora's Cluster).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El cúmulo de galaxias Abell 2744, conocido como cúmulo de Pandora"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Abell_2744"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "ngc-346",
+  "slug": "ngc-346",
+  "nombre": "NGC 346",
+  "alias": [
+   "NGC 346"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa de emisión y cúmulo",
+  "nivel": "C",
+  "resumen": "La mayor región de formación de estrellas de la Pequeña Nube de Magallanes.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 200 000 años luz"
+   ],
+   [
+    "Galaxia",
+    "Pequeña Nube de Magallanes"
+   ],
+   [
+    "Constelación",
+    "Tucán"
+   ],
+   [
+    "Catálogo",
+    "NGC 346"
+   ],
+   [
+    "Rasgo",
+    "Estrellas jóvenes con pocos elementos pesados"
+   ]
+  ],
+  "relacionados": [
+   "tarantula",
+   "nube-magallanes",
+   "nebulosa-de-orion"
+  ],
+  "imagen": {
+   "commons": "File:NGC 346 in the Small Magellanic Cloud.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "NGC 346, una región de formación de estrellas en la Pequeña Nube de Magallanes"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_346"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "huevo",
+  "slug": "huevo",
+  "nombre": "Nebulosa del Huevo",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa preplanetaria",
+  "nivel": "C",
+  "resumen": "Capas de polvo expulsadas por una estrella moribunda, un paso antes de ser una nebulosa planetaria.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 3000 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Tipo",
+    "Nebulosa preplanetaria"
+   ],
+   [
+    "Rasgo",
+    "Anillos concéntricos de polvo"
+   ],
+   [
+    "Imagen",
+    "Hubble"
+   ]
+  ],
+  "relacionados": [
+   "mariposa",
+   "mycn18",
+   "nebulosa-del-anillo"
+  ],
+  "imagen": {
+   "commons": "File:The Egg Nebula (heic2604a).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa del Huevo, con capas concéntricas de polvo alrededor de una estrella oculta"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_del_Huevo"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "rho-ophiuchi",
+  "slug": "rho-ophiuchi",
+  "nombre": "Complejo de Rho Ophiuchi",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nube de formación estelar",
+  "nivel": "C",
+  "resumen": "La región de formación de estrellas más cercana a la Tierra.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 390 años luz"
+   ],
+   [
+    "Constelación",
+    "Ofiuco"
+   ],
+   [
+    "Tipo",
+    "Nube molecular"
+   ],
+   [
+    "Estrellas jóvenes",
+    "Unas 50 en la región vista"
+   ],
+   [
+    "Imagen",
+    "Webb, 2023"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-de-orion",
+   "nebulosa-de-la-laguna",
+   "trifida"
+  ],
+  "imagen": {
+   "commons": "File:Rho Ophiuchi (NIRCam Image) (2023-128).png",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nube de Rho Ophiuchi con estrellas jóvenes y chorros, vista por el telescopio Webb"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Webb",
+    "url": "https://science.nasa.gov/mission/webb/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Rho_Ophiuchi"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "luna-creciente",
+  "slug": "luna-creciente",
+  "nombre": "Nebulosa de la Luna Creciente",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Burbuja de Wolf-Rayet",
+  "nivel": "C",
+  "resumen": "Una burbuja de gas soplada por una estrella masiva que terminará como supernova.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 5000 años luz"
+   ],
+   [
+    "Constelación",
+    "Cisne"
+   ],
+   [
+    "Catálogo",
+    "NGC 6888"
+   ],
+   [
+    "Estrella central",
+    "WR 136, tipo Wolf-Rayet"
+   ],
+   [
+    "Tamaño",
+    "≈ 25 años luz"
+   ]
+  ],
+  "relacionados": [
+   "burbuja",
+   "wr-124",
+   "velo"
+  ],
+  "imagen": {
+   "commons": "File:Mgławica Półksiężyc NGC 6888.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Luna Creciente, una burbuja de gas alrededor de una estrella Wolf-Rayet"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, estrellas",
+    "url": "https://science.nasa.gov/universe/stars/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_6888"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "casco-de-thor",
+  "slug": "casco-de-thor",
+  "nombre": "Casco de Thor",
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Burbuja de Wolf-Rayet",
+  "nivel": "C",
+  "resumen": "Una nebulosa con forma de casco con alas, formada por el viento de una estrella Wolf-Rayet.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 12 000 años luz"
+   ],
+   [
+    "Constelación",
+    "Can Mayor"
+   ],
+   [
+    "Catálogo",
+    "NGC 2359"
+   ],
+   [
+    "Estrella central",
+    "WR 7, tipo Wolf-Rayet"
+   ],
+   [
+    "Tamaño",
+    "≈ 30 años luz"
+   ]
+  ],
+  "relacionados": [
+   "luna-creciente",
+   "burbuja",
+   "nebulosa-de-orion"
+  ],
+  "imagen": {
+   "commons": "File:Thor’s Helmet, NGC 2359, IC 468 (noao-ic468).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "El Casco de Thor, una nebulosa con filamentos como alas"
+  },
+  "fuentes": [
+   {
+    "nombre": "NOIRLab, Casco de Thor",
+    "url": "https://noirlab.edu/public/images/noao-ic468/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/NGC_2359"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "boomerang",
+  "slug": "boomerang",
+  "nombre": "Nebulosa del Búmeran",
+  "alias": [
+   "Boomerang Nebula"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa protoplanetaria",
+  "nivel": "C",
+  "resumen": "El lugar natural más frío que se conoce: el gas que sale de su estrella se enfría al expandirse.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 5000 años luz"
+   ],
+   [
+    "Constelación",
+    "Centauro"
+   ],
+   [
+    "Temperatura",
+    "≈ −272 °C (≈ 1 K)"
+   ],
+   [
+    "Tipo",
+    "Nebulosa protoplanetaria"
+   ],
+   [
+    "Imagen",
+    "Hubble, 2005"
+   ]
+  ],
+  "relacionados": [
+   "huevo",
+   "mariposa",
+   "hormiga"
+  ],
+  "imagen": {
+   "commons": "File:Hubble catches scattered light from the Boomerang Nebula (opo0525a).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa del Búmeran, con dos lóbulos de gas a ambos lados de una estrella"
+  },
+  "fuentes": [
+   {
+    "nombre": "ESA/Hubble, Boomerang",
+    "url": "https://esahubble.org/images/heic0301a/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_Boomerang"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "stingray",
+  "slug": "stingray",
+  "nombre": "Nebulosa de la Raya",
+  "alias": [
+   "Hen 3-1357"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria joven",
+  "nivel": "C",
+  "resumen": "La nebulosa planetaria más joven que se conoce, que cambió de forma y se apagó en pocas décadas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 18 000 años luz"
+   ],
+   [
+    "Constelación",
+    "Altar"
+   ],
+   [
+    "Tipo",
+    "Nebulosa planetaria joven"
+   ],
+   [
+    "Estrella",
+    "SAO 244567"
+   ],
+   [
+    "Imagen",
+    "Hubble"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-del-anillo",
+   "nebulosa-de-la-helice",
+   "nebulosa-ojo-de-gato"
+  ],
+  "imagen": {
+   "commons": "File:Stingray Nebula and SAO 244567.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Raya, una nebulosa planetaria joven con forma de ojo"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Hen_3-1357"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "cono",
+  "slug": "cono",
+  "nombre": "Nebulosa del Cono",
+  "alias": [
+   "NGC 2264"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Pilar de gas y polvo",
+  "nivel": "C",
+  "resumen": "Una columna oscura de gas y polvo de unos 7 años luz, donde se forman estrellas nuevas.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 2700 años luz"
+   ],
+   [
+    "Constelación",
+    "Unicornio"
+   ],
+   [
+    "Catálogo",
+    "NGC 2264"
+   ],
+   [
+    "Largo",
+    "≈ 7 años luz"
+   ],
+   [
+    "Imagen",
+    "Hubble, 2002"
+   ]
+  ],
+  "relacionados": [
+   "pilares-de-la-creacion",
+   "nebulosa-de-orion",
+   "nebulosa-cabeza-de-caballo"
+  ],
+  "imagen": {
+   "commons": "File:Cone Nebula (NGC 2264) Star-Forming Pillar of Gas and Dust.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa del Cono, un pilar oscuro de gas y polvo con forma de cono"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Hubble",
+    "url": "https://science.nasa.gov/mission/hubble/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_del_Cono"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "medusa",
+  "slug": "medusa",
+  "nombre": "Nebulosa de la Medusa",
+  "alias": [
+   "Abell 21",
+   "Sharpless 2-274"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nebulosa planetaria",
+  "nivel": "C",
+  "resumen": "Una nebulosa planetaria antigua y muy tenue, con filamentos que recuerdan la cabellera de la Medusa.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 1500 años luz"
+   ],
+   [
+    "Constelación",
+    "Géminis"
+   ],
+   [
+    "Catálogo",
+    "Abell 21"
+   ],
+   [
+    "Tipo",
+    "Nebulosa planetaria antigua"
+   ],
+   [
+    "Imagen",
+    "KPNO / NOIRLab"
+   ]
+  ],
+  "relacionados": [
+   "nebulosa-del-anillo",
+   "nebulosa-ojo-de-gato",
+   "nebulosa-de-la-helice"
+  ],
+  "imagen": {
+   "commons": "File:PK205+14 1- The Medusa Nebula (noao-medusaferayorni).jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa de la Medusa, con filamentos de gas como serpientes"
+  },
+  "fuentes": [
+   {
+    "nombre": "NOIRLab, Medusa",
+    "url": "https://noirlab.edu/public/images/noao-medusaferayorni/"
+   },
+   {
+    "nombre": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Nebulosa_Medusa"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ },
+ {
+  "id": "trompa-de-elefante",
+  "slug": "trompa-de-elefante",
+  "nombre": "Nebulosa Trompa de Elefante",
+  "alias": [
+   "IC 1396A"
+  ],
+  "portal": "nebulosas-galaxias",
+  "subgrupo": "Nebulosas",
+  "tipo": "Nube oscura con formación estelar",
+  "nivel": "C",
+  "resumen": "Un filamento oscuro de gas y polvo que se curva como la trompa de un elefante, dentro de una gran nube brillante.",
+  "datos": [
+   [
+    "Distancia",
+    "≈ 2400 años luz"
+   ],
+   [
+    "Constelación",
+    "Cefeo"
+   ],
+   [
+    "Catálogo",
+    "IC 1396A"
+   ],
+   [
+    "Largo",
+    "≈ 20 años luz"
+   ],
+   [
+    "Imagen",
+    "Astrofotografía"
+   ]
+  ],
+  "relacionados": [
+   "cono",
+   "pilares-de-la-creacion",
+   "nebulosa-cabeza-de-caballo"
+  ],
+  "imagen": {
+   "commons": "File:Elephant's Trunk nebula.jpg",
+   "forma": "completa",
+   "tipo": "foto",
+   "alt": "La nebulosa Trompa de Elefante, un filamento oscuro dentro de una nube de gas brillante"
+  },
+  "fuentes": [
+   {
+    "nombre": "NASA, Spitzer",
+    "url": "https://science.nasa.gov/mission/spitzer/"
+   },
+   {
+    "nombre": "Wikipedia (inglés)",
+    "url": "https://en.wikipedia.org/wiki/Elephant's_Trunk_Nebula"
+   }
+  ],
+  "actualizado": "2026-12-09"
+ }
+]
